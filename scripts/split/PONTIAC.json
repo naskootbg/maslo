@@ -1,0 +1,2242 @@
+[
+  {
+    "code": "CAR_116993",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "6000",
+    "series": {
+      "title": "6000 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdoxljis06a5ixusowsi.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1982/09",
+    "to": "1987/12",
+    "name": "PONTIAC 6000 Coupe 2.8",
+    "engineCodes": "LH7(173CUV6)",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_47755",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "6000",
+    "series": {
+      "title": "6000 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d303iggcdlir5nnygyaf.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1983/09",
+    "to": "1986/12",
+    "name": "PONTIAC 6000 Estate 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_47748",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "6000",
+    "series": {
+      "title": "6000 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bud7uockzvg7dokoz1vq.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1984/09",
+    "to": "1986/12",
+    "name": "PONTIAC 6000 Saloon 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700348",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE GXP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hn0tnus0cmjniv3tpo2p.png"
+        }
+      }
+    },
+    "model": "3.8 V8 231CID vinK",
+    "from": "2004/01",
+    "to": "n/a",
+    "name": "PONTIAC BONNEVILLE GXP 3.8 V8 231CID vinK",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3800",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700269",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE GXP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hn0tnus0cmjniv3tpo2p.png"
+        }
+      }
+    },
+    "model": "4.6 V8 281CID FI (Y) DOHC",
+    "from": "2004/01",
+    "to": "n/a",
+    "name": "PONTIAC BONNEVILLE GXP 4.6 V8 281CID FI (Y) DOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4600",
+    "liters": "4.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_9227",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgbcdcrgdanm0ddxy2pm.png"
+        }
+      }
+    },
+    "model": "3.8 V6",
+    "from": "1986/09",
+    "to": "1991/12",
+    "name": "PONTIAC BONNEVILLE Saloon 3.8 V6",
+    "engineCodes": "LN3",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30086",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ttentkevp7mukjqtlvwy.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/09",
+    "to": "1995/09",
+    "name": "PONTIAC BONNEVILLE Saloon 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30083",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ttentkevp7mukjqtlvwy.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/09",
+    "to": "1999/09",
+    "name": "PONTIAC BONNEVILLE Saloon 3.8",
+    "engineCodes": "L67",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9228",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ttentkevp7mukjqtlvwy.png"
+        }
+      }
+    },
+    "model": "3.8 V6",
+    "from": "1991/09",
+    "to": "1999/12",
+    "name": "PONTIAC BONNEVILLE Saloon 3.8 V6",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30084",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bwx7le0hpzufejxvx4y9.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1999/10",
+    "to": "2005/09",
+    "name": "PONTIAC BONNEVILLE Saloon 3.8",
+    "engineCodes": "L67",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_47792",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "BONNEVILLE",
+    "series": {
+      "title": "BONNEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bwx7le0hpzufejxvx4y9.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2003/09",
+    "to": "2005/12",
+    "name": "PONTIAC BONNEVILLE Saloon 4.6",
+    "engineCodes": "LD8",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_47819",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "CATALINA",
+    "series": {
+      "title": "CATALINA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atbjja6ndin712w9ofmd.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1979/09",
+    "to": "1981/12",
+    "name": "PONTIAC CATALINA Coupe 5.0",
+    "engineCodes": "LV2",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "5038",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_47852",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "CATALINA",
+    "series": {
+      "title": "CATALINA Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ii3w4tw8dnrmois5baiv.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1976/09",
+    "to": "1980/12",
+    "name": "PONTIAC CATALINA Estate 5.7",
+    "engineCodes": "n/a",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "5737",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_47831",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "CATALINA",
+    "series": {
+      "title": "CATALINA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ikkswtoduwjs0z0wzufo.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1979/09",
+    "to": "1981/12",
+    "name": "PONTIAC CATALINA Saloon 5.0",
+    "engineCodes": "LV2",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "5038",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_47879",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIERO",
+    "series": {
+      "title": "FIERO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxgwi5zkzgbfqj200np5.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1983/09",
+    "to": "1988/12",
+    "name": "PONTIAC FIERO Coupe 2.5",
+    "engineCodes": "LR8",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "2471",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_47880",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIERO",
+    "series": {
+      "title": "FIERO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxgwi5zkzgbfqj200np5.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1984/09",
+    "to": "1988/12",
+    "name": "PONTIAC FIERO Coupe 2.8",
+    "engineCodes": "L44(173CUV6)",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2836",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_151083",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krgpwzk2t4epbruec0vn.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "1977/01",
+    "to": "1979/12",
+    "name": "PONTIAC FIREBIRD 6.6",
+    "engineCodes": "B403",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "6598",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_119743",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gebqiffw2zrv8l3xyrwr.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1981/09",
+    "to": "1984/12",
+    "name": "PONTIAC FIREBIRD 2.8",
+    "engineCodes": "LC1",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8518",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gebqiffw2zrv8l3xyrwr.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1981/12",
+    "to": "1989/10",
+    "name": "PONTIAC FIREBIRD 5.0",
+    "engineCodes": "LG4",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9226",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gebqiffw2zrv8l3xyrwr.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1987/09",
+    "to": "1989/12",
+    "name": "PONTIAC FIREBIRD 5.0",
+    "engineCodes": "LO3",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8517",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gebqiffw2zrv8l3xyrwr.png"
+        }
+      }
+    },
+    "model": "Trans Am 3.1",
+    "from": "1987/01",
+    "to": "1992/10",
+    "name": "PONTIAC FIREBIRD Trans Am 3.1",
+    "engineCodes": "LH0",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11298",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD (FS87)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fmh819fcioprsl0hjmdp.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1992/10",
+    "to": "1995/12",
+    "name": "PONTIAC FIREBIRD (FS87) 3.4",
+    "engineCodes": "n/a",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "3392",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129710",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD (FS87)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fmh819fcioprsl0hjmdp.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1995/09",
+    "to": "1997/08",
+    "name": "PONTIAC FIREBIRD (FS87) 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "144",
+    "hp": "196",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129711",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD (FS87)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fmh819fcioprsl0hjmdp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1995/09",
+    "to": "1997/08",
+    "name": "PONTIAC FIREBIRD (FS87) 5.7",
+    "engineCodes": "LT1(350CUV8)",
+    "kw": "198",
+    "hp": "269",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11303",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD (FS87)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fmh819fcioprsl0hjmdp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1996/09",
+    "to": "2002/12",
+    "name": "PONTIAC FIREBIRD (FS87) 5.7",
+    "engineCodes": "LT1(350CUV8)",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "5735",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8520",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD Convertible (FS67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfl805cf4kntllpyovc8.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1993/01",
+    "to": "1995/12",
+    "name": "PONTIAC FIREBIRD Convertible (FS67) 3.4",
+    "engineCodes": "L32",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_129709",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD Convertible (FS67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfl805cf4kntllpyovc8.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1995/09",
+    "to": "1997/08",
+    "name": "PONTIAC FIREBIRD Convertible (FS67) 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "144",
+    "hp": "196",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_27214",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "FIREBIRD",
+    "series": {
+      "title": "FIREBIRD Convertible (FS67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfl805cf4kntllpyovc8.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1993/01",
+    "to": "1996/12",
+    "name": "PONTIAC FIREBIRD Convertible (FS67) 5.7",
+    "engineCodes": "LT1(350CUV8)",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_700468",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fahdh2bpttidfggs0gsw.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2005/09",
+    "to": "2008/08",
+    "name": "PONTIAC G6 2.4",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2384",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24926",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fahdh2bpttidfggs0gsw.png"
+        }
+      }
+    },
+    "model": "3.5 GT",
+    "from": "2004/03",
+    "to": "2006/08",
+    "name": "PONTIAC G6 3.5 GT",
+    "engineCodes": "LX9",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "3498",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_47939",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND AM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/inft2ey6eudva05ov3te.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1991/09",
+    "to": "1993/12",
+    "name": "PONTIAC GRAND AM Coupe 3.3",
+    "engineCodes": "LG7",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3340",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11305",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX V Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qr31plupxdrveuetmbu9.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1988/10",
+    "to": "1993/12",
+    "name": "PONTIAC GRAND PRIX V Coupe 3.1",
+    "engineCodes": "n/a",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3097",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11304",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX V Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmth5bbnm8t4t2d7lkoz.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1988/10",
+    "to": "1993/12",
+    "name": "PONTIAC GRAND PRIX V Saloon 3.1",
+    "engineCodes": "n/a",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3097",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_48023",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX V Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmth5bbnm8t4t2d7lkoz.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1990/09",
+    "to": "1996/12",
+    "name": "PONTIAC GRAND PRIX V Saloon 3.4",
+    "engineCodes": "LQ1",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24927",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ff1j6ta7l9jf2thob8lg.png"
+        }
+      }
+    },
+    "model": "3.8 GT",
+    "from": "1996/07",
+    "to": "1999/07",
+    "name": "PONTIAC GRAND PRIX VI Coupe 3.8 GT",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24928",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ff1j6ta7l9jf2thob8lg.png"
+        }
+      }
+    },
+    "model": "3.8 GT",
+    "from": "1999/08",
+    "to": "2003/12",
+    "name": "PONTIAC GRAND PRIX VI Coupe 3.8 GT",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24929",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ff1j6ta7l9jf2thob8lg.png"
+        }
+      }
+    },
+    "model": "3.8 GT Power",
+    "from": "1996/07",
+    "to": "2003/12",
+    "name": "PONTIAC GRAND PRIX VI Coupe 3.8 GT Power",
+    "engineCodes": "L67",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_28477",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1996/07",
+    "to": "1999/07",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28478",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1999/08",
+    "to": "2003/12",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24930",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1996/07",
+    "to": "1999/07",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24931",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1999/08",
+    "to": "2003/12",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700666",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3800",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24932",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "3.8 GT Power",
+    "from": "1996/07",
+    "to": "2003/12",
+    "name": "PONTIAC GRAND PRIX VI Saloon 3.8 GT Power",
+    "engineCodes": "L67",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700304",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND PRIX VI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmu1wnkyngw8tukpdqna.png"
+        }
+      }
+    },
+    "model": "5.3 V8 vin C 325CID 5328cc [GXP] OHV",
+    "from": "2005/01",
+    "to": "2008/12",
+    "name": "PONTIAC GRAND PRIX VI Saloon 5.3 V8 vin C 325CID 5328cc [GXP] OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_125356",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "LEMANS",
+    "series": {
+      "title": "LEMANS Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bknbydvyym8v2iheg0vj.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1976/09",
+    "to": "1977/12",
+    "name": "PONTIAC LEMANS Estate 5.0",
+    "engineCodes": "LG4",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24933",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "MONTANA",
+    "series": {
+      "title": "MONTANA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/laucz1tmnj0wb8hdk6yc.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1998/04",
+    "to": "2005/08",
+    "name": "PONTIAC MONTANA 3.4",
+    "engineCodes": "LA1",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_24934",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "MONTANA",
+    "series": {
+      "title": "MONTANA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/laucz1tmnj0wb8hdk6yc.png"
+        }
+      }
+    },
+    "model": "3.4 AWD",
+    "from": "1998/04",
+    "to": "2005/08",
+    "name": "PONTIAC MONTANA 3.4 AWD",
+    "engineCodes": "LA1",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_700664",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "MONTANA",
+    "series": {
+      "title": "MONTANA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cllsvfgjqn8i881twd3k.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "PONTIAC MONTANA 3.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3500",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700665",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "MONTANA",
+    "series": {
+      "title": "MONTANA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cllsvfgjqn8i881twd3k.png"
+        }
+      }
+    },
+    "model": "3.9",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "PONTIAC MONTANA 3.9",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3900",
+    "liters": "3.9",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24939",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "SUNFIRE",
+    "series": {
+      "title": "SUNFIRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pdbijn4bnmuxuehfeciu.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1994/06",
+    "to": "1998/10",
+    "name": "PONTIAC SUNFIRE 2.2",
+    "engineCodes": "LN2",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24937",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "SUNFIRE",
+    "series": {
+      "title": "SUNFIRE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpn0b7eybvl5iqf6wysh.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1994/06",
+    "to": "1998/10",
+    "name": "PONTIAC SUNFIRE Coupe 2.2",
+    "engineCodes": "LN2",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24936",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "SUNFIRE",
+    "series": {
+      "title": "SUNFIRE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpn0b7eybvl5iqf6wysh.png"
+        }
+      }
+    },
+    "model": "2.2 SE",
+    "from": "1998/11",
+    "to": "2002/10",
+    "name": "PONTIAC SUNFIRE Coupe 2.2 SE",
+    "engineCodes": "LN2",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_28479",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "SUNFIRE",
+    "series": {
+      "title": "SUNFIRE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpn0b7eybvl5iqf6wysh.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1996/01",
+    "to": "2002/10",
+    "name": "PONTIAC SUNFIRE Coupe 2.4",
+    "engineCodes": "LD9(146CUL4)",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2392",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24940",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TORRENT",
+    "series": {
+      "title": "TORRENT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvmrtypgkz3tzz6giinb.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "2004/08",
+    "to": "2009/12",
+    "name": "PONTIAC TORRENT 3.4",
+    "engineCodes": "LNJ",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_24941",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TORRENT",
+    "series": {
+      "title": "TORRENT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvmrtypgkz3tzz6giinb.png"
+        }
+      }
+    },
+    "model": "3.4 All-wheel Drive",
+    "from": "2004/08",
+    "to": "2009/12",
+    "name": "PONTIAC TORRENT 3.4 All-wheel Drive",
+    "engineCodes": "LNJ",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7992",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rev6mgtujjh0mg0kwxqi.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1997/03",
+    "to": "1998/09",
+    "name": "PONTIAC TRANS SPORT 3.4",
+    "engineCodes": "LA1",
+    "kw": "134",
+    "hp": "182",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11608",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rev6mgtujjh0mg0kwxqi.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1998/09",
+    "to": "1999/12",
+    "name": "PONTIAC TRANS SPORT 3.4",
+    "engineCodes": "LA1",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_8534",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1993/01",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 2.3",
+    "engineCodes": "LGO",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_8536",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1993/01",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 2.3",
+    "engineCodes": "LGO",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7987",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.1",
+    "engineCodes": "LG6",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "3128",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23621",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1989/08",
+    "to": "1992/12",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.1",
+    "engineCodes": "LG6, LH0",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_8535",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.1",
+    "engineCodes": "LH0",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_8538",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.8",
+    "engineCodes": "L27",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_8537",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.8",
+    "engineCodes": "L27",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7989",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT (UM06)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dlxzqqul7dlyrkvgitkb.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT (UM06) 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "172",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_142525",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT Box Body/MPV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dgr79xinswestrc7klgq.png"
+        }
+      }
+    },
+    "model": "3.4",
+    "from": "1996/11",
+    "to": "1998/08",
+    "name": "PONTIAC TRANS SPORT Box Body/MPV 3.4",
+    "engineCodes": "LQ17",
+    "kw": "134",
+    "hp": "182",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143213",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1993/06",
+    "to": "1995/08",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 2.3",
+    "engineCodes": "LGO",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143214",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1989/08",
+    "to": "1996/10",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 3.1",
+    "engineCodes": "LG6",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143215",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1989/08",
+    "to": "1996/10",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 3.1",
+    "engineCodes": "LH0",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143216",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 3.8",
+    "engineCodes": "L27",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143217",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 3.8",
+    "engineCodes": "L27",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143218",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "TRANS",
+    "series": {
+      "title": "TRANS SPORT VAN (UM05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d5ez40lzxdrqf6vlcvoc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/07",
+    "to": "1997/03",
+    "name": "PONTIAC TRANS SPORT VAN (UM05) 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_48321",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VENTURA",
+    "series": {
+      "title": "VENTURA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u8ahheuypj8bzblqcjw6.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1976/09",
+    "to": "1977/12",
+    "name": "PONTIAC VENTURA Coupe 3.8",
+    "engineCodes": "n/a",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_48328",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VENTURA",
+    "series": {
+      "title": "VENTURA Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qit772ydosr7nx9dhqmx.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1976/09",
+    "to": "1977/12",
+    "name": "PONTIAC VENTURA Hatchback 3.8",
+    "engineCodes": "n/a",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_48338",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VENTURA",
+    "series": {
+      "title": "VENTURA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dhjrc4w5o8y9mupo4bgp.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1976/09",
+    "to": "1977/12",
+    "name": "PONTIAC VENTURA Saloon 3.8",
+    "engineCodes": "n/a",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700286",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VIBE",
+    "series": {
+      "title": "VIBE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dpyy4ajomaxvjyw3wsc0.png"
+        }
+      }
+    },
+    "model": "1.8 DOHC 16V 1ZZ-FE (8)",
+    "from": "2002/09",
+    "to": "2008/09",
+    "name": "PONTIAC VIBE 1.8 DOHC 16V 1ZZ-FE (8)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1794",
+    "liters": "1.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_700287",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VIBE",
+    "series": {
+      "title": "VIBE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dpyy4ajomaxvjyw3wsc0.png"
+        }
+      }
+    },
+    "model": "1.8 DOHC 16V 2ZZ-GE (L)",
+    "from": "2002/10",
+    "to": "2006/08",
+    "name": "PONTIAC VIBE 1.8 DOHC 16V 2ZZ-GE (L)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1795",
+    "liters": "1.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700459",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VIBE",
+    "series": {
+      "title": "VIBE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dpyy4ajomaxvjyw3wsc0.png"
+        }
+      }
+    },
+    "model": "1.8 DOHC 16V LAY (8)",
+    "from": "2008/10",
+    "to": "2010/08",
+    "name": "PONTIAC VIBE 1.8 DOHC 16V LAY (8)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1795",
+    "liters": "1.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700284",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VIBE",
+    "series": {
+      "title": "VIBE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dpyy4ajomaxvjyw3wsc0.png"
+        }
+      }
+    },
+    "model": "2.4 DOHC 16V LAX (0)",
+    "from": "2008/10",
+    "to": "2010/08",
+    "name": "PONTIAC VIBE 2.4 DOHC 16V LAX (0)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2362",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700285",
+    "manufacturer": {
+      "title": "PONTIAC"
+    },
+    "family": "VIBE",
+    "series": {
+      "title": "VIBE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dpyy4ajomaxvjyw3wsc0.png"
+        }
+      }
+    },
+    "model": "2.4 GT DOHC 16V LAX (0)",
+    "from": "2009/01",
+    "to": "2010/09",
+    "name": "PONTIAC VIBE 2.4 GT DOHC 16V LAX (0)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2362",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  }
+]

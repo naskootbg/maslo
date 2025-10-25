@@ -1,0 +1,1318 @@
+[
+  {
+    "code": "CAR_13535",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pe21zxjc5znm4wlhc0ip.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Coupe 1.5",
+    "engineCodes": "D15A1",
+    "kw": "63",
+    "hp": "85",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13536",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pe21zxjc5znm4wlhc0ip.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Coupe 1.6",
+    "engineCodes": "D16A3",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13537",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pe21zxjc5znm4wlhc0ip.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Coupe 1.6 i",
+    "engineCodes": "D16A8",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13532",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xl2zvtmhzehxtk3irh3d.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Hatchback 1.5",
+    "engineCodes": "D15A1",
+    "kw": "63",
+    "hp": "85",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13533",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xl2zvtmhzehxtk3irh3d.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Hatchback 1.6",
+    "engineCodes": "D16A1",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13534",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xl2zvtmhzehxtk3irh3d.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Hatchback 1.6 i",
+    "engineCodes": "D16A8",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_700629",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtipjkv7e8zhf1u9kcbs.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "ACURA INTEGRA Hatchback 1.5 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_13527",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odyoomn6qomxt6drwxnp.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Saloon 1.5",
+    "engineCodes": "D15A1",
+    "kw": "63",
+    "hp": "85",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13529",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odyoomn6qomxt6drwxnp.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Saloon 1.6",
+    "engineCodes": "D16A3",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13531",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "INTEGRA",
+    "series": {
+      "title": "INTEGRA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odyoomn6qomxt6drwxnp.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ACURA INTEGRA Saloon 1.6 i",
+    "engineCodes": "D16A8",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13542",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4mzaeanrd54micj0cgb.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1988/01",
+    "to": "1991/08",
+    "name": "ACURA LEGEND 2.0",
+    "engineCodes": "C20A",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35025",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4mzaeanrd54micj0cgb.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1986/01",
+    "to": "1987/12",
+    "name": "ACURA LEGEND 2.5",
+    "engineCodes": "C25A1",
+    "kw": "113",
+    "hp": "153",
+    "ccm": "2493",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13544",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4mzaeanrd54micj0cgb.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1986/01",
+    "to": "1987/12",
+    "name": "ACURA LEGEND 2.5",
+    "engineCodes": "C25A1",
+    "kw": "122",
+    "hp": "165",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11143",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4mzaeanrd54micj0cgb.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "1987/01",
+    "to": "1991/08",
+    "name": "ACURA LEGEND 2.7",
+    "engineCodes": "C27A1",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13545",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4mzaeanrd54micj0cgb.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "1987/01",
+    "to": "1991/08",
+    "name": "ACURA LEGEND 2.7",
+    "engineCodes": "C27A1",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35022",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uwsndemzjeqyrmvrzfjd.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1987/01",
+    "to": "1987/12",
+    "name": "ACURA LEGEND Coupe 2.5",
+    "engineCodes": "C25A1",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13546",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uwsndemzjeqyrmvrzfjd.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "1987/01",
+    "to": "1991/08",
+    "name": "ACURA LEGEND Coupe 2.7",
+    "engineCodes": "C27A1",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13547",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jrzlybvavmsqc3heo3ct.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1991/08",
+    "to": "1996/08",
+    "name": "ACURA LEGEND II 3.2",
+    "engineCodes": "C32A",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3206",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13548",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "LEGEND",
+    "series": {
+      "title": "LEGEND II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cjlo02pm3r0syh1jcav1.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1991/08",
+    "to": "1996/08",
+    "name": "ACURA LEGEND II Coupe 3.2",
+    "engineCodes": "C32A2",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3206",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13895",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lab68zq6ugqe3lp0ppqo.png"
+        }
+      }
+    },
+    "model": "3.5 All-wheel Drive",
+    "from": "2001/03",
+    "to": "2005/12",
+    "name": "ACURA MDX (YD1) 3.5 All-wheel Drive",
+    "engineCodes": "J35A3",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_23776",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lab68zq6ugqe3lp0ppqo.png"
+        }
+      }
+    },
+    "model": "3.5 All-wheel Drive",
+    "from": "2005/08",
+    "to": "2006/09",
+    "name": "ACURA MDX (YD1) 3.5 All-wheel Drive",
+    "engineCodes": "J35A4",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22160",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lab68zq6ugqe3lp0ppqo.png"
+        }
+      }
+    },
+    "model": "3.5 All-wheel Drive",
+    "from": "2000/08",
+    "to": "2005/12",
+    "name": "ACURA MDX (YD1) 3.5 All-wheel Drive",
+    "engineCodes": "J35A4",
+    "kw": "193",
+    "hp": "262",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_28435",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u1jikv4nhc2uzvnuuqtk.png"
+        }
+      }
+    },
+    "model": "3.7 AWD",
+    "from": "2006/10",
+    "to": "2013/04",
+    "name": "ACURA MDX (YD2) 3.7 AWD",
+    "engineCodes": "J37A2",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "3664",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_26770",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u1jikv4nhc2uzvnuuqtk.png"
+        }
+      }
+    },
+    "model": "3.7 AWD",
+    "from": "2006/10",
+    "to": "2013/04",
+    "name": "ACURA MDX (YD2) 3.7 AWD",
+    "engineCodes": "J37A2",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "3664",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_55247",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u1jikv4nhc2uzvnuuqtk.png"
+        }
+      }
+    },
+    "model": "3.7 AWD",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "ACURA MDX (YD2) 3.7 AWD",
+    "engineCodes": "J37A1",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3664",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100513",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xmtbdfesfed0jww6gwyp.png"
+        }
+      }
+    },
+    "model": "3.5 AWD",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "ACURA MDX (YD_) 3.5 AWD",
+    "engineCodes": "J35Y5",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117337",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xmtbdfesfed0jww6gwyp.png"
+        }
+      }
+    },
+    "model": "3.5 iVtec AWD",
+    "from": "2014/01",
+    "to": "2017/12",
+    "name": "ACURA MDX (YD_) 3.5 iVtec AWD",
+    "engineCodes": "J35Y5",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700559",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "MDX",
+    "series": {
+      "title": "MDX (YD_, YE_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2016/09",
+    "to": "n/a",
+    "name": "ACURA MDX (YD_, YE_) 3.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3500",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_13562",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "NSX",
+    "series": {
+      "title": "NSX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v7tqjilcrz44ldzosdb4.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1990/01",
+    "to": "1997/08",
+    "name": "ACURA NSX 3.0",
+    "engineCodes": "C30A3",
+    "kw": "201",
+    "hp": "274",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13573",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "NSX",
+    "series": {
+      "title": "NSX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v7tqjilcrz44ldzosdb4.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1997/08",
+    "to": "2005/12",
+    "name": "ACURA NSX 3.2",
+    "engineCodes": "C32B2",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "3179",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13566",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "NSX",
+    "series": {
+      "title": "NSX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v7tqjilcrz44ldzosdb4.png"
+        }
+      }
+    },
+    "model": "R 3.0",
+    "from": "1992/01",
+    "to": "1997/08",
+    "name": "ACURA NSX R 3.0",
+    "engineCodes": "C30A4",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13579",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "NSX",
+    "series": {
+      "title": "NSX Targa (NA1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o1jwmikugy57yhewbuz7.png"
+        }
+      }
+    },
+    "model": "T 3.0",
+    "from": "1995/01",
+    "to": "1997/12",
+    "name": "ACURA NSX Targa (NA1) T 3.0",
+    "engineCodes": "C30A4",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_700533",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RDX",
+    "series": {
+      "title": "RDX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssji6bvpvgewzymwca6q.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2011/09",
+    "to": "2018/08",
+    "name": "ACURA RDX 3.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3500",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_55246",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RDX",
+    "series": {
+      "title": "RDX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zo81wynqnxzof542skl2.png"
+        }
+      }
+    },
+    "model": "3.5 AWD",
+    "from": "2012/01",
+    "to": "2015/08",
+    "name": "ACURA RDX 3.5 AWD",
+    "engineCodes": "J35Z2",
+    "kw": "204",
+    "hp": "277",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22231",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RL",
+    "series": {
+      "title": "RL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wikqxbjbkdyrh9ubhror.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1995/10",
+    "to": "2000/09",
+    "name": "ACURA RL 3.5",
+    "engineCodes": "C35A2",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3474",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22232",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RL",
+    "series": {
+      "title": "RL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wikqxbjbkdyrh9ubhror.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2000/10",
+    "to": "2004/09",
+    "name": "ACURA RL 3.5",
+    "engineCodes": "C35A5",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "3474",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24662",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RL",
+    "series": {
+      "title": "RL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c4odwxj5murleozwtw9z.png"
+        }
+      }
+    },
+    "model": "3.5 iVtec AWD",
+    "from": "2005/08",
+    "to": "2008/12",
+    "name": "ACURA RL 3.5 iVtec AWD",
+    "engineCodes": "J35A6",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22238",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "RSX",
+    "series": {
+      "title": "RSX Coupe (DC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzalhmgtftujiywfucgk.png"
+        }
+      }
+    },
+    "model": "2.0 Sport",
+    "from": "2001/10",
+    "to": "2006/10",
+    "name": "ACURA RSX Coupe (DC_) 2.0 Sport",
+    "engineCodes": "K20A3",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_22362",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TL",
+    "series": {
+      "title": "TL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bhjs0usrqre1tfz6wn8u.png"
+        }
+      }
+    },
+    "model": "3.2 Type S",
+    "from": "2001/06",
+    "to": "2003/09",
+    "name": "ACURA TL 3.2 Type S",
+    "engineCodes": "J32A4",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "3210",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_55244",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TL",
+    "series": {
+      "title": "TL (UA8, UA9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gyjyrqsbdx9hunabeiyf.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "ACURA TL (UA8, UA9) 3.5",
+    "engineCodes": "J35Z6",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_55245",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TL",
+    "series": {
+      "title": "TL (UA8, UA9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gyjyrqsbdx9hunabeiyf.png"
+        }
+      }
+    },
+    "model": "3.7 AWD",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "ACURA TL (UA8, UA9) 3.7 AWD",
+    "engineCodes": "J37A4",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3664",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24664",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TL",
+    "series": {
+      "title": "TL (UC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q075xtmyecyv9orj9aiz.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2005/08",
+    "to": "2008/12",
+    "name": "ACURA TL (UC_) 3.2",
+    "engineCodes": "J32A5",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3210",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22363",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TL",
+    "series": {
+      "title": "TL (UC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q075xtmyecyv9orj9aiz.png"
+        }
+      }
+    },
+    "model": "3.2 S",
+    "from": "2003/10",
+    "to": "2008/12",
+    "name": "ACURA TL (UC_) 3.2 S",
+    "engineCodes": "J32A5",
+    "kw": "198",
+    "hp": "269",
+    "ccm": "3210",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_108755",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TLX",
+    "series": {
+      "title": "TLX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q6knujcjqjfry6i9odxb.png"
+        }
+      }
+    },
+    "model": "2.4 i-VTEC",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "ACURA TLX 2.4 i-VTEC",
+    "engineCodes": "K24W7",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2356",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_108023",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TLX",
+    "series": {
+      "title": "TLX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q6knujcjqjfry6i9odxb.png"
+        }
+      }
+    },
+    "model": "3.5 i-VTEC AWD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "ACURA TLX 3.5 i-VTEC AWD",
+    "engineCodes": "J35Y6",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "3471",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22380",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TSX",
+    "series": {
+      "title": "TSX (CL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d8z8op969pcdtdfn3nun.png"
+        }
+      }
+    },
+    "model": "2.4 Vtec",
+    "from": "2003/10",
+    "to": "2008/12",
+    "name": "ACURA TSX (CL_) 2.4 Vtec",
+    "engineCodes": "K24A2",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2354",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700439",
+    "manufacturer": {
+      "title": "ACURA"
+    },
+    "family": "TSX",
+    "series": {
+      "title": "TSX (CL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d8z8op969pcdtdfn3nun.png"
+        }
+      }
+    },
+    "model": "3.5 Vtec",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "ACURA TSX (CL_) 3.5 Vtec",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3500",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  }
+]

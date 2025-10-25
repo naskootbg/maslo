@@ -1,0 +1,2606 @@
+[
+  {
+    "code": "CAR_700650",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/anfv1ej02qqprww6km9m.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "GMC ACADIA 2.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700651",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/anfv1ej02qqprww6km9m.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "GMC ACADIA 3.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_50997",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA (T_14)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyqjypmo59oqqhmwsh61.png"
+        }
+      }
+    },
+    "model": "3.6 AWD (TV14)",
+    "from": "2006/09",
+    "to": "2008/12",
+    "name": "GMC ACADIA (T_14) 3.6 AWD (TV14)",
+    "engineCodes": "LY7",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106927",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA (T_14)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyqjypmo59oqqhmwsh61.png"
+        }
+      }
+    },
+    "model": "3.6 DI AWD (TV14)",
+    "from": "2009/01",
+    "to": "2017/03",
+    "name": "GMC ACADIA (T_14) 3.6 DI AWD (TV14)",
+    "engineCodes": "LLT",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106926",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA (T_14)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyqjypmo59oqqhmwsh61.png"
+        }
+      }
+    },
+    "model": "3.6 DI (TR14)",
+    "from": "2009/01",
+    "to": "2017/03",
+    "name": "GMC ACADIA (T_14) 3.6 DI (TR14)",
+    "engineCodes": "LLT",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_50996",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ACADIA",
+    "series": {
+      "title": "ACADIA (T_14)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyqjypmo59oqqhmwsh61.png"
+        }
+      }
+    },
+    "model": "3.6 (TR14)",
+    "from": "2006/09",
+    "to": "2008/12",
+    "name": "GMC ACADIA (T_14) 3.6 (TR14)",
+    "engineCodes": "LY7",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700543",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "CANYON",
+    "series": {
+      "title": "CANYON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwfjhqbfj1qseffcynhq.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "2014/08",
+    "to": "2019/09",
+    "name": "GMC CANYON 2.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700544",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "CANYON",
+    "series": {
+      "title": "CANYON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwfjhqbfj1qseffcynhq.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2014/08",
+    "to": "2019/09",
+    "name": "GMC CANYON 3.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_51003",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ENVOY",
+    "series": {
+      "title": "ENVOY SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/noz0dhaqzbe0p6d8nnmu.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2001/09",
+    "to": "2009/12",
+    "name": "GMC ENVOY SUV 4.2",
+    "engineCodes": "LL8(254CUL6)",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4157",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_51002",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "ENVOY",
+    "series": {
+      "title": "ENVOY SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/noz0dhaqzbe0p6d8nnmu.png"
+        }
+      }
+    },
+    "model": "4.2 4WD",
+    "from": "2001/09",
+    "to": "2009/12",
+    "name": "GMC ENVOY SUV 4.2 4WD",
+    "engineCodes": "LL8(254CUL6)",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4157",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_26923",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "G",
+    "series": {
+      "title": "G SERIE Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rin2ypqiprf3nfhmbqhr.png"
+        }
+      }
+    },
+    "model": "4.1",
+    "from": "1975/03",
+    "to": "1984/03",
+    "name": "GMC G SERIE Van 4.1",
+    "engineCodes": "L22",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "4093",
+    "liters": "4.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_26924",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "G",
+    "series": {
+      "title": "G SERIE Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rin2ypqiprf3nfhmbqhr.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1978/10",
+    "to": "1984/03",
+    "name": "GMC G SERIE Van 5.0",
+    "engineCodes": "LG4",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_30602",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "JIMMY",
+    "series": {
+      "title": "JIMMY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrtctluzc9wy8sbypqu8.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "1994/10",
+    "to": "2002/09",
+    "name": "GMC JIMMY 4.3",
+    "engineCodes": "L35(262CUL6)",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30601",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "JIMMY",
+    "series": {
+      "title": "JIMMY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrtctluzc9wy8sbypqu8.png"
+        }
+      }
+    },
+    "model": "4.3 AWD",
+    "from": "1994/10",
+    "to": "2002/09",
+    "name": "GMC JIMMY 4.3 AWD",
+    "engineCodes": "L35(262CUL6), LU3",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22094",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "S15",
+    "series": {
+      "title": "S15 JIMMY SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tstvgbeczhfeqdqpuxcf.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "1989/01",
+    "to": "1994/12",
+    "name": "GMC S15 JIMMY SUV 4.3",
+    "engineCodes": "LB4",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22095",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "S15",
+    "series": {
+      "title": "S15 JIMMY SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tstvgbeczhfeqdqpuxcf.png"
+        }
+      }
+    },
+    "model": "4.3 AWD",
+    "from": "1989/01",
+    "to": "1994/12",
+    "name": "GMC S15 JIMMY SUV 4.3 AWD",
+    "engineCodes": "LB4",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_116757",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAFARI",
+    "series": {
+      "title": "SAFARI Extended Passenger Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "1991/09",
+    "to": "1994/12",
+    "name": "GMC SAFARI Extended Passenger Van 4.3",
+    "engineCodes": "L35(262CUL6)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_58521",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAFARI",
+    "series": {
+      "title": "SAFARI Extended Passenger Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.3 AWD",
+    "from": "1994/09",
+    "to": "2005/12",
+    "name": "GMC SAFARI Extended Passenger Van 4.3 AWD",
+    "engineCodes": "L35(262CUL6), LU3",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_130937",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAFARI",
+    "series": {
+      "title": "SAFARI Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "1984/09",
+    "to": "1986/12",
+    "name": "GMC SAFARI Standard Cargo Van 4.3",
+    "engineCodes": "LB4",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_116759",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAFARI",
+    "series": {
+      "title": "SAFARI Standard Passenger Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "1991/09",
+    "to": "1994/12",
+    "name": "GMC SAFARI Standard Passenger Van 4.3",
+    "engineCodes": "L35(262CUL6)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_53025",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAFARI",
+    "series": {
+      "title": "SAFARI Standard Passenger Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aykmkcq9aekaogjqrjb5.png"
+        }
+      }
+    },
+    "model": "4.3 AWD",
+    "from": "1996/09",
+    "to": "2005/12",
+    "name": "GMC SAFARI Standard Passenger Van 4.3 AWD",
+    "engineCodes": "L35(262CUL6), LU3",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "4300",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_114073",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 1500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3 AWD",
+    "from": "2002/09",
+    "to": "2004/12",
+    "name": "GMC SAVANA 1500 Standard Cargo Van 5.3 AWD",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_43682",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 1500 Standard Passenger Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ojc5v6pooa0hgcuhb7xg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2004/09",
+    "to": "2007/12",
+    "name": "GMC SAVANA 1500 Standard Passenger Van 5.3",
+    "engineCodes": "LM7",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_43703",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 2500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cjb56vuuvjtpz0uqxlqo.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2002/09",
+    "to": "2004/12",
+    "name": "GMC SAVANA 2500 Extended Cargo Van 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_53749",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 2500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cjb56vuuvjtpz0uqxlqo.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2007/09",
+    "to": "2013/12",
+    "name": "GMC SAVANA 2500 Extended Cargo Van 6.0",
+    "engineCodes": "LY6",
+    "kw": "241",
+    "hp": "328",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_53032",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 2500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ratdfytmkppsyvp3ukpj.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2002/09",
+    "to": "2004/12",
+    "name": "GMC SAVANA 2500 Standard Cargo Van 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_53752",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 2500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ratdfytmkppsyvp3ukpj.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2007/09",
+    "to": "2013/12",
+    "name": "GMC SAVANA 2500 Standard Cargo Van 6.0",
+    "engineCodes": "L96, LY6",
+    "kw": "241",
+    "hp": "328",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_700671",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 TD",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "GMC SAVANA 3500 Extended Cargo Van 6.6 TD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_114127",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lf9wb37luqqz5xto6lmm.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2002/09",
+    "to": "2007/12",
+    "name": "GMC SAVANA 3500 Extended Cargo Van 6.0",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_53767",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lf9wb37luqqz5xto6lmm.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2007/09",
+    "to": "2013/12",
+    "name": "GMC SAVANA 3500 Extended Cargo Van 6.0",
+    "engineCodes": "LY6",
+    "kw": "241",
+    "hp": "328",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_52110",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Extended Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lf9wb37luqqz5xto6lmm.png"
+        }
+      }
+    },
+    "model": "6.6 D",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "GMC SAVANA 3500 Extended Cargo Van 6.6 D",
+    "engineCodes": "LGH, LLY, LMM",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "6599",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125415",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfarbnnotckbuvku5zm1.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2002/09",
+    "to": "2004/12",
+    "name": "GMC SAVANA 3500 Standard Cargo Van 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_51026",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfarbnnotckbuvku5zm1.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2002/09",
+    "to": "2007/12",
+    "name": "GMC SAVANA 3500 Standard Cargo Van 6.0",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_53755",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfarbnnotckbuvku5zm1.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2007/09",
+    "to": "2013/12",
+    "name": "GMC SAVANA 3500 Standard Cargo Van 6.0",
+    "engineCodes": "LY6",
+    "kw": "241",
+    "hp": "328",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_51025",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SAVANA",
+    "series": {
+      "title": "SAVANA 3500 Standard Cargo Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfarbnnotckbuvku5zm1.png"
+        }
+      }
+    },
+    "model": "6.6 D",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "GMC SAVANA 3500 Standard Cargo Van 6.6 D",
+    "engineCodes": "LGH, LLY, LMM",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "6599",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_700318",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixqpncmgpggcievlrfir.png"
+        }
+      }
+    },
+    "model": "4.3 V6 FI 262CID (W) OHV",
+    "from": "1999/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 4.3 V6 FI 262CID (W) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700319",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixqpncmgpggcievlrfir.png"
+        }
+      }
+    },
+    "model": "4.8 V8 294CID FI (V) OHV",
+    "from": "1999/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 4.8 V8 294CID FI (V) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700320",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixqpncmgpggcievlrfir.png"
+        }
+      }
+    },
+    "model": "5.3 V8 323CIDcid FI (T) OHV",
+    "from": "1999/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 5.3 V8 323CIDcid FI (T) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5300",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700321",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixqpncmgpggcievlrfir.png"
+        }
+      }
+    },
+    "model": "6.0 V8 364CID FI (U) OHV",
+    "from": "1999/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 6.0 V8 364CID FI (U) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6000",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700413",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dqvxbwwqhhteltnn4rsg.png"
+        }
+      }
+    },
+    "model": "4.3 V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "GMC SIERRA 4.3 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700412",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dqvxbwwqhhteltnn4rsg.png"
+        }
+      }
+    },
+    "model": "4.8 V8",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "GMC SIERRA 4.8 V8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700414",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dqvxbwwqhhteltnn4rsg.png"
+        }
+      }
+    },
+    "model": "5.3 V8",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GMC SIERRA 5.3 V8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700415",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dqvxbwwqhhteltnn4rsg.png"
+        }
+      }
+    },
+    "model": "6.2 V8",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GMC SIERRA 6.2 V8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24876",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awcw4mqrvz1n99d3smtc.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1998/10",
+    "to": "2007/12",
+    "name": "GMC SIERRA 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_25228",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awcw4mqrvz1n99d3smtc.png"
+        }
+      }
+    },
+    "model": "5.3 4x4",
+    "from": "1998/10",
+    "to": "2007/12",
+    "name": "GMC SIERRA 5.3 4x4",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107428",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iuakpfy1lhtmdgwojhsw.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 5.3 4WD",
+    "engineCodes": "L83(325CUV8), L8B",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106912",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iuakpfy1lhtmdgwojhsw.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 6.2",
+    "engineCodes": "L86",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_141111",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vnkn4lesj1n0yp4llopf.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 3.0 D",
+    "engineCodes": "LM2",
+    "kw": "207",
+    "hp": "281",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_141112",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vnkn4lesj1n0yp4llopf.png"
+        }
+      }
+    },
+    "model": "3.0 D 4WD",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 3.0 D 4WD",
+    "engineCodes": "LM2",
+    "kw": "207",
+    "hp": "281",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_152193",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vnkn4lesj1n0yp4llopf.png"
+        }
+      }
+    },
+    "model": "3.0 D 4WD",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 3.0 D 4WD",
+    "engineCodes": "LZ0",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_139586",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vnkn4lesj1n0yp4llopf.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 5.3 4WD",
+    "engineCodes": "L82(325CUV8), L84(325CUV8)",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5327",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_139592",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vnkn4lesj1n0yp4llopf.png"
+        }
+      }
+    },
+    "model": "6.2 4WD",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Crew Cab Pickup 6.2 4WD",
+    "engineCodes": "L87(376CUV8)",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107430",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 1500 Extended Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqcmbgeafyid9nxhs4ai.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "GMC SIERRA 1500 Extended Cab Pickup 5.3 4WD",
+    "engineCodes": "L83(325CUV8), L8B",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700635",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 2500 Cab & Chassis 6.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700636",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 TD",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 2500 Cab & Chassis 6.6 TD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700672",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 2500 HD Cab & Chassis 6.0",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6000",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700673",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 TD",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 2500 HD Cab & Chassis 6.6 TD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_121630",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghnk2ds3v2cwvnppqbrm.png"
+        }
+      }
+    },
+    "model": "6.6 D 4WD",
+    "from": "2006/09",
+    "to": "2007/12",
+    "name": "GMC SIERRA 2500 HD Crew Cab Pickup 6.6 D 4WD",
+    "engineCodes": "LBZ",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "6599",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_135842",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Extended Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dwdl4buqxgwztwuhux97.png"
+        }
+      }
+    },
+    "model": "6.0 CNG 4WD",
+    "from": "2001/09",
+    "to": "2005/12",
+    "name": "GMC SIERRA 2500 HD Extended Cab Pickup 6.0 CNG 4WD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Compressed Natural Gas (CNG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_121632",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Extended Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dwdl4buqxgwztwuhux97.png"
+        }
+      }
+    },
+    "model": "6.6 D 4WD",
+    "from": "2006/09",
+    "to": "2007/12",
+    "name": "GMC SIERRA 2500 HD Extended Cab Pickup 6.6 D 4WD",
+    "engineCodes": "LBZ",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "6599",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_121627",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 2500 HD Standard Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 D 4WD",
+    "from": "2001/01",
+    "to": "2007/12",
+    "name": "GMC SIERRA 2500 HD Standard Cab Pickup 6.6 D 4WD",
+    "engineCodes": "LBZ",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "6599",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700637",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 3500 Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 3500 Cab & Chassis 6.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700638",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 3500 Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 TD",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 3500 Cab & Chassis 6.6 TD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700674",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 3500 HD Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 3500 HD Cab & Chassis 6.0",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6000",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700675",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA 3500 HD Cab & Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.6 TD",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "GMC SIERRA 3500 HD Cab & Chassis 6.6 TD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6600",
+    "liters": "6.6",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_107686",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "GMC SIERRA Crew Cab Pickup 5.3 4WD",
+    "engineCodes": "L83(325CUV8)",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_25229",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA Extended Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkqqb3mxp8f7ayxzq6nn.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "1998/10",
+    "to": "2007/12",
+    "name": "GMC SIERRA Extended Cab Pickup 6.0 AWD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107685",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "SIERRA",
+    "series": {
+      "title": "SIERRA Standard Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "GMC SIERRA Standard Cab Pickup 5.3 4WD",
+    "engineCodes": "L83(325CUV8)",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_31485",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "TERRAIN",
+    "series": {
+      "title": "TERRAIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssfo6b65rgxu5ky9hp7f.png"
+        }
+      }
+    },
+    "model": "3.0 Flexfuel DI AWD",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "GMC TERRAIN 3.0 Flexfuel DI AWD",
+    "engineCodes": "LF1",
+    "kw": "197",
+    "hp": "268",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700551",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "TERRAIN",
+    "series": {
+      "title": "TERRAIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jz7seayavksvu43gapbh.png"
+        }
+      }
+    },
+    "model": "1.5T",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "GMC TERRAIN 1.5T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700552",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "TERRAIN",
+    "series": {
+      "title": "TERRAIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jz7seayavksvu43gapbh.png"
+        }
+      }
+    },
+    "model": "2.0T",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "GMC TERRAIN 2.0T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700322",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qe2su5naldnosg6yhbkz.png"
+        }
+      }
+    },
+    "model": "4.8 V8 294CID FI (V) OHV",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "GMC YUKON 4.8 V8 294CID FI (V) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4800",
+    "liters": "4.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700323",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qe2su5naldnosg6yhbkz.png"
+        }
+      }
+    },
+    "model": "5.3 V8 323CID FI (T) OHV",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "GMC YUKON 5.3 V8 323CID FI (T) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5300",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700317",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qe2su5naldnosg6yhbkz.png"
+        }
+      }
+    },
+    "model": "6.0 V8 364CID FI (U) OHV",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "GMC YUKON 6.0 V8 364CID FI (U) OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700324",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qe2su5naldnosg6yhbkz.png"
+        }
+      }
+    },
+    "model": "8.1 V8 496CID FI (G)",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "GMC YUKON 8.1 V8 496CID FI (G)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "8100",
+    "liters": "8.1",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700410",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vs7wn6rvyzvvsvsbwtbs.png"
+        }
+      }
+    },
+    "model": "4.8 V8",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GMC YUKON 4.8 V8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700582",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vs7wn6rvyzvvsvsbwtbs.png"
+        }
+      }
+    },
+    "model": "5.3 V8 4WD",
+    "from": "2014/09",
+    "to": "2020/08",
+    "name": "GMC YUKON 5.3 V8 4WD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5300",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700411",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vs7wn6rvyzvvsvsbwtbs.png"
+        }
+      }
+    },
+    "model": "5.3 V8 Flex",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GMC YUKON 5.3 V8 Flex",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700583",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vs7wn6rvyzvvsvsbwtbs.png"
+        }
+      }
+    },
+    "model": "6.2 V8 4WD",
+    "from": "2014/09",
+    "to": "2020/08",
+    "name": "GMC YUKON 6.2 V8 4WD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6200",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_25230",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i4j5aunlrn0diet1ajrf.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "1991/04",
+    "to": "1995/12",
+    "name": "GMC YUKON 5.7 AWD",
+    "engineCodes": "LO5",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_25231",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i4j5aunlrn0diet1ajrf.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "1991/04",
+    "to": "1996/08",
+    "name": "GMC YUKON 5.7 AWD",
+    "engineCodes": "LO5",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44095",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i4j5aunlrn0diet1ajrf.png"
+        }
+      }
+    },
+    "model": "6.5 D 4WD",
+    "from": "1993/09",
+    "to": "1997/12",
+    "name": "GMC YUKON 6.5 D 4WD",
+    "engineCodes": "L56",
+    "kw": "134",
+    "hp": "182",
+    "ccm": "6483",
+    "liters": "6.5",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44100",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w67ip1tdruanhknywypj.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2000/09",
+    "to": "2004/12",
+    "name": "GMC YUKON 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44101",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w67ip1tdruanhknywypj.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2000/09",
+    "to": "2004/12",
+    "name": "GMC YUKON 5.3 4WD",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700617",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT1UG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "GMC YUKON (GMT1UG) 3.0 D",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700618",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT1UG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5,3",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "GMC YUKON (GMT1UG) 5,3",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5300",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700619",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT1UG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "GMC YUKON (GMT1UG) 6.2",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6200",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_107627",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT900)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s2qpd6gchbrtqhyk5jee.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2006/09",
+    "to": "2010/12",
+    "name": "GMC YUKON (GMT900) 5.3",
+    "engineCodes": "LY5(325CUV8)",
+    "kw": "239",
+    "hp": "325",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_53925",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT900)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s2qpd6gchbrtqhyk5jee.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2008/09",
+    "to": "2009/12",
+    "name": "GMC YUKON (GMT900) 6.2",
+    "engineCodes": "L92",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_55219",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON (GMT900)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s2qpd6gchbrtqhyk5jee.png"
+        }
+      }
+    },
+    "model": "6.2 4WD",
+    "from": "2010/09",
+    "to": "2014/07",
+    "name": "GMC YUKON (GMT900) 6.2 4WD",
+    "engineCodes": "L92",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44120",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON XL 1500",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1999/09",
+    "to": "2005/12",
+    "name": "GMC YUKON XL 1500 5.3",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44128",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON XL 1500",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2003/09",
+    "to": "2005/12",
+    "name": "GMC YUKON XL 1500 5.3",
+    "engineCodes": "L59",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44121",
+    "manufacturer": {
+      "title": "GMC"
+    },
+    "family": "YUKON",
+    "series": {
+      "title": "YUKON XL 1500",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "1999/09",
+    "to": "2005/12",
+    "name": "GMC YUKON XL 1500 5.3 4WD",
+    "engineCodes": "LM7",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

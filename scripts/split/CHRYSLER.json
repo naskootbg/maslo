@@ -1,0 +1,7310 @@
+[
+  {
+    "code": "CAR_700517",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ua4kcdlnnzielvmztkiw.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2007/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 200 Convertible 2.0 CRD",
+    "engineCodes": "ECD",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "Diesel/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_59930",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ua4kcdlnnzielvmztkiw.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2011/01",
+    "to": "2014/12",
+    "name": "CHRYSLER 200 Convertible 2.4",
+    "engineCodes": "ED3, EDG",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108051",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ua4kcdlnnzielvmztkiw.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "2012/12",
+    "name": "CHRYSLER 200 Convertible 3.6",
+    "engineCodes": "ERB",
+    "kw": "211",
+    "hp": "287",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_51421",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ua4kcdlnnzielvmztkiw.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "CHRYSLER 200 Convertible 3.6 Flexfuel",
+    "engineCodes": "ERB",
+    "kw": "211",
+    "hp": "287",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_59929",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fguegudueltly1xyr76v.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2011/01",
+    "to": "2015/12",
+    "name": "CHRYSLER 200 Saloon 2.4",
+    "engineCodes": "ED3, EDG",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_51419",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fguegudueltly1xyr76v.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "CHRYSLER 200 Saloon 3.6 Flexfuel",
+    "engineCodes": "ERB",
+    "kw": "211",
+    "hp": "287",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_107112",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h75nbunoug4coddlqgva.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "CHRYSLER 200 Saloon 2.4",
+    "engineCodes": "EDG",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_106491",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h75nbunoug4coddlqgva.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2014/06",
+    "to": "n/a",
+    "name": "CHRYSLER 200 Saloon 2.4",
+    "engineCodes": "ED6",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700327",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300",
+    "series": {
+      "title": "300 C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nv0rt6wgojoaj7xddtc0.png"
+        }
+      }
+    },
+    "model": "2.7 V6 167CID",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 300 C 2.7 V6 167CID",
+    "engineCodes": "n/a",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700328",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300",
+    "series": {
+      "title": "300 C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nv0rt6wgojoaj7xddtc0.png"
+        }
+      }
+    },
+    "model": "3.5 V6 215 CID",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 300 C 3.5 V6 215 CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700329",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300",
+    "series": {
+      "title": "300 C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nv0rt6wgojoaj7xddtc0.png"
+        }
+      }
+    },
+    "model": "5.7 V8 345CID",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 300 C 5.7 V8 345CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700330",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300",
+    "series": {
+      "title": "300 C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nv0rt6wgojoaj7xddtc0.png"
+        }
+      }
+    },
+    "model": "6.1",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 300 C 6.1",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6059",
+    "liters": "6.1",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_57527",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 3.0 CRD",
+    "engineCodes": "EXF",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59348",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 3.6",
+    "engineCodes": "ERB",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59395",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/07",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 3.6",
+    "engineCodes": "ERB",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124830",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 3.6",
+    "engineCodes": "ERB",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59932",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 3.6",
+    "engineCodes": "ERB",
+    "kw": "218",
+    "hp": "296",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700539",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2011/09",
+    "to": "2018/12",
+    "name": "CHRYSLER 300C (LX) 5.7",
+    "engineCodes": "EZH",
+    "kw": "270",
+    "hp": "368",
+    "ccm": "5698",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59347",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hby59jxam3e5i9z6g5xb.png"
+        }
+      }
+    },
+    "model": "6.4",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX) 6.4",
+    "engineCodes": "ESG",
+    "kw": "347",
+    "hp": "472",
+    "ccm": "6417",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9593",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2007/01",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 2.7",
+    "engineCodes": "EES",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17956",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2004/09",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 2.7",
+    "engineCodes": "EER",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19059",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2005/09",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 3.0 CRD",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8509",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "3.0 V6 CRD",
+    "from": "2010/11",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 3.0 V6 CRD",
+    "engineCodes": "EXL",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17957",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2004/09",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 3.5",
+    "engineCodes": "EGG",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22006",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "3.5 AWD",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C (LX, LE) 3.5 AWD",
+    "engineCodes": "EGG",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17958",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2004/09",
+    "to": "2008/12",
+    "name": "CHRYSLER 300C (LX, LE) 5.7",
+    "engineCodes": "EZB, EZD, EZH",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127701",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2009/05",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C (LX, LE) 5.7",
+    "engineCodes": "EZH",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59933",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2008/09",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX, LE) 5.7",
+    "engineCodes": "EZH",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_101159",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "2008/09",
+    "to": "n/a",
+    "name": "CHRYSLER 300C (LX, LE) 5.7 AWD",
+    "engineCodes": "EZH",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21586",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/abtxbeexigmsoasmzbpp.png"
+        }
+      }
+    },
+    "model": "6.1 SRT8",
+    "from": "2005/06",
+    "to": "2012/11",
+    "name": "CHRYSLER 300C (LX, LE) 6.1 SRT8",
+    "engineCodes": "ESF",
+    "kw": "317",
+    "hp": "431",
+    "ccm": "6059",
+    "liters": "6.1",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9594",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2007/01",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 2.7",
+    "engineCodes": "EES",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19060",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 2.7",
+    "engineCodes": "EER",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_700365",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "2.7 V6 24V",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CHRYSLER 300C Touring (LX, LE) 2.7 V6 24V",
+    "engineCodes": "n/a",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_19063",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 3.0 CRD",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19061",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 3.5",
+    "engineCodes": "EGG",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19064",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "3.5 AWD",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 3.5 AWD",
+    "engineCodes": "EGG",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19062",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 5.7",
+    "engineCodes": "EZB, EZD, EZH",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19822",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "2005/04",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 5.7 AWD",
+    "engineCodes": "EZB, EZH",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19823",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300C",
+    "series": {
+      "title": "300C Touring (LX, LE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/batj8xwybv9hqm2ap2ou.png"
+        }
+      }
+    },
+    "model": "6.1 SRT8",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "CHRYSLER 300C Touring (LX, LE) 6.1 SRT8",
+    "engineCodes": "ESF",
+    "kw": "317",
+    "hp": "431",
+    "ccm": "6059",
+    "liters": "6.1",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9472",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300M",
+    "series": {
+      "title": "300M (LR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpsd8yoznyjvejwdmfyn.png"
+        }
+      }
+    },
+    "model": "2.7 V6 24V",
+    "from": "1998/11",
+    "to": "2000/08",
+    "name": "CHRYSLER 300M (LR) 2.7 V6 24V",
+    "engineCodes": "EER",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15424",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300M",
+    "series": {
+      "title": "300M (LR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpsd8yoznyjvejwdmfyn.png"
+        }
+      }
+    },
+    "model": "2.7 V6 24V",
+    "from": "2000/08",
+    "to": "2004/09",
+    "name": "CHRYSLER 300M (LR) 2.7 V6 24V",
+    "engineCodes": "EER",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15425",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300M",
+    "series": {
+      "title": "300M (LR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpsd8yoznyjvejwdmfyn.png"
+        }
+      }
+    },
+    "model": "3.5 V6 24V",
+    "from": "2000/08",
+    "to": "2004/09",
+    "name": "CHRYSLER 300M (LR) 3.5 V6 24V",
+    "engineCodes": "EGG",
+    "kw": "185",
+    "hp": "252",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9471",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "300M",
+    "series": {
+      "title": "300M (LR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpsd8yoznyjvejwdmfyn.png"
+        }
+      }
+    },
+    "model": "3.5 V6 24V",
+    "from": "1998/07",
+    "to": "2000/08",
+    "name": "CHRYSLER 300M (LR) 3.5 V6 24V",
+    "engineCodes": "EGG",
+    "kw": "187",
+    "hp": "254",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700347",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dash3qyzhrpcbb9brnp4.png"
+        }
+      }
+    },
+    "model": "3.7 V6 226CID vinK",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "CHRYSLER ASPEN 3.7 V6 226CID vinK",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700263",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dash3qyzhrpcbb9brnp4.png"
+        }
+      }
+    },
+    "model": "4.7L V8 285 CID",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "CHRYSLER ASPEN 4.7L V8 285 CID",
+    "engineCodes": "n/a",
+    "kw": "173",
+    "hp": "235",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700264",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dash3qyzhrpcbb9brnp4.png"
+        }
+      }
+    },
+    "model": "5.7L V8 345 CID",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "CHRYSLER ASPEN 5.7L V8 345 CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_38431",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2006/09",
+    "to": "2007/12",
+    "name": "CHRYSLER ASPEN (HG) 4.7",
+    "engineCodes": "EVA",
+    "kw": "172",
+    "hp": "234",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_38433",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "4.7 4WD",
+    "from": "2006/09",
+    "to": "2007/12",
+    "name": "CHRYSLER ASPEN (HG) 4.7 4WD",
+    "engineCodes": "EVA",
+    "kw": "172",
+    "hp": "234",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12949",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "4.7 AWD",
+    "from": "2008/01",
+    "to": "2009/12",
+    "name": "CHRYSLER ASPEN (HG) 4.7 AWD",
+    "engineCodes": "EVE",
+    "kw": "226",
+    "hp": "307",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_20987",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2008/04",
+    "to": "2008/12",
+    "name": "CHRYSLER ASPEN (HG) 5.7",
+    "engineCodes": "EZD",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114365",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2008/04",
+    "to": "2009/12",
+    "name": "CHRYSLER ASPEN (HG) 5.7",
+    "engineCodes": "EZE",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114367",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2008/04",
+    "to": "2009/12",
+    "name": "CHRYSLER ASPEN (HG) 5.7 4x4",
+    "engineCodes": "EZE",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_123152",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "2006/02",
+    "to": "2009/12",
+    "name": "CHRYSLER ASPEN (HG) 5.7 AWD",
+    "engineCodes": "EZB",
+    "kw": "254",
+    "hp": "345",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_33805",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN (HG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mwhu37joq80lax7uq0x3.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "2008/04",
+    "to": "2008/12",
+    "name": "CHRYSLER ASPEN (HG) 5.7 AWD",
+    "engineCodes": "EZD",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700265",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ASPEN",
+    "series": {
+      "title": "ASPEN HYBRID",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqd07owjakvw40lxedek.png"
+        }
+      }
+    },
+    "model": "5.7L V8 HEMI 345 CID",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "CHRYSLER ASPEN HYBRID 5.7L V8 HEMI 345 CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24763",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CARAVAN",
+    "series": {
+      "title": "CARAVAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uwmg32pklxl6n5o0kqvq.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1995/01",
+    "to": "2000/12",
+    "name": "CHRYSLER CARAVAN 2.4",
+    "engineCodes": "EDZ",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_101129",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CARAVAN",
+    "series": {
+      "title": "CARAVAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uwmg32pklxl6n5o0kqvq.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1995/01",
+    "to": "2000/08",
+    "name": "CHRYSLER CARAVAN 2.4",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_21861",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CIRRUS",
+    "series": {
+      "title": "CIRRUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qhquep8vza1xcxpay07y.png"
+        }
+      }
+    },
+    "model": "2.0 LX",
+    "from": "1994/05",
+    "to": "1997/09",
+    "name": "CHRYSLER CIRRUS 2.0 LX",
+    "engineCodes": "ECB",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21862",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CIRRUS",
+    "series": {
+      "title": "CIRRUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qhquep8vza1xcxpay07y.png"
+        }
+      }
+    },
+    "model": "2.0 LX",
+    "from": "1997/10",
+    "to": "2000/09",
+    "name": "CHRYSLER CIRRUS 2.0 LX",
+    "engineCodes": "ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21863",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CIRRUS",
+    "series": {
+      "title": "CIRRUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qhquep8vza1xcxpay07y.png"
+        }
+      }
+    },
+    "model": "2.4 LX",
+    "from": "1994/05",
+    "to": "2000/09",
+    "name": "CHRYSLER CIRRUS 2.4 LX",
+    "engineCodes": "EDZ",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21864",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CIRRUS",
+    "series": {
+      "title": "CIRRUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qhquep8vza1xcxpay07y.png"
+        }
+      }
+    },
+    "model": "2.5 LX",
+    "from": "1994/10",
+    "to": "2000/09",
+    "name": "CHRYSLER CIRRUS 2.5 LX",
+    "engineCodes": "EEB",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21917",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CONCORDE",
+    "series": {
+      "title": "CONCORDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u9yp8jfc2rtieet8nnso.png"
+        }
+      }
+    },
+    "model": "3.3 LX",
+    "from": "1992/10",
+    "to": "1997/09",
+    "name": "CHRYSLER CONCORDE 3.3 LX",
+    "engineCodes": "EGB",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_38443",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CONCORDE",
+    "series": {
+      "title": "CONCORDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u9yp8jfc2rtieet8nnso.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1992/09",
+    "to": "1997/09",
+    "name": "CHRYSLER CONCORDE 3.5",
+    "engineCodes": "EGE",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21919",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CONCORDE",
+    "series": {
+      "title": "CONCORDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqk1lxdt1wayhojvkyzf.png"
+        }
+      }
+    },
+    "model": "2.7 LX",
+    "from": "1997/10",
+    "to": "2003/09",
+    "name": "CHRYSLER CONCORDE 2.7 LX",
+    "engineCodes": "EER",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21920",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CONCORDE",
+    "series": {
+      "title": "CONCORDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqk1lxdt1wayhojvkyzf.png"
+        }
+      }
+    },
+    "model": "3.5 LX",
+    "from": "1997/10",
+    "to": "2003/09",
+    "name": "CHRYSLER CONCORDE 3.5 LX",
+    "engineCodes": "EWZ",
+    "kw": "174",
+    "hp": "237",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21921",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CONCORDE",
+    "series": {
+      "title": "CONCORDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqk1lxdt1wayhojvkyzf.png"
+        }
+      }
+    },
+    "model": "3.5 LX Supercharged",
+    "from": "1997/10",
+    "to": "2003/09",
+    "name": "CHRYSLER CONCORDE 3.5 LX Supercharged",
+    "engineCodes": "EWZ",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17606",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CROSSFIRE",
+    "series": {
+      "title": "CROSSFIRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyoknboow3pzn08iy3mi.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2003/07",
+    "to": "2008/12",
+    "name": "CHRYSLER CROSSFIRE 3.2",
+    "engineCodes": "EGX",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18292",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CROSSFIRE",
+    "series": {
+      "title": "CROSSFIRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hyoknboow3pzn08iy3mi.png"
+        }
+      }
+    },
+    "model": "SRT-6",
+    "from": "2004/09",
+    "to": "2007/12",
+    "name": "CHRYSLER CROSSFIRE SRT-6",
+    "engineCodes": "EGZ",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18062",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CROSSFIRE",
+    "series": {
+      "title": "CROSSFIRE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mgrmst1wxjpbvq18cp4i.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2004/05",
+    "to": "2008/12",
+    "name": "CHRYSLER CROSSFIRE Roadster 3.2",
+    "engineCodes": "EGX",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18293",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "CROSSFIRE",
+    "series": {
+      "title": "CROSSFIRE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mgrmst1wxjpbvq18cp4i.png"
+        }
+      }
+    },
+    "model": "SRT-6",
+    "from": "2004/09",
+    "to": "2006/12",
+    "name": "CHRYSLER CROSSFIRE Roadster SRT-6",
+    "engineCodes": "EGZ",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8506",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "DAYTONA",
+    "series": {
+      "title": "DAYTONA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clchud86qefgqnbophbu.png"
+        }
+      }
+    },
+    "model": "2.2 i Turbo",
+    "from": "1986/09",
+    "to": "1990/12",
+    "name": "CHRYSLER DAYTONA Coupe 2.2 i Turbo",
+    "engineCodes": "EDR",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9122",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "DAYTONA",
+    "series": {
+      "title": "DAYTONA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clchud86qefgqnbophbu.png"
+        }
+      }
+    },
+    "model": "2.5 i Turbo",
+    "from": "1989/01",
+    "to": "1992/10",
+    "name": "CHRYSLER DAYTONA Coupe 2.5 i Turbo",
+    "engineCodes": "EDT",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_151385",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bmbf9k07ytkwyihu0qav.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1988/10",
+    "to": "1990/09",
+    "name": "CHRYSLER ES 2.5",
+    "engineCodes": "EDM",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_109126",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bmbf9k07ytkwyihu0qav.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1988/01",
+    "to": "1989/12",
+    "name": "CHRYSLER ES 2.5",
+    "engineCodes": "EDM",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_109128",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bmbf9k07ytkwyihu0qav.png"
+        }
+      }
+    },
+    "model": "TURBO",
+    "from": "1989/05",
+    "to": "1989/12",
+    "name": "CHRYSLER ES TURBO",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_57708",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER I (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndxczzfotqrorbybx4mb.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1988/10",
+    "to": "1990/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER I (AS) 2.5",
+    "engineCodes": "EDM",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23674",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER I (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndxczzfotqrorbybx4mb.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1987/10",
+    "to": "1990/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER I (AS) 3.0",
+    "engineCodes": "EFA",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23675",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER I (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndxczzfotqrorbybx4mb.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1987/10",
+    "to": "1990/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER I (AS) 3.0",
+    "engineCodes": "EFA",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23678",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER I (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndxczzfotqrorbybx4mb.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1989/10",
+    "to": "1990/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER I (AS) 3.3",
+    "engineCodes": "EGA",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4604",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "2.5 i",
+    "from": "1991/01",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 2.5 i",
+    "engineCodes": "K00",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4955",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "2.5 i",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 2.5 i",
+    "engineCodes": "K",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_57287",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1992/01",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 2.5 TD",
+    "engineCodes": "VM HR 425 CLIEE",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_6079",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1992/01",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 2.5 TD",
+    "engineCodes": "09B, M00",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_20618",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1990/10",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.0",
+    "engineCodes": "EFA",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4606",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.0 i",
+    "from": "1991/01",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.0 i",
+    "engineCodes": "300, 6G72",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4608",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.3 i",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.3 i",
+    "engineCodes": "EGA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4610",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.3 i",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.3 i",
+    "engineCodes": "EGA",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4609",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.3 i AWD",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.3 i AWD",
+    "engineCodes": "EGA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4611",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgiajbat6tzoyw6sgfd8.png"
+        }
+      }
+    },
+    "model": "3.3 i AWD",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER II (ES) 3.3 i AWD",
+    "engineCodes": "R00",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7751",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 2.0 i",
+    "engineCodes": "C00",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23587",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "2.4 AWD",
+    "from": "1997/02",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 2.4 AWD",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5131",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "2.4 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 2.4 i",
+    "engineCodes": "B00",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5134",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 2.5 TD",
+    "engineCodes": "425 CLIRS/X, ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23861",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "2.5 TDiC AWD",
+    "from": "1995/10",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 2.5 TDiC AWD",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14670",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 3.0",
+    "engineCodes": "EFA",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5132",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "3.3 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 3.3 i",
+    "engineCodes": "R00",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59949",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1997/10",
+    "to": "2000/09",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 3.8",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5133",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "3.8 i AWD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 3.8 i AWD",
+    "engineCodes": "L00",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11028",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER III (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvpb1wcjzyhiey3hei5i.png"
+        }
+      }
+    },
+    "model": "3.8 i AWD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER III (GS) 3.8 i AWD",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14681",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59940",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2003/04",
+    "to": "2007/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23796",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "2.5 CRD",
+    "from": "2005/08",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 2.5 CRD",
+    "engineCodes": "EDK",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14895",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "2.5 CRD",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 2.5 CRD",
+    "engineCodes": "ENJ",
+    "kw": "105",
+    "hp": "141",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_18267",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2004/06",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 2.8 CRD",
+    "engineCodes": "ENR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_38751",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1999/09",
+    "to": "2000/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 3.0",
+    "engineCodes": "EFA",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14894",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 3.3",
+    "engineCodes": "EGA, EGM",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16435",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "3.3 AWD",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 3.3 AWD",
+    "engineCodes": "EGA",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16433",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 3.8",
+    "engineCodes": "EGH",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16434",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER IV (RG, RS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fya350vklbh1tdwm0qia.png"
+        }
+      }
+    },
+    "model": "3.8 AWD",
+    "from": "2000/02",
+    "to": "2008/12",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER IV (RG, RS) 3.8 AWD",
+    "engineCodes": "EGH",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_33092",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2007/10",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 2.8 CRD",
+    "engineCodes": "ENS",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_100265",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 2.8 CRD",
+    "engineCodes": "ENS",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23442",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 3.3",
+    "engineCodes": "EGV",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59397",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 3.6",
+    "engineCodes": "ERB",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59948",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 3.6",
+    "engineCodes": "ERB",
+    "kw": "211",
+    "hp": "287",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_31384",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER / VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrfe06zcrmtw1bu5j4el.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2007/10",
+    "to": "n/a",
+    "name": "CHRYSLER GRAND VOYAGER / VOYAGER V (RT) 3.8",
+    "engineCodes": "EGL",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_142650",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER III VAN (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/czm4lhprgpfd75uxor7i.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1998/01",
+    "to": "2001/12",
+    "name": "CHRYSLER GRAND VOYAGER III VAN (GS) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142853",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER III VAN (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/czm4lhprgpfd75uxor7i.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER III VAN (GS) 2.5 TD",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142856",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER III VAN (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/czm4lhprgpfd75uxor7i.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER GRAND VOYAGER III VAN (GS) 3.3",
+    "engineCodes": "EGA",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142649",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER III VAN (GS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/czm4lhprgpfd75uxor7i.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1999/01",
+    "to": "1999/12",
+    "name": "CHRYSLER GRAND VOYAGER III VAN (GS) 3.8",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142771",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mnszvplxbhdigqekauo8.png"
+        }
+      }
+    },
+    "model": "2.8 CRDi",
+    "from": "2008/01",
+    "to": "2011/12",
+    "name": "CHRYSLER GRAND VOYAGER V (RT) 2.8 CRDi",
+    "engineCodes": "ENS",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142775",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND VOYAGER V (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mnszvplxbhdigqekauo8.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2008/01",
+    "to": "2011/12",
+    "name": "CHRYSLER GRAND VOYAGER V (RT) 3.8",
+    "engineCodes": "EGL",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_4524",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/esj2hvlsgzpnscqbyd1m.png"
+        }
+      }
+    },
+    "model": "2.2 i Turbo",
+    "from": "1986/09",
+    "to": "1990/12",
+    "name": "CHRYSLER LE BARON Convertible 2.2 i Turbo",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4525",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/esj2hvlsgzpnscqbyd1m.png"
+        }
+      }
+    },
+    "model": "2.2 i Turbo",
+    "from": "1986/09",
+    "to": "1990/12",
+    "name": "CHRYSLER LE BARON Convertible 2.2 i Turbo",
+    "engineCodes": "EDR",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4526",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/esj2hvlsgzpnscqbyd1m.png"
+        }
+      }
+    },
+    "model": "2.5 i",
+    "from": "1986/09",
+    "to": "1993/12",
+    "name": "CHRYSLER LE BARON Convertible 2.5 i",
+    "engineCodes": "EDM",
+    "kw": "75",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4527",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/esj2hvlsgzpnscqbyd1m.png"
+        }
+      }
+    },
+    "model": "2.5 i Turbo",
+    "from": "1989/01",
+    "to": "1993/12",
+    "name": "CHRYSLER LE BARON Convertible 2.5 i Turbo",
+    "engineCodes": "EDT",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4528",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/esj2hvlsgzpnscqbyd1m.png"
+        }
+      }
+    },
+    "model": "3.0 i V6",
+    "from": "1990/01",
+    "to": "1996/12",
+    "name": "CHRYSLER LE BARON Convertible 3.0 i V6",
+    "engineCodes": "6G72",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_124853",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/duyfncdoyzkjtau0kesu.png"
+        }
+      }
+    },
+    "model": "3.7",
+    "from": "1978/10",
+    "to": "1981/09",
+    "name": "CHRYSLER LE BARON Coupe 3.7",
+    "engineCodes": "22C",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "3687",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_124852",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/duyfncdoyzkjtau0kesu.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1978/10",
+    "to": "1981/09",
+    "name": "CHRYSLER LE BARON Coupe 5.2",
+    "engineCodes": "31H",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "5211",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_114665",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1984/09",
+    "to": "1986/12",
+    "name": "CHRYSLER LE BARON Coupe 2.2",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_52313",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xnpjzt5gr6rv2okxn3xd.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1986/01",
+    "to": "1990/12",
+    "name": "CHRYSLER LE BARON Coupe 2.2",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_52315",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xnpjzt5gr6rv2okxn3xd.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1986/09",
+    "to": "1993/12",
+    "name": "CHRYSLER LE BARON Coupe 2.5",
+    "engineCodes": "EDM",
+    "kw": "75",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_30476",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xnpjzt5gr6rv2okxn3xd.png"
+        }
+      }
+    },
+    "model": "3.0 i V6",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "CHRYSLER LE BARON Coupe 3.0 i V6",
+    "engineCodes": "EFA",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_38544",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pxs63t1652m49efxppyi.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1979/09",
+    "to": "1980/12",
+    "name": "CHRYSLER LE BARON Estate 5.2",
+    "engineCodes": "n/a",
+    "kw": "116",
+    "hp": "157",
+    "ccm": "5211",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_114680",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yysk4xqzsdy8y02gag3j.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1988/09",
+    "to": "1989/12",
+    "name": "CHRYSLER LE BARON Hatchback 2.2",
+    "engineCodes": "EDR",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124854",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpehk0aokovrj888xwsd.png"
+        }
+      }
+    },
+    "model": "3.7",
+    "from": "1978/10",
+    "to": "1981/09",
+    "name": "CHRYSLER LE BARON Saloon 3.7",
+    "engineCodes": "22C",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "3687",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124851",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpehk0aokovrj888xwsd.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1978/10",
+    "to": "1981/09",
+    "name": "CHRYSLER LE BARON Saloon 5.2",
+    "engineCodes": "31H",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "5211",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4519",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmja32ophclwpkyam0zr.png"
+        }
+      }
+    },
+    "model": "2.2 i",
+    "from": "1989/09",
+    "to": "1994/12",
+    "name": "CHRYSLER LE BARON Saloon 2.2 i",
+    "engineCodes": "EDE",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4520",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmja32ophclwpkyam0zr.png"
+        }
+      }
+    },
+    "model": "2.2 i Turbo",
+    "from": "1989/09",
+    "to": "1991/01",
+    "name": "CHRYSLER LE BARON Saloon 2.2 i Turbo",
+    "engineCodes": "EDR",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4521",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmja32ophclwpkyam0zr.png"
+        }
+      }
+    },
+    "model": "2.5 i",
+    "from": "1989/01",
+    "to": "1994/12",
+    "name": "CHRYSLER LE BARON Saloon 2.5 i",
+    "engineCodes": "EDM",
+    "kw": "75",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4522",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmja32ophclwpkyam0zr.png"
+        }
+      }
+    },
+    "model": "2.5 i Turbo",
+    "from": "1989/01",
+    "to": "1994/12",
+    "name": "CHRYSLER LE BARON Saloon 2.5 i Turbo",
+    "engineCodes": "EDT",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4523",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LE",
+    "series": {
+      "title": "LE BARON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmja32ophclwpkyam0zr.png"
+        }
+      }
+    },
+    "model": "3.0 i V6",
+    "from": "1990/01",
+    "to": "1994/12",
+    "name": "CHRYSLER LE BARON Saloon 3.0 i V6",
+    "engineCodes": "EFA",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700259",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LHS",
+    "series": {
+      "title": "LHS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f85lypgyzwuwilznxj6l.png"
+        }
+      }
+    },
+    "model": "3.5L 215CID V6 (G) SOHC",
+    "from": "1994/01",
+    "to": "2001/12",
+    "name": "CHRYSLER LHS 3.5L 215CID V6 (G) SOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3497",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_109963",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LHS",
+    "series": {
+      "title": "LHS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jer3idttrkx1vfgrepp2.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1999/02",
+    "to": "2001/11",
+    "name": "CHRYSLER LHS 3.5",
+    "engineCodes": "EGJ",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_109961",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "LHS",
+    "series": {
+      "title": "LHS Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1994/11",
+    "to": "1997/12",
+    "name": "CHRYSLER LHS Saloon 3.5",
+    "engineCodes": "EGJ",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11030",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON (PL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a5hxyiumclc018l3gw6s.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "1997/09",
+    "to": "1999/08",
+    "name": "CHRYSLER NEON (PL) 1.8 16V",
+    "engineCodes": "EBD",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5096",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON (PL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a5hxyiumclc018l3gw6s.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1994/05",
+    "to": "1999/08",
+    "name": "CHRYSLER NEON (PL) 2.0 16V",
+    "engineCodes": "420H",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5097",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON (PL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a5hxyiumclc018l3gw6s.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1994/06",
+    "to": "1999/08",
+    "name": "CHRYSLER NEON (PL) 2.0 16V",
+    "engineCodes": "ECC",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5415",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON (PL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a5hxyiumclc018l3gw6s.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1996/04",
+    "to": "1999/08",
+    "name": "CHRYSLER NEON (PL) 2.0 16V",
+    "engineCodes": "420T",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59946",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON (PL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a5hxyiumclc018l3gw6s.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1994/10",
+    "to": "1998/09",
+    "name": "CHRYSLER NEON (PL) 2.0 16V",
+    "engineCodes": "ECC",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16366",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2001/11",
+    "to": "2006/12",
+    "name": "CHRYSLER NEON II 1.6",
+    "engineCodes": "EJD",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_54928",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/01",
+    "to": "2001/12",
+    "name": "CHRYSLER NEON II 1.8",
+    "engineCodes": "EBD",
+    "kw": "91",
+    "hp": "124",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33096",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "2002/10",
+    "to": "2006/12",
+    "name": "CHRYSLER NEON II 2.0 16V",
+    "engineCodes": "ECB",
+    "kw": "97",
+    "hp": "131",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13279",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/08",
+    "to": "2006/12",
+    "name": "CHRYSLER NEON II 2.0 16V",
+    "engineCodes": "420H, ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16544",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "2.0 16V R/T",
+    "from": "2001/10",
+    "to": "2006/12",
+    "name": "CHRYSLER NEON II 2.0 16V R/T",
+    "engineCodes": "ECH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124862",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hqoe7kv5yyjkct0wrv7q.png"
+        }
+      }
+    },
+    "model": "2.0 16V R/T",
+    "from": "2001/10",
+    "to": "2004/12",
+    "name": "CHRYSLER NEON II 2.0 16V R/T",
+    "engineCodes": "ECH",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_52325",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEW",
+    "series": {
+      "title": "NEW YORKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1988/09",
+    "to": "1989/12",
+    "name": "CHRYSLER NEW YORKER 3.0",
+    "engineCodes": "EFA",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32343",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEW",
+    "series": {
+      "title": "NEW YORKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1989/10",
+    "to": "1993/12",
+    "name": "CHRYSLER NEW YORKER 3.3",
+    "engineCodes": "EGA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13735",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEW",
+    "series": {
+      "title": "NEW YORKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqcn2fywx3in2r30tpbe.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1995/03",
+    "to": "1996/12",
+    "name": "CHRYSLER NEW YORKER 3.5",
+    "engineCodes": "EGE",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5130",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "NEW",
+    "series": {
+      "title": "NEW YORKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqcn2fywx3in2r30tpbe.png"
+        }
+      }
+    },
+    "model": "3.5 i 24V",
+    "from": "1993/04",
+    "to": "1998/09",
+    "name": "CHRYSLER NEW YORKER 3.5 i 24V",
+    "engineCodes": "F01",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24765",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2003/08",
+    "to": "2006/12",
+    "name": "CHRYSLER PACIFICA 3.5",
+    "engineCodes": "EGN",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_25216",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "3.5 AWD",
+    "from": "2003/08",
+    "to": "2006/12",
+    "name": "CHRYSLER PACIFICA 3.5 AWD",
+    "engineCodes": "EGN",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_24766",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2005/09",
+    "to": "2008/09",
+    "name": "CHRYSLER PACIFICA 3.8",
+    "engineCodes": "EGH",
+    "kw": "152",
+    "hp": "207",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_700371",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "3.8 V6 [EGH] 01.07-",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "CHRYSLER PACIFICA 3.8 V6 [EGH] 01.07-",
+    "engineCodes": "n/a",
+    "kw": "152",
+    "hp": "207",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_28450",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2006/06",
+    "to": "2007/12",
+    "name": "CHRYSLER PACIFICA 4.0",
+    "engineCodes": "EMM",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3952",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_28451",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utf1uheawbrbexo5migd.png"
+        }
+      }
+    },
+    "model": "4.0 AWD",
+    "from": "2006/06",
+    "to": "2008/09",
+    "name": "CHRYSLER PACIFICA 4.0 AWD",
+    "engineCodes": "EMM",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3952",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_128487",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA (RU)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffpc3dtig4deqiyyng1n.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "CHRYSLER PACIFICA (RU) 3.6",
+    "engineCodes": "ERC",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_144293",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA (RU)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffpc3dtig4deqiyyng1n.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CHRYSLER PACIFICA (RU) 3.6 AWD",
+    "engineCodes": "ERC",
+    "kw": "214",
+    "hp": "291",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_119214",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PACIFICA",
+    "series": {
+      "title": "PACIFICA (RU)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffpc3dtig4deqiyyng1n.png"
+        }
+      }
+    },
+    "model": "3.6 Hybrid",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "CHRYSLER PACIFICA (RU) 3.6 Hybrid",
+    "engineCodes": "EH3",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_114645",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PROWLER",
+    "series": {
+      "title": "PROWLER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/figjppgddu2nkmtcpah3.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2000/09",
+    "to": "2002/12",
+    "name": "CHRYSLER PROWLER 3.5",
+    "engineCodes": "EGJ",
+    "kw": "189",
+    "hp": "257",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16359",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2001/11",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 1.6",
+    "engineCodes": "EJD",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20769",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2004/10",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.0",
+    "engineCodes": "ECC",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14652",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2000/06",
+    "to": "2004/09",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.0",
+    "engineCodes": "ECC",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16581",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2002/03",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.2 CRD",
+    "engineCodes": "EDJ",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2148",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19306",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2005/08",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.2 CRD",
+    "engineCodes": "EDJ",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2148",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19305",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2005/08",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14653",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2000/06",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_13916",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2004/09",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) 2.4",
+    "engineCodes": "EDV",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17720",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l6swqfky6hovtljnlaer.png"
+        }
+      }
+    },
+    "model": "GT 2.4",
+    "from": "2003/08",
+    "to": "2010/12",
+    "name": "CHRYSLER PT CRUISER (PT_) GT 2.4",
+    "engineCodes": "EDV",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_134253",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER Combi Van (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ds9zfns8ngbsxkdztdec.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2002/10",
+    "to": "2007/09",
+    "name": "CHRYSLER PT CRUISER Combi Van (PT_) 1.6",
+    "engineCodes": "EJD",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_134255",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER Combi Van (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ds9zfns8ngbsxkdztdec.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2002/10",
+    "to": "2004/03",
+    "name": "CHRYSLER PT CRUISER Combi Van (PT_) 2.0",
+    "engineCodes": "ECC",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_134256",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER Combi Van (PT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ds9zfns8ngbsxkdztdec.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2002/10",
+    "to": "2008/08",
+    "name": "CHRYSLER PT CRUISER Combi Van (PT_) 2.2 CRD",
+    "engineCodes": "EDJ",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2148",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_17877",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odkuoyqlykhanhe7jzpo.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2004/03",
+    "to": "2008/03",
+    "name": "CHRYSLER PT CRUISER Convertible 2.4",
+    "engineCodes": "EDZ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17878",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "PT",
+    "series": {
+      "title": "PT CRUISER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odkuoyqlykhanhe7jzpo.png"
+        }
+      }
+    },
+    "model": "2.4 GT",
+    "from": "2004/03",
+    "to": "2008/03",
+    "name": "CHRYSLER PT CRUISER Convertible 2.4 GT",
+    "engineCodes": "EDV",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_133898",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "RAM",
+    "series": {
+      "title": "RAM VAN Van (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utrssdpemiexlkzuxrh1.png"
+        }
+      }
+    },
+    "model": "2.5 CRD",
+    "from": "2006/01",
+    "to": "2008/04",
+    "name": "CHRYSLER RAM VAN Van (RG) 2.5 CRD",
+    "engineCodes": "ENJ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_133897",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "RAM",
+    "series": {
+      "title": "RAM VAN Van (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utrssdpemiexlkzuxrh1.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2005/11",
+    "to": "2009/07",
+    "name": "CHRYSLER RAM VAN Van (RG) 2.8 CRD",
+    "engineCodes": "ENR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_18860",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SARATOGA",
+    "series": {
+      "title": "SARATOGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovcuymocxq3lmcakclui.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1989/10",
+    "to": "1991/09",
+    "name": "CHRYSLER SARATOGA 2.5",
+    "engineCodes": "EDM",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8508",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SARATOGA",
+    "series": {
+      "title": "SARATOGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovcuymocxq3lmcakclui.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1989/09",
+    "to": "1995/12",
+    "name": "CHRYSLER SARATOGA 3.0",
+    "engineCodes": "6G72",
+    "kw": "105",
+    "hp": "142",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700310",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/betqy5wse8wj0isvvw32.png"
+        }
+      }
+    },
+    "model": "2.0 L4 vin Y 122CID DOHC",
+    "from": "1995/01",
+    "to": "2000/12",
+    "name": "CHRYSLER SEBRING 2.0 L4 vin Y 122CID DOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700311",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/betqy5wse8wj0isvvw32.png"
+        }
+      }
+    },
+    "model": "2.5 V6 vinN 152CID SOHC",
+    "from": "1995/01",
+    "to": "2000/12",
+    "name": "CHRYSLER SEBRING 2.5 V6 vinN 152CID SOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_15857",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING (JR) 2.0",
+    "engineCodes": "ECC",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10565",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING (JR) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18562",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING (JR) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25152",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "2.4 Turbo",
+    "from": "2001/09",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING (JR) 2.4 Turbo",
+    "engineCodes": "EDV",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15498",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "2.7 V6 24V",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING (JR) 2.7 V6 24V",
+    "engineCodes": "EER, EES",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700309",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ckzsznwzzcc75ilixpw6.png"
+        }
+      }
+    },
+    "model": "3.0 V6 vin H 181CID SOHC",
+    "from": "2001/01",
+    "to": "2005/12",
+    "name": "CHRYSLER SEBRING (JR) 3.0 V6 vin H 181CID SOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_30930",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.0 CRD",
+    "engineCodes": "ECD",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30688",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.0 VVT",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.0 VVT",
+    "engineCodes": "ECN",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57934",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2006/09",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.4",
+    "engineCodes": "EDG",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700352",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.4 L4 144CID vinK",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "CHRYSLER SEBRING (JS) 2.4 L4 144CID vinK",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_9595",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.4 VVT",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.4 VVT",
+    "engineCodes": "ED3, EDG",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_114797",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.7",
+    "engineCodes": "EER",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59760",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.7 VVT",
+    "from": "2007/07",
+    "to": "2010/09",
+    "name": "CHRYSLER SEBRING (JS) 2.7 VVT",
+    "engineCodes": "EER",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25887",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "2.7 VVT",
+    "from": "2006/09",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING (JS) 2.7 VVT",
+    "engineCodes": "EER",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_51431",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iqvtosmttblzi8wocm83.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2006/09",
+    "to": "2008/12",
+    "name": "CHRYSLER SEBRING (JS) 3.5",
+    "engineCodes": "EGF",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15858",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j2psw2xjabpjhuevm0h6.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING Convertible (JR) 2.0",
+    "engineCodes": "ECC",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18563",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j2psw2xjabpjhuevm0h6.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING Convertible (JR) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15859",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j2psw2xjabpjhuevm0h6.png"
+        }
+      }
+    },
+    "model": "2.7 V6 24V",
+    "from": "2001/04",
+    "to": "2007/06",
+    "name": "CHRYSLER SEBRING Convertible (JR) 2.7 V6 24V",
+    "engineCodes": "EER, EES",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_30931",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.0 CRD",
+    "engineCodes": "ECD",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108050",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2007/05",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.4",
+    "engineCodes": "EDG",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9596",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.4 VVT",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.4 VVT",
+    "engineCodes": "ED3",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_30932",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.7",
+    "engineCodes": "EER",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_124849",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.7 Flexfuel",
+    "from": "2007/05",
+    "to": "2010/09",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.7 Flexfuel",
+    "engineCodes": "EER",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_25886",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "2.7 VVT",
+    "from": "2007/07",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 2.7 VVT",
+    "engineCodes": "EER",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_59945",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Convertible (JS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vk2wxkarxoz9nlu46sf5.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2007/05",
+    "to": "2010/12",
+    "name": "CHRYSLER SEBRING Convertible (JS) 3.5",
+    "engineCodes": "EGG",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_700390",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rqimpbv73rlxhlgdwqjh.png"
+        }
+      }
+    },
+    "model": "2.4 L4 DOHC",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "CHRYSLER SEBRING coupe 2.4 L4 DOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700391",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rqimpbv73rlxhlgdwqjh.png"
+        }
+      }
+    },
+    "model": "2.7 V6",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "CHRYSLER SEBRING coupe 2.7 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700392",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rqimpbv73rlxhlgdwqjh.png"
+        }
+      }
+    },
+    "model": "3.0 V6",
+    "from": "2000/01",
+    "to": "n/a",
+    "name": "CHRYSLER SEBRING coupe 3.0 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_22285",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Coupe (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwqsaok6qbvcseq9apdv.png"
+        }
+      }
+    },
+    "model": "2.5 LE",
+    "from": "1995/05",
+    "to": "1996/12",
+    "name": "CHRYSLER SEBRING Coupe (FJ) 2.5 LE",
+    "engineCodes": "EEB",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21343",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "SEBRING",
+    "series": {
+      "title": "SEBRING Saloon (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1995/05",
+    "to": "2000/09",
+    "name": "CHRYSLER SEBRING Saloon (FJ) 2.0",
+    "engineCodes": "ECB",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700383",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wakoi7ivc0efncua5dj7.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "2000/03",
+    "to": "n/a",
+    "name": "CHRYSLER STRATUS 2.0 16V",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_16397",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.0 16V",
+    "engineCodes": "ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5363",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.0 LE",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.0 LE",
+    "engineCodes": "C00",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14319",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.4 16 V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.4 16 V",
+    "engineCodes": "EDZ",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16398",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.4 16V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.4 16V",
+    "engineCodes": "EDZ",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5364",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.5 LX V6",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.5 LX V6",
+    "engineCodes": "EEB, H00",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16399",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS (JA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqwjblmgriv77yauzolt.png"
+        }
+      }
+    },
+    "model": "2.5 V6",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS (JA) 2.5 V6",
+    "engineCodes": "H00",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5592",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS Convertible (JX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvhsykkz0sfjcetyewch.png"
+        }
+      }
+    },
+    "model": "2.0 LE",
+    "from": "1996/06",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS Convertible (JX) 2.0 LE",
+    "engineCodes": "420X",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_5593",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "STRATUS",
+    "series": {
+      "title": "STRATUS Convertible (JX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvhsykkz0sfjcetyewch.png"
+        }
+      }
+    },
+    "model": "2.5 LX",
+    "from": "1996/04",
+    "to": "2001/04",
+    "name": "CHRYSLER STRATUS Convertible (JX) 2.5 LX",
+    "engineCodes": "625H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_700394",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "TOWN",
+    "series": {
+      "title": "TOWN & COUNTRY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wk7lfsqpfwnrugxf46yj.png"
+        }
+      }
+    },
+    "model": "3.3 V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CHRYSLER TOWN & COUNTRY 3.3 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3300",
+    "liters": "3.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700469",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "TOWN",
+    "series": {
+      "title": "TOWN & COUNTRY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wk7lfsqpfwnrugxf46yj.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "2016/08",
+    "name": "CHRYSLER TOWN & COUNTRY 3.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_700393",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "TOWN",
+    "series": {
+      "title": "TOWN & COUNTRY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wk7lfsqpfwnrugxf46yj.png"
+        }
+      }
+    },
+    "model": "3.8 V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CHRYSLER TOWN & COUNTRY 3.8 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3800",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700395",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "TOWN",
+    "series": {
+      "title": "TOWN & COUNTRY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wk7lfsqpfwnrugxf46yj.png"
+        }
+      }
+    },
+    "model": "4.0 V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CHRYSLER TOWN & COUNTRY 4.0 V6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3952",
+    "liters": "4.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_10225",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdwi8xxnsut8ycckcct3.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1998/07",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER 8.0",
+    "engineCodes": "EPD",
+    "kw": "282",
+    "hp": "384",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18659",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdwi8xxnsut8ycckcct3.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1992/08",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER 8.0",
+    "engineCodes": "EPA",
+    "kw": "290",
+    "hp": "394",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18661",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdwi8xxnsut8ycckcct3.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1992/08",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER 8.0",
+    "engineCodes": "EPA",
+    "kw": "299",
+    "hp": "406",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_27270",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdwi8xxnsut8ycckcct3.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1995/04",
+    "to": "1998/06",
+    "name": "CHRYSLER VIPER 8.0",
+    "engineCodes": "EPT",
+    "kw": "332",
+    "hp": "451",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18663",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdwi8xxnsut8ycckcct3.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1992/08",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER 8.0",
+    "engineCodes": "EPT",
+    "kw": "335",
+    "hp": "455",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132392",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gub9mjhvr8e2txd6jvcc.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1994/09",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER Convertible 8.0",
+    "engineCodes": "EPD",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_10226",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gub9mjhvr8e2txd6jvcc.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1998/07",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER Convertible 8.0",
+    "engineCodes": "EPD",
+    "kw": "282",
+    "hp": "384",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18660",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gub9mjhvr8e2txd6jvcc.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1992/08",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER Convertible 8.0",
+    "engineCodes": "EPA",
+    "kw": "290",
+    "hp": "394",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18662",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VIPER",
+    "series": {
+      "title": "VIPER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gub9mjhvr8e2txd6jvcc.png"
+        }
+      }
+    },
+    "model": "8.0",
+    "from": "1992/08",
+    "to": "1998/12",
+    "name": "CHRYSLER VIPER Convertible 8.0",
+    "engineCodes": "EPA",
+    "kw": "299",
+    "hp": "406",
+    "ccm": "7990",
+    "liters": "8.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4946",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VISION",
+    "series": {
+      "title": "VISION",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byzp6pe8dyqtue2ryudc.png"
+        }
+      }
+    },
+    "model": "3.5 TSi",
+    "from": "1993/09",
+    "to": "1997/12",
+    "name": "CHRYSLER VISION 3.5 TSi",
+    "engineCodes": "EGE, F00, F01",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3518",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_142784",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1990/10",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 2.5",
+    "engineCodes": "EDM",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142785",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1990/10",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 2.5",
+    "engineCodes": "EDM",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142651",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1992/01",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 2.5 TD",
+    "engineCodes": "09B",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142786",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1990/10",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 3.0",
+    "engineCodes": "EFA",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142678",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1990/08",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 3.3",
+    "engineCodes": "EGA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142652",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER II (ES)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2uxxy0sfpw7wzrlrmrn.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1993/01",
+    "to": "1995/09",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER II (ES) 3.3",
+    "engineCodes": "EGA",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142693",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER IV (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bsu0fhqu9zilaitxvuzk.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2001/01",
+    "to": "2006/12",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER IV (RG) 2.4",
+    "engineCodes": "EDZ",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142694",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER IV (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bsu0fhqu9zilaitxvuzk.png"
+        }
+      }
+    },
+    "model": "2.5 CRD",
+    "from": "2001/01",
+    "to": "2008/02",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER IV (RG) 2.5 CRD",
+    "engineCodes": "ENJ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142768",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER IV (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bsu0fhqu9zilaitxvuzk.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2004/04",
+    "to": "2008/02",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER IV (RG) 2.8 CRD",
+    "engineCodes": "ENR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142766",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER IV (RG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bsu0fhqu9zilaitxvuzk.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "2000/02",
+    "to": "2007/08",
+    "name": "CHRYSLER VOYAGER / GRAND VOYAGER IV (RG) 3.3",
+    "engineCodes": "EGA",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_142780",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER I (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ekqmhvfecffvm1iemf29.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1989/04",
+    "to": "1990/09",
+    "name": "CHRYSLER VOYAGER I (AS) 2.5",
+    "engineCodes": "EDM",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143208",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER III VAN (GS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tblz866nugjyps1uohrx.png"
+        }
+      }
+    },
+    "model": "2.4 (GSHY52)",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER VOYAGER III VAN (GS_) 2.4 (GSHY52)",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143212",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER III VAN (GS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tblz866nugjyps1uohrx.png"
+        }
+      }
+    },
+    "model": "2.5 TD (GSHY52, GSHZ52)",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER VOYAGER III VAN (GS_) 2.5 TD (GSHY52, GSHZ52)",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143209",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER III VAN (GS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tblz866nugjyps1uohrx.png"
+        }
+      }
+    },
+    "model": "3.3 (GSHY52)",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "CHRYSLER VOYAGER III VAN (GS_) 3.3 (GSHY52)",
+    "engineCodes": "EGA",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143210",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER III VAN (GS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tblz866nugjyps1uohrx.png"
+        }
+      }
+    },
+    "model": "3.8 AWD (GSHC52)",
+    "from": "1995/10",
+    "to": "1997/09",
+    "name": "CHRYSLER VOYAGER III VAN (GS_) 3.8 AWD (GSHC52)",
+    "engineCodes": "EGH",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143211",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER III VAN (GS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tblz866nugjyps1uohrx.png"
+        }
+      }
+    },
+    "model": "3.8 AWD (GSHC52)",
+    "from": "1997/10",
+    "to": "2001/03",
+    "name": "CHRYSLER VOYAGER III VAN (GS_) 3.8 AWD (GSHC52)",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143246",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER IV VAN (S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pgbuemgblqw6bfmitops.png"
+        }
+      }
+    },
+    "model": "3.3 (SYM53, SYH53)",
+    "from": "2000/10",
+    "to": "2007/06",
+    "name": "CHRYSLER VOYAGER IV VAN (S_) 3.3 (SYM53, SYH53)",
+    "engineCodes": "EGM",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143248",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER IV VAN (S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pgbuemgblqw6bfmitops.png"
+        }
+      }
+    },
+    "model": "3.8 AWD (SCH53)",
+    "from": "2000/10",
+    "to": "2007/06",
+    "name": "CHRYSLER VOYAGER IV VAN (S_) 3.8 AWD (SCH53)",
+    "engineCodes": "EGH",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_143247",
+    "manufacturer": {
+      "title": "CHRYSLER"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER IV VAN (S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pgbuemgblqw6bfmitops.png"
+        }
+      }
+    },
+    "model": "3.8 (SYX53)",
+    "from": "2000/10",
+    "to": "2007/06",
+    "name": "CHRYSLER VOYAGER IV VAN (S_) 3.8 (SYX53)",
+    "engineCodes": "EGH",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  }
+]

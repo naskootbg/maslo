@@ -1,0 +1,30 @@
+[
+  {
+    "code": "CAR_159725",
+    "manufacturer": {
+      "title": "DONGFENG"
+    },
+    "family": "BOX",
+    "series": {
+      "title": "BOX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avu1r7l5jbxjdones4bn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "DONGFENG BOX EV",
+    "engineCodes": "n/a",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

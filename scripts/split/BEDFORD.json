@@ -1,0 +1,422 @@
+[
+  {
+    "code": "CAR_126337",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "BRAVA",
+    "series": {
+      "title": "BRAVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2 D",
+    "from": "1988/12",
+    "to": "1990/02",
+    "name": "BEDFORD BRAVA 2.2 D",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_126339",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "BRAVA",
+    "series": {
+      "title": "BRAVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1990/02",
+    "to": "1990/07",
+    "name": "BEDFORD BRAVA 2.5 D",
+    "engineCodes": "4JA1",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_126340",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "BRAVA",
+    "series": {
+      "title": "BRAVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.5 D 4WD",
+    "from": "1990/02",
+    "to": "1990/07",
+    "name": "BEDFORD BRAVA 2.5 D 4WD",
+    "engineCodes": "4JA1",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_126225",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/chzhqmhc5tbncezflspy.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1969/08",
+    "to": "1984/04",
+    "name": "BEDFORD CF Bus 1.9 D",
+    "engineCodes": "19 D",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1897",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_126239",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/chzhqmhc5tbncezflspy.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1969/10",
+    "to": "1977/09",
+    "name": "BEDFORD CF Bus 2.5 D",
+    "engineCodes": "25 DA",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "2521",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_126240",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gkwosqehup6nu9epej5l.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/05",
+    "to": "1988/12",
+    "name": "BEDFORD CF Platform/Chassis 2.0",
+    "engineCodes": "20 NZ",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "1979",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_126241",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gkwosqehup6nu9epej5l.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "1984/05",
+    "to": "1988/12",
+    "name": "BEDFORD CF Platform/Chassis 2.0 4WD",
+    "engineCodes": "20 NZ",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "1979",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_126247",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gkwosqehup6nu9epej5l.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1969/10",
+    "to": "1977/09",
+    "name": "BEDFORD CF Platform/Chassis 2.5 D",
+    "engineCodes": "25 DA",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "2521",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_126248",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jr66mgghv6rvusosr9gw.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1969/08",
+    "to": "1984/04",
+    "name": "BEDFORD CF Van 1.9 D",
+    "engineCodes": "19 D",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1897",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_126256",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "CF",
+    "series": {
+      "title": "CF Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jr66mgghv6rvusosr9gw.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1969/10",
+    "to": "1977/09",
+    "name": "BEDFORD CF Van 2.5 D",
+    "engineCodes": "25 DA",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "2521",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_109091",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2 D All-wheel Drive",
+    "from": "1988/05",
+    "to": "1988/12",
+    "name": "BEDFORD KB 2.2 D All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_28269",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "MIDI",
+    "series": {
+      "title": "MIDI Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/laisyxo5idbqytn9egax.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/09",
+    "to": "1992/08",
+    "name": "BEDFORD MIDI Bus 2.0",
+    "engineCodes": "4ZC1",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_28270",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "MIDI",
+    "series": {
+      "title": "MIDI Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/laisyxo5idbqytn9egax.png"
+        }
+      }
+    },
+    "model": "2.0 4x4",
+    "from": "1984/09",
+    "to": "1992/08",
+    "name": "BEDFORD MIDI Bus 2.0 4x4",
+    "engineCodes": "4ZC1",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_28272",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "MIDI",
+    "series": {
+      "title": "MIDI Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/laisyxo5idbqytn9egax.png"
+        }
+      }
+    },
+    "model": "2.2 D 4WD",
+    "from": "1984/09",
+    "to": "1992/08",
+    "name": "BEDFORD MIDI Bus 2.2 D 4WD",
+    "engineCodes": "22DIE, 4FD1",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2189",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_9574",
+    "manufacturer": {
+      "title": "BEDFORD"
+    },
+    "family": "MIDI",
+    "series": {
+      "title": "MIDI Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tsr3bew1as9fqqylaz2y.png"
+        }
+      }
+    },
+    "model": "2.2 D",
+    "from": "1988/06",
+    "to": "1992/08",
+    "name": "BEDFORD MIDI Van 2.2 D",
+    "engineCodes": "4FD1",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2189",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  }
+]

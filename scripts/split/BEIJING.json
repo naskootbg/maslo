@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CAR_137118",
+    "manufacturer": {
+      "title": "BEIJING"
+    },
+    "family": "X3",
+    "series": {
+      "title": "X3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/coc3wq8htk62c8wm17lm.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "BEIJING X3 1.5",
+    "engineCodes": "A151",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157742",
+    "manufacturer": {
+      "title": "BEIJING"
+    },
+    "family": "X3",
+    "series": {
+      "title": "X3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/coc3wq8htk62c8wm17lm.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "BEIJING X3 1.5 T",
+    "engineCodes": "A151R2",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157746",
+    "manufacturer": {
+      "title": "BEIJING"
+    },
+    "family": "X5",
+    "series": {
+      "title": "X5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/khkavdnxoklozvs34dj6.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "BEIJING X5 1.5 T",
+    "engineCodes": "A156T2H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157725",
+    "manufacturer": {
+      "title": "BEIJING"
+    },
+    "family": "X7",
+    "series": {
+      "title": "X7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/egbykqqagzwghrjnevzi.png"
+        }
+      }
+    },
+    "model": "GDI (BJ6470)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BEIJING X7 GDI (BJ6470)",
+    "engineCodes": "A156T1H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

@@ -1,0 +1,5658 @@
+[
+  {
+    "code": "CAR_124154",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1100",
+    "series": {
+      "title": "1100",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1967/09",
+    "to": "1971/10",
+    "name": "DACIA 1100 1.1",
+    "engineCodes": "688.04",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21597",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1210",
+    "series": {
+      "title": "1210",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yl3f4rnomjt1bchoeecg.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "1983/06",
+    "to": "1994/12",
+    "name": "DACIA 1210 1.2",
+    "engineCodes": "103-00",
+    "kw": "36",
+    "hp": "49",
+    "ccm": "1185",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7333",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwizvosmw7eclz1e7olx.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1972/12",
+    "to": "1983/05",
+    "name": "DACIA 1300 1.3",
+    "engineCodes": "810-02/-99",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7413",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zu2pnrlbypgs3p7l4zkh.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1972/12",
+    "to": "1983/05",
+    "name": "DACIA 1300 Estate 1.3",
+    "engineCodes": "810-02/-99",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21600",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1307",
+    "series": {
+      "title": "1307 Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1984/06",
+    "to": "1994/11",
+    "name": "DACIA 1307 Platform/Chassis 1.4",
+    "engineCodes": "n/a",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_21602",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1309",
+    "series": {
+      "title": "1309 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sldgczab2bgopeohmfn2.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1994/12",
+    "to": "2001/08",
+    "name": "DACIA 1309 Pickup 1.6",
+    "engineCodes": "XUJ21",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1557",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_21601",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1309",
+    "series": {
+      "title": "1309 Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1990/09",
+    "to": "1994/11",
+    "name": "DACIA 1309 Platform/Chassis 1.4",
+    "engineCodes": "847",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_134762",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Coupe (U)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tieirddpmhiwgf0d1pay.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1981/05",
+    "to": "1990/08",
+    "name": "DACIA 1310 Coupe (U) 1.4",
+    "engineCodes": "n/a",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7414",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/an9goaoie3zrdsptokx1.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1983/05",
+    "to": "2004/07",
+    "name": "DACIA 1310 Estate 1.3",
+    "engineCodes": "810-02/-99",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_27160",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/an9goaoie3zrdsptokx1.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2004/07",
+    "name": "DACIA 1310 Estate 1.5",
+    "engineCodes": "X4J21",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1557",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7334",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Saloon (U, X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuzlucr1fcpgzha1jhuy.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1983/05",
+    "to": "2004/07",
+    "name": "DACIA 1310 Saloon (U, X) 1.3",
+    "engineCodes": "810-02/-99",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20496",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Saloon (U, X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuzlucr1fcpgzha1jhuy.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1985/09",
+    "to": "1994/12",
+    "name": "DACIA 1310 Saloon (U, X) 1.4",
+    "engineCodes": "n/a",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_123288",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Saloon (U, X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuzlucr1fcpgzha1jhuy.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2000/06",
+    "to": "2004/07",
+    "name": "DACIA 1310 Saloon (U, X) 1.4",
+    "engineCodes": "84610",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20495",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Saloon (U, X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuzlucr1fcpgzha1jhuy.png"
+        }
+      }
+    },
+    "model": "1.4 Classic",
+    "from": "1995/01",
+    "to": "2004/07",
+    "name": "DACIA 1310 Saloon (U, X) 1.4 Classic",
+    "engineCodes": "847",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27157",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1310",
+    "series": {
+      "title": "1310 Saloon (U, X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuzlucr1fcpgzha1jhuy.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2004/07",
+    "name": "DACIA 1310 Saloon (U, X) 1.5",
+    "engineCodes": "X4J21",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1557",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124149",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1325",
+    "series": {
+      "title": "1325",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xtppo4svqd8g63wq8rlv.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1989/06",
+    "to": "1992/05",
+    "name": "DACIA 1325 1.3",
+    "engineCodes": "810-99",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124151",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1325",
+    "series": {
+      "title": "1325",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xtppo4svqd8g63wq8rlv.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1989/05",
+    "to": "1996/05",
+    "name": "DACIA 1325 1.4",
+    "engineCodes": "102-00",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_21604",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1410",
+    "series": {
+      "title": "1410 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1985/09",
+    "to": "1998/12",
+    "name": "DACIA 1410 Estate 1.4",
+    "engineCodes": "102-00",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21605",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1410",
+    "series": {
+      "title": "1410 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1994/06",
+    "to": "1998/12",
+    "name": "DACIA 1410 Estate 1.4",
+    "engineCodes": "102-00",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21603",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "1410",
+    "series": {
+      "title": "1410 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1985/09",
+    "to": "1998/12",
+    "name": "DACIA 1410 Saloon 1.4",
+    "engineCodes": "102-00",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_160496",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "BIGSTER",
+    "series": {
+      "title": "BIGSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ch9m9rtluhbpaatsrjfq.png"
+        }
+      }
+    },
+    "model": "1.2 ECO-G 140",
+    "from": "2025/01",
+    "to": "n/a",
+    "name": "DACIA BIGSTER 1.2 ECO-G 140",
+    "engineCodes": "n/a",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric/Liquefied Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159786",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "BIGSTER",
+    "series": {
+      "title": "BIGSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ch9m9rtluhbpaatsrjfq.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 130 4x4 (RYMW)",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "DACIA BIGSTER 1.2 TCe 130 4x4 (RYMW)",
+    "engineCodes": "H5F604",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159784",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "BIGSTER",
+    "series": {
+      "title": "BIGSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ch9m9rtluhbpaatsrjfq.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 140 (RYMH)",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "DACIA BIGSTER 1.2 TCe 140 (RYMH)",
+    "engineCodes": "H5F620",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160456",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "BIGSTER",
+    "series": {
+      "title": "BIGSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ch9m9rtluhbpaatsrjfq.png"
+        }
+      }
+    },
+    "model": "1.8 FHEV (RYN7)",
+    "from": "2024/12",
+    "to": "n/a",
+    "name": "DACIA BIGSTER 1.8 FHEV (RYN7)",
+    "engineCodes": "H5P260",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1793",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_131190",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wvsr03rmfluk8zf5zq7u.png"
+        }
+      }
+    },
+    "model": "1.4 4WD",
+    "from": "1984/03",
+    "to": "1993/12",
+    "name": "DACIA DUSTER 1.4 4WD",
+    "engineCodes": "840",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_140388",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.0 LPG (HMMT)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.0 LPG (HMMT)",
+    "engineCodes": "H4D 450, H4D 460, H4D 480",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137591",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100 (HMMT)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.0 TCe 100 (HMMT)",
+    "engineCodes": "H4D 450, H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145234",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 90 (HMM6)",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.0 TCe 90 (HMM6)",
+    "engineCodes": "H4D 470",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147266",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.0 TCe LPG (HMM6)",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.0 TCe LPG (HMM6)",
+    "engineCodes": "H4D 470",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130105",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 125 4x4 (HMMA)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.2 TCe 125 4x4 (HMMA)",
+    "engineCodes": "H5F 410",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130104",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 125 (HMMA)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.2 TCe 125 (HMMA)",
+    "engineCodes": "H5F 408",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137589",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 130 4x4 (HMMF)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.3 TCe 130 4x4 (HMMF)",
+    "engineCodes": "H5H 470, H5H 480, H5H494",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_135291",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 130 (HMMF)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.3 TCe 130 (HMMF)",
+    "engineCodes": "H5H 470, H5H 480",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137590",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 150 4x4 (HMM3)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.3 TCe 150 4x4 (HMM3)",
+    "engineCodes": "H5H 470, H5H 480, H5H490",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_135292",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 150 (HMM3)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.3 TCe 150 (HMM3)",
+    "engineCodes": "H5H 470, H5H 480, H5H490",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130102",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 110 4x4 (HMAB)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 110 4x4 (HMAB)",
+    "engineCodes": "K9K 658",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130100",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 110 (HMAB)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 110 (HMAB)",
+    "engineCodes": "K9K 656, K9K 667",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146475",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 115 4x4",
+    "from": "2022/01",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 115 4x4",
+    "engineCodes": "K9K 874",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132857",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 115 4x4 (HMAD)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 115 4x4 (HMAD)",
+    "engineCodes": "K9K 874, K9K878",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132855",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 115 (HMAD)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 115 (HMAD)",
+    "engineCodes": "K9K 872, K9K 876",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130099",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 90 (HMAA)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 90 (HMAA)",
+    "engineCodes": "K9K 656",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132854",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 95 (HMAF)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.5 dCi 95 (HMAF)",
+    "engineCodes": "K9K 872",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130625",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 4x4 (HMM1)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.6 SCe 115 4x4 (HMM1)",
+    "engineCodes": "H4M 730",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130624",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 (HMM1)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.6 SCe 115 (HMM1)",
+    "engineCodes": "H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130626",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HM_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pb7ma8mqzzv5cigioltm.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 LPG (HMM1)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER (HM_) 1.6 SCe 115 LPG (HMM1)",
+    "engineCodes": "H4M 740",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100001",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 125",
+    "from": "2013/10",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.2 TCe 125",
+    "engineCodes": "H5F 404, H5F 408",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115494",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 125 4x4",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.2 TCe 125 4x4",
+    "engineCodes": "H5F 410",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_33041",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2010/04",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi",
+    "engineCodes": "K9K 796, K9K 830",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_53300",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/08",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi",
+    "engineCodes": "K9K 658, K9K 666, K9K 667, K9K 856, K9K 858",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5378",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 4x4",
+    "from": "2010/10",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi 4x4",
+    "engineCodes": "K9K 884, K9K 894",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100515",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 4x4",
+    "from": "2013/08",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi 4x4",
+    "engineCodes": "K9K 658, K9K 858, K9K 898",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5389",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 4x4 (HSMC, HSMD)",
+    "from": "2010/10",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi 4x4 (HSMC, HSMD)",
+    "engineCodes": "K9K 858, K9K 898",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5377",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (HSAJ)",
+    "from": "2010/10",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi (HSAJ)",
+    "engineCodes": "K9K 612, K9K 626, K9K 892",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_33042",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (HSMC)",
+    "from": "2010/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi (HSMC)",
+    "engineCodes": "K9K 896, K9K 898",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_126627",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (HSMD, HSM3)",
+    "from": "2013/08",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.5 dCi (HSMD, HSM3)",
+    "engineCodes": "K9K 856, K9K 858, K9K 898",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_33039",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2010/04",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 16V",
+    "engineCodes": "K4M 690, K4M 694, K4M 696, K4M 842, K4M 896",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_33040",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 16V 4x4",
+    "from": "2010/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 16V 4x4",
+    "engineCodes": "K4M 606, K4M 646",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_57443",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 16V Hi-Flex",
+    "from": "2010/08",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 16V Hi-Flex",
+    "engineCodes": "K4M 696",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11135",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 16V LPG",
+    "from": "2011/04",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 16V LPG",
+    "engineCodes": "K4M 616, K4M 642",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115497",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 SCe 115",
+    "engineCodes": "H4M 438, H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115498",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 4x4",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 SCe 115 4x4",
+    "engineCodes": "H4M 430, H4M 730, H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115499",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (HS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leh8tnzaq9qnfjavcrcg.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 LPG",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER (HS_) 1.6 SCe 115 LPG",
+    "engineCodes": "H4M 740",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158018",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (PYM_, PYN_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/le04ip5qeo9vq7hyjnj0.png"
+        }
+      }
+    },
+    "model": "1.0 ECO G-100",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "DACIA DUSTER (PYM_, PYN_) 1.0 ECO G-100",
+    "engineCodes": "n/a",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158164",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (PYM_, PYN_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/le04ip5qeo9vq7hyjnj0.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 130",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "DACIA DUSTER (PYM_, PYN_) 1.2 TCe 130",
+    "engineCodes": "H5F600",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158165",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (PYM_, PYN_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/le04ip5qeo9vq7hyjnj0.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 130 4x4",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "DACIA DUSTER (PYM_, PYN_) 1.2 TCe 130 4x4",
+    "engineCodes": "H5F604",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158022",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER (PYM_, PYN_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/le04ip5qeo9vq7hyjnj0.png"
+        }
+      }
+    },
+    "model": "1.6 HYBRID 140",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "DACIA DUSTER (PYM_, PYN_) 1.6 HYBRID 140",
+    "engineCodes": "H4M632",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119489",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.2 TCe 125 4x4 (HSAU)",
+    "from": "2013/10",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.2 TCe 125 4x4 (HSAU)",
+    "engineCodes": "H5F 410",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117995",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.5 dCi",
+    "engineCodes": "K9K 892",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117997",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.5 dCi",
+    "engineCodes": "K9K 666, K9K 856",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117996",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 4x4",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.5 dCi 4x4",
+    "engineCodes": "K9K 884, K9K 894",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117999",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 4x4",
+    "from": "2013/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.5 dCi 4x4",
+    "engineCodes": "K9K 658, K9K 858",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_137411",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.6 16V",
+    "engineCodes": "K4M 606, K4M 690, K4M 694, K4M 696, K4M 842",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117994",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 16V 4x4",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.6 16V 4x4",
+    "engineCodes": "K4M 606",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_117993",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 16V Hi-Flex",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.6 16V Hi-Flex",
+    "engineCodes": "K4M 696",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_119490",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115",
+    "from": "2015/06",
+    "to": "n/a",
+    "name": "DACIA DUSTER SUV Van 1.6 SCe 115",
+    "engineCodes": "H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_119491",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 4x4",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER SUV Van 1.6 SCe 115 4x4",
+    "engineCodes": "H4M 730, H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_154574",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "DUSTER",
+    "series": {
+      "title": "DUSTER SUV Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfaoogttj2g3cjmvrbkb.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 115 LPG",
+    "from": "2015/06",
+    "to": "2018/01",
+    "name": "DACIA DUSTER SUV Van 1.6 SCe 115 LPG",
+    "engineCodes": "H4M 738",
+    "kw": "84",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_146127",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "JOGGER",
+    "series": {
+      "title": "JOGGER (RK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krjfgec8xgajarmwsnjk.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100 ECO-G (RKMT)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "DACIA JOGGER (RK_) 1.0 TCe 100 ECO-G (RKMT)",
+    "engineCodes": "H4D 480",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_146128",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "JOGGER",
+    "series": {
+      "title": "JOGGER (RK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krjfgec8xgajarmwsnjk.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 110 (RKMD)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "DACIA JOGGER (RK_) 1.0 TCe 110 (RKMD)",
+    "engineCodes": "H5D490",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_146617",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "JOGGER",
+    "series": {
+      "title": "JOGGER (RK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krjfgec8xgajarmwsnjk.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 90 ECO-G (RKMT)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "DACIA JOGGER (RK_) 1.0 TCe 90 ECO-G (RKMT)",
+    "engineCodes": "H4D 480",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_151731",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "JOGGER",
+    "series": {
+      "title": "JOGGER (RK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krjfgec8xgajarmwsnjk.png"
+        }
+      }
+    },
+    "model": "1.6 HYBRID 140 (RKN8)",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "DACIA JOGGER (RK_) 1.6 HYBRID 140 (RKN8)",
+    "engineCodes": "H4M632",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_57440",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.2 TCe (JSAY, JSM0)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.2 TCe (JSAY, JSM0)",
+    "engineCodes": "H5F 402, H5F 408",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_138119",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 100 (JSNU)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.3 TCe 100 (JSNU)",
+    "engineCodes": "H5H 470, H5H490",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_136202",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.3 TCe 130 (JSNE)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.3 TCe 130 (JSNE)",
+    "engineCodes": "H5H 470",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_135282",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 Blue dCi 115 (JSJT)",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 Blue dCi 115 (JSJT)",
+    "engineCodes": "K9K 872",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_135283",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 Blue dCi 95 (JSJL, JSN7)",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 Blue dCi 95 (JSJL, JSN7)",
+    "engineCodes": "K9K 872, K9K 876",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_29803",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 dCi",
+    "engineCodes": "K9K 612, K9K 626",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_117835",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2015/06",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 dCi",
+    "engineCodes": "K9K 666, K9K 846",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_122487",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 dCi",
+    "engineCodes": "K9K 666, K9K 846",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_57441",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (JSMC, JSAF)",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 dCi (JSMC, JSAF)",
+    "engineCodes": "K9K 846, K9K 856",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_127029",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (JSMW)",
+    "from": "2012/11",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.5 dCi (JSMW)",
+    "engineCodes": "K9K 612, K9K 830",
+    "kw": "63",
+    "hp": "85",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_29717",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.6",
+    "engineCodes": "K7M 812, K7M 828",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_100409",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.6 LPG",
+    "engineCodes": "K7M 812, K7M 828",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_117017",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.6 LPG (JSAV)",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.6 LPG (JSAV)",
+    "engineCodes": "H4M 738, H4M 740",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_132806",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.6 LPG (JSNB)",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.6 LPG (JSNB)",
+    "engineCodes": "H4M 738, H4M 740",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_117834",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LODGY",
+    "series": {
+      "title": "LODGY (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rsn7aaktppbepq54ms64.png"
+        }
+      }
+    },
+    "model": "1.6 SCe 100 (JSAV)",
+    "from": "2015/06",
+    "to": "n/a",
+    "name": "DACIA LODGY (JS_) 1.6 SCe 100 (JSAV)",
+    "engineCodes": "H4M 738, H4M 740",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_125300",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.0 Hi-Flex (LS0R, LS1G)",
+    "from": "2011/01",
+    "to": "2012/10",
+    "name": "DACIA LOGAN (LS_) 1.0 Hi-Flex (LS0R, LS1G)",
+    "engineCodes": "D4D 760",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59315",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.2 16V LPG",
+    "from": "2006/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.2 16V LPG",
+    "engineCodes": "D4F 734",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6698",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.2 16V (LS1N, LS02, BS02)",
+    "from": "2006/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.2 16V (LS1N, LS02, BS02)",
+    "engineCodes": "D4F 732, D4F 734",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18389",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.4 (LS0A, LS0C, LS0E, LS0G)",
+    "from": "2004/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.4 (LS0A, LS0C, LS0E, LS0G)",
+    "engineCodes": "K7J 710, K7J 714",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4351",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.4 MPI LPG (LS0C)",
+    "from": "2006/02",
+    "to": "2012/12",
+    "name": "DACIA LOGAN (LS_) 1.4 MPI LPG (LS0C)",
+    "engineCodes": "K7J 710, K7J 714",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6696",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (LS04)",
+    "from": "2010/05",
+    "to": "2012/12",
+    "name": "DACIA LOGAN (LS_) 1.5 dCi (LS04)",
+    "engineCodes": "K9K 892",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6695",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (LS04)",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.5 dCi (LS04)",
+    "engineCodes": "K9K 892",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18979",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (LS0J, LS0Y)",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.5 dCi (LS0J, LS0Y)",
+    "engineCodes": "K9K 790",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19936",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (LS0K)",
+    "from": "2006/01",
+    "to": "2012/12",
+    "name": "DACIA LOGAN (LS_) 1.5 dCi (LS0K)",
+    "engineCodes": "K9K 792",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24490",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (LS0W)",
+    "from": "2007/09",
+    "to": "2011/12",
+    "name": "DACIA LOGAN (LS_) 1.5 dCi (LS0W)",
+    "engineCodes": "K9K 796",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57444",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 16V Flexifuel",
+    "from": "2010/07",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.6 16V Flexifuel",
+    "engineCodes": "K4M 696",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19368",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 16V (LS09, LS0L, LS0M, LS0P, LS0V, LS18, LS1S, LS1V,...",
+    "from": "2006/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.6 16V (LS09, LS0L, LS0M, LS0P, LS0V, LS18, LS1S, LS1V,...",
+    "engineCodes": "K4M 690, K4M 694, K4M 696, K4M 697, K4M 698",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11132",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 Bifuel",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.6 Bifuel",
+    "engineCodes": "K7M 718",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133882",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2004/08",
+    "to": "2011/03",
+    "name": "DACIA LOGAN (LS_) 1.6 LPG",
+    "engineCodes": "K7M 718",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18390",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 (LS0B, LS0D, LS0F, LS0H)",
+    "from": "2004/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.6 (LS0B, LS0D, LS0F, LS0H)",
+    "engineCodes": "K7M 710, K7M 718",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6691",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN (LS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r7ricrn2a10flscxynvl.png"
+        }
+      }
+    },
+    "model": "1.6 MPI 85",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN (LS_) 1.6 MPI 85",
+    "engineCodes": "K7M 800",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_140390",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.0 LPG",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.0 LPG",
+    "engineCodes": "H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127127",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.0 SCe 75",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.0 SCe 75",
+    "engineCodes": "B4D 400, B4D 401",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_140389",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.0 TCe 100",
+    "engineCodes": "H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_114211",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.2",
+    "engineCodes": "n/a",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58614",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.2",
+    "engineCodes": "D4F 732",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133885",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.2 LPG",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.2 LPG",
+    "engineCodes": "D4F 734",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57170",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.2 LPG",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.2 LPG",
+    "engineCodes": "D4F 734",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_135643",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.5 Blue dCi 95 (L8JL)",
+    "from": "2018/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.5 Blue dCi 95 (L8JL)",
+    "engineCodes": "K9K 872",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_110763",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.5 dCi",
+    "engineCodes": "K9K 830, K9K 838",
+    "kw": "63",
+    "hp": "84",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58617",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.5 dCi",
+    "engineCodes": "K9K 612, K9K 626",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58615",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.5 dCi / Blue dCi 75",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.5 dCi / Blue dCi 75",
+    "engineCodes": "K9K 612, K9K 626, K9K 872",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_128867",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2016/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.6",
+    "engineCodes": "K7M 812",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134758",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2013/06",
+    "to": "2016/08",
+    "name": "DACIA LOGAN II 1.6",
+    "engineCodes": "K7M 812",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_110762",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "DACIA LOGAN II 1.6 16V",
+    "engineCodes": "K4M 842",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58612",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "TCe 90 (L8MA, L8M1, L8AC)",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN II TCe 90 (L8MA, L8M1, L8AC)",
+    "engineCodes": "H4B 400, H4B 408, H4B 412",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124914",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rvn2upj8mgyk1wtralrx.png"
+        }
+      }
+    },
+    "model": "TCe 90 LPG",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN II TCe 90 LPG",
+    "engineCodes": "H4B 405, H4B 410",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_146709",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN III (3K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggoz2etat0qllnibdgqe.png"
+        }
+      }
+    },
+    "model": "1.0 SCe 65",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN III (3K_) 1.0 SCe 65",
+    "engineCodes": "n/a",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_146121",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN III (3K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggoz2etat0qllnibdgqe.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100 ECO-G",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN III (3K_) 1.0 TCe 100 ECO-G",
+    "engineCodes": "H4D 480",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_146708",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN III (3K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggoz2etat0qllnibdgqe.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 90 (3KM6)",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN III (3K_) 1.0 TCe 90 (3KM6)",
+    "engineCodes": "H4D 470",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19896",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2007/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.4",
+    "engineCodes": "K7J 710",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_134759",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2008/04",
+    "to": "2013/06",
+    "name": "DACIA LOGAN MCV (KS_) 1.5 dCi",
+    "engineCodes": "K9K 790",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6711",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (KS04)",
+    "from": "2010/05",
+    "to": "2013/06",
+    "name": "DACIA LOGAN MCV (KS_) 1.5 dCi (KS04)",
+    "engineCodes": "K9K 892",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6722",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (KS04)",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.5 dCi (KS04)",
+    "engineCodes": "K9K 892",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19899",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (KS0K)",
+    "from": "2007/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.5 dCi (KS0K)",
+    "engineCodes": "K9K 792",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24491",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.5 dCi (KS0W)",
+    "from": "2007/09",
+    "to": "2012/12",
+    "name": "DACIA LOGAN MCV (KS_) 1.5 dCi (KS0W)",
+    "engineCodes": "K9K 796",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7158",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 16V Hi-Flex",
+    "from": "2009/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 16V Hi-Flex",
+    "engineCodes": "K4M 690",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19898",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 16V (KS0L, KS0M, KS0P, KS1S)",
+    "from": "2007/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 16V (KS0L, KS0M, KS0P, KS1S)",
+    "engineCodes": "K4M 690, K4M 696, K4M 697",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124173",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 Bifuel",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 Bifuel",
+    "engineCodes": "K7M 718",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33356",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 Bifuel",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 Bifuel",
+    "engineCodes": "K7M 710",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19897",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 (KS0B, KS0D, KS0F)",
+    "from": "2007/02",
+    "to": "2013/06",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 (KS0B, KS0D, KS0F)",
+    "engineCodes": "K7M 710, K7M 718",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6710",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV (KS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h8n2uezswgh2pyumpn57.png"
+        }
+      }
+    },
+    "model": "1.6 MPI 85",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV (KS_) 1.6 MPI 85",
+    "engineCodes": "K7M 800",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_140391",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.0 LPG (K8ML)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.0 LPG (K8ML)",
+    "engineCodes": "H4D 450, H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_126215",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.0 SCe 75",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.0 SCe 75",
+    "engineCodes": "B4D 400, B4D 401",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_140392",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.0 TCe 100",
+    "engineCodes": "H4D 450, H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_114212",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.2",
+    "engineCodes": "D4F 732",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59714",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.2",
+    "engineCodes": "D4F 732",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_133887",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.2 LPG",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.2 LPG",
+    "engineCodes": "D4F 734",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59720",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.2 LPG",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.2 LPG",
+    "engineCodes": "D4F 734",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_135289",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.5 Blue dCi 95 (K8JL)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.5 Blue dCi 95 (K8JL)",
+    "engineCodes": "K9K 872",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_57168",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.5 dCi",
+    "engineCodes": "K9K 612, K9K 626",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_110764",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.5 dCi",
+    "engineCodes": "K9K 830, K9K 838",
+    "kw": "63",
+    "hp": "84",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59719",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.5 dCi",
+    "engineCodes": "K9K 612, K9K 626",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124913",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2013/06",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II 1.6",
+    "engineCodes": "K7M 812",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59716",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "TCe 90 (K8M1, K8MA, K8AC)",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II TCe 90 (K8M1, K8MA, K8AC)",
+    "engineCodes": "H4B 400, H4B 408, H4B 412",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_118703",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "LOGAN",
+    "series": {
+      "title": "LOGAN MCV II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utuc1cwc3b7qachxexvc.png"
+        }
+      }
+    },
+    "model": "TCe 90 LPG",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "DACIA LOGAN MCV II TCe 90 LPG",
+    "engineCodes": "H4B 405, H4B 410",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30959",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z5mdxiwzya6inlzbh9cs.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "1996/04",
+    "to": "2001/03",
+    "name": "DACIA NOVA 1.4",
+    "engineCodes": "C2J",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_30960",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z5mdxiwzya6inlzbh9cs.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1996/04",
+    "to": "2003/03",
+    "name": "DACIA NOVA 1.6",
+    "engineCodes": "XUJ",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1557",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124723",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.0 Hi-Flex",
+    "from": "2011/01",
+    "to": "2012/12",
+    "name": "DACIA SANDERO 1.0 Hi-Flex",
+    "engineCodes": "D4D 760",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31086",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.2 16V",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.2 16V",
+    "engineCodes": "D4F 732",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11131",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.2 16V LPG",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.2 16V LPG",
+    "engineCodes": "D4F 732",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_27576",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.4 (BS0C, BS0A, BS0G, BS1F, BS0E)",
+    "from": "2008/06",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.4 (BS0C, BS0A, BS0G, BS1F, BS0E)",
+    "engineCodes": "K7J 710, K7J 714",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7197",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.4 MPI LPG",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.4 MPI LPG",
+    "engineCodes": "K7J 714",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124722",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.5 dCi",
+    "engineCodes": "K9K 790",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31083",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.5 dCi",
+    "engineCodes": "K9K 792",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6666",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.5 dCi",
+    "engineCodes": "K9K 892",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31084",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.5 dCi",
+    "engineCodes": "K9K 796",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6675",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.5 dCi",
+    "engineCodes": "K9K 892",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59314",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2011/07",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.6 16V",
+    "engineCodes": "K4M 690, K4M 694",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12506",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 16V Bifuel",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.6 16V Bifuel",
+    "engineCodes": "K4M 690, K4M 694, K4M 696",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_27577",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 (BS0D, BS0B, BS0F, BS0H)",
+    "from": "2008/06",
+    "to": "n/a",
+    "name": "DACIA SANDERO 1.6 (BS0D, BS0B, BS0F, BS0H)",
+    "engineCodes": "K7M 710, K7M 718",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124918",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 Hi-Flex (BS1H)",
+    "from": "2008/06",
+    "to": "2012/12",
+    "name": "DACIA SANDERO 1.6 Hi-Flex (BS1H)",
+    "engineCodes": "K7M 732",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119193",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2010/05",
+    "to": "2012/10",
+    "name": "DACIA SANDERO 1.6 LPG",
+    "engineCodes": "K7M 818",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133896",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2008/06",
+    "to": "2012/12",
+    "name": "DACIA SANDERO 1.6 LPG",
+    "engineCodes": "K7M 718",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119048",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 LPG (BS03)",
+    "from": "2011/01",
+    "to": "2012/12",
+    "name": "DACIA SANDERO 1.6 LPG (BS03)",
+    "engineCodes": "K7M 818",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6667",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyte6atzmhj1vmodkyao.png"
+        }
+      }
+    },
+    "model": "1.6 MPI 85 (BS03)",
+    "from": "2010/05",
+    "to": "2013/06",
+    "name": "DACIA SANDERO 1.6 MPI 85 (BS03)",
+    "engineCodes": "K7M 800, K7M 818",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_140387",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.0 LPG (B8ML)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.0 LPG (B8ML)",
+    "engineCodes": "H4D 450, H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_126214",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.0 SCe 75 (B8JC, B8JD, B8NC)",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.0 SCe 75 (B8JC, B8JD, B8NC)",
+    "engineCodes": "B4D 400, B4D 401, B4D 490",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_140386",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100 (B8ML)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.0 TCe 100 (B8ML)",
+    "engineCodes": "H4D 450, H4D 460",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_114214",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.2",
+    "engineCodes": "D4F 732",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58134",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.2",
+    "engineCodes": "D4F 732",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58142",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.2 LPG",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.2 LPG",
+    "engineCodes": "D4F 734",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1149",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133169",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.5 Blue dCi 95 (B8JL)",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.5 Blue dCi 95 (B8JL)",
+    "engineCodes": "K9K 872",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_110761",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.5 dCi",
+    "engineCodes": "K9K 830",
+    "kw": "63",
+    "hp": "84",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58144",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.5 dCi",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.5 dCi",
+    "engineCodes": "K9K 612, K9K 626",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_35269",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.5 dCi 75 / Blue dCi 75 (B8JW, B8M4, B8AH, B8M7, B8M6)",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.5 dCi 75 / Blue dCi 75 (B8JW, B8M4, B8AH, B8M7, B8M6)",
+    "engineCodes": "K9K 612, K9K 626, K9K 838, K9K 872",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1461",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_113597",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2012/11",
+    "to": "n/a",
+    "name": "DACIA SANDERO II 1.6",
+    "engineCodes": "K7M 812",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58143",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "TCe 90 (B8M1, B8MA, B8AC)",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "DACIA SANDERO II TCe 90 (B8M1, B8MA, B8AC)",
+    "engineCodes": "H4B 400, H4B 408, H4B 410, H4B 411, H4B 412",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118704",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yo06joabbr8y5ptgpt4r.png"
+        }
+      }
+    },
+    "model": "TCe 90 LPG (B8M1)",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "DACIA SANDERO II TCe 90 LPG (B8M1)",
+    "engineCodes": "H4B 410",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "898",
+    "liters": "0.9",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145025",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 SCe 65",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 SCe 65",
+    "engineCodes": "B4D 419",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145026",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 TCe 100",
+    "engineCodes": "H4D 480",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145027",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 100 ECO-G",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 TCe 100 ECO-G",
+    "engineCodes": "H4D 480",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_148078",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 110",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 TCe 110",
+    "engineCodes": "H5D490",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145028",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 TCe 90",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 TCe 90",
+    "engineCodes": "H4D 470",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145029",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SANDERO",
+    "series": {
+      "title": "SANDERO III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bkzejmqgr6k9mlkavqlp.png"
+        }
+      }
+    },
+    "model": "1.0 TCe LPG",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "DACIA SANDERO III 1.0 TCe LPG",
+    "engineCodes": "H4D 470",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_23449",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SOLENZA",
+    "series": {
+      "title": "SOLENZA (B41_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ps3bz8cmylobuzzoqpgt.png"
+        }
+      }
+    },
+    "model": "1.4 (B41A, B41B, B41C)",
+    "from": "2003/02",
+    "to": "2005/10",
+    "name": "DACIA SOLENZA (B41_) 1.4 (B41A, B41B, B41C)",
+    "engineCodes": "E7J 262",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_23450",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SOLENZA",
+    "series": {
+      "title": "SOLENZA (B41_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ps3bz8cmylobuzzoqpgt.png"
+        }
+      }
+    },
+    "model": "1.9 D (B41E, B41F, B41G)",
+    "from": "2003/02",
+    "to": "n/a",
+    "name": "DACIA SOLENZA (B41_) 1.9 D (B41E, B41F, B41G)",
+    "engineCodes": "F8Q 636",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1870",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_142185",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SPRING",
+    "series": {
+      "title": "SPRING",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/endaqhacufcbxa6dgaga.png"
+        }
+      }
+    },
+    "model": "EV (B6M1)",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "DACIA SPRING EV (B6M1)",
+    "engineCodes": "4DB 401",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152893",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SPRING",
+    "series": {
+      "title": "SPRING",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/endaqhacufcbxa6dgaga.png"
+        }
+      }
+    },
+    "model": "Extreme",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "DACIA SPRING Extreme",
+    "engineCodes": "4DB 403",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801238",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SPRING",
+    "series": {
+      "title": "SPRING Cargo",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bx5xwoaw6pz9wzm2zg0m.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/12",
+    "to": "n/a",
+    "name": "DACIA SPRING Cargo EV",
+    "engineCodes": "4DB 403",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback Van"
+  },
+  {
+    "code": "CAR_30961",
+    "manufacturer": {
+      "title": "DACIA"
+    },
+    "family": "SUPERNOVA",
+    "series": {
+      "title": "SUPERNOVA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fpub6cfeumgujto6gnf6.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2000/04",
+    "to": "2003/03",
+    "name": "DACIA SUPERNOVA 1.4",
+    "engineCodes": "E7J 262",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

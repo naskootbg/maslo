@@ -1,0 +1,3026 @@
+[
+  {
+    "code": "CAR_33217",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "1.5i",
+    "series": {
+      "title": "1.5i (1C4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1994/07",
+    "to": "1995/10",
+    "name": "DAEWOO 1.5i (1C4) 1.5",
+    "engineCodes": "G15MF",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_21659",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ARANOS",
+    "series": {
+      "title": "ARANOS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yipll6qopwskbm3flone.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "1997/11",
+    "name": "DAEWOO ARANOS 1.5",
+    "engineCodes": "V15L",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21660",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ARANOS",
+    "series": {
+      "title": "ARANOS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yipll6qopwskbm3flone.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1995/01",
+    "to": "1997/11",
+    "name": "DAEWOO ARANOS 1.8",
+    "engineCodes": "Y18L",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21661",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ARANOS",
+    "series": {
+      "title": "ARANOS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yipll6qopwskbm3flone.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1995/01",
+    "to": "1997/11",
+    "name": "DAEWOO ARANOS 2.0",
+    "engineCodes": "C20LE",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_55612",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "BROUGHAM",
+    "series": {
+      "title": "BROUGHAM",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vt1fc0yzo5zdc4dbg0az.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1994/08",
+    "to": "1997/12",
+    "name": "DAEWOO BROUGHAM 2.0",
+    "engineCodes": "C20SE",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_55613",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "BROUGHAM",
+    "series": {
+      "title": "BROUGHAM",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vt1fc0yzo5zdc4dbg0az.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1994/08",
+    "to": "1997/12",
+    "name": "DAEWOO BROUGHAM 2.0",
+    "engineCodes": "X 20 XEV",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28423",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "CIELO",
+    "series": {
+      "title": "CIELO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f4gibuudo2myoqir0eeq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/04",
+    "to": "1997/07",
+    "name": "DAEWOO CIELO 1.5",
+    "engineCodes": "Y15L",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10705",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "CIELO",
+    "series": {
+      "title": "CIELO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f4gibuudo2myoqir0eeq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2000/11",
+    "name": "DAEWOO CIELO 1.5",
+    "engineCodes": "G15MF",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21860",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "CIELO",
+    "series": {
+      "title": "CIELO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f4gibuudo2myoqir0eeq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1994/06",
+    "to": "1998/07",
+    "name": "DAEWOO CIELO 1.5",
+    "engineCodes": "V15L",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_121740",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "CIELO",
+    "series": {
+      "title": "CIELO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f4gibuudo2myoqir0eeq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1994/06",
+    "to": "1995/03",
+    "name": "DAEWOO CIELO 1.5",
+    "engineCodes": "A15MF",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33219",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "CIELO",
+    "series": {
+      "title": "CIELO LOAD RUNNER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1996/02",
+    "to": "1997/08",
+    "name": "DAEWOO CIELO LOAD RUNNER 1.5",
+    "engineCodes": "G15MF",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback Van"
+  },
+  {
+    "code": "CAR_15653",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1993/10",
+    "to": "1994/09",
+    "name": "DAEWOO ESPERO (KLEJ) 1.5 16V",
+    "engineCodes": "A15MF",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4564",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1995/02",
+    "to": "1999/06",
+    "name": "DAEWOO ESPERO (KLEJ) 1.5 16V",
+    "engineCodes": "A15MF",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4565",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1995/02",
+    "to": "1999/09",
+    "name": "DAEWOO ESPERO (KLEJ) 1.8",
+    "engineCodes": "C18LE",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4567",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1995/02",
+    "to": "1999/06",
+    "name": "DAEWOO ESPERO (KLEJ) 1.8",
+    "engineCodes": "C18LE",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15652",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1991/10",
+    "to": "1993/09",
+    "name": "DAEWOO ESPERO (KLEJ) 2.0",
+    "engineCodes": "C20LZ",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4568",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1995/02",
+    "to": "1999/06",
+    "name": "DAEWOO ESPERO (KLEJ) 2.0",
+    "engineCodes": "C20LE",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15654",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "ESPERO",
+    "series": {
+      "title": "ESPERO (KLEJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqw55kg53ch3tctgpzgy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1993/10",
+    "to": "1997/12",
+    "name": "DAEWOO ESPERO (KLEJ) 2.0",
+    "engineCodes": "C20LE",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17168",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "EVANDA",
+    "series": {
+      "title": "EVANDA (KLAL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljd8t4khokggtadeytyb.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2002/08",
+    "to": "n/a",
+    "name": "DAEWOO EVANDA (KLAL) 2.0",
+    "engineCodes": "X 20 SED",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17235",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l2vxma9mw3urjilp3jse.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2003/04",
+    "to": "n/a",
+    "name": "DAEWOO KALOS (KLAS) 1.2",
+    "engineCodes": "B12S1",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1150",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16986",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l2vxma9mw3urjilp3jse.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2002/09",
+    "to": "n/a",
+    "name": "DAEWOO KALOS (KLAS) 1.4",
+    "engineCodes": "F14S3",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17236",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l2vxma9mw3urjilp3jse.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "2003/04",
+    "to": "n/a",
+    "name": "DAEWOO KALOS (KLAS) 1.4 16V",
+    "engineCodes": "F14D3",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129473",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l2vxma9mw3urjilp3jse.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2003/02",
+    "to": "n/a",
+    "name": "DAEWOO KALOS (KLAS) 1.6",
+    "engineCodes": "F16S4",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28036",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS Saloon (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mavsxbjpok8ntvnwekeu.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2002/11",
+    "to": "2004/12",
+    "name": "DAEWOO KALOS Saloon (KLAS) 1.4",
+    "engineCodes": "F14S3",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28037",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS Saloon (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mavsxbjpok8ntvnwekeu.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2003/05",
+    "to": "2004/12",
+    "name": "DAEWOO KALOS Saloon (KLAS) 1.4",
+    "engineCodes": "F14D3",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22096",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KALOS",
+    "series": {
+      "title": "KALOS Saloon (KLAS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mavsxbjpok8ntvnwekeu.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2002/11",
+    "to": "2004/12",
+    "name": "DAEWOO KALOS Saloon (KLAS) 1.5",
+    "engineCodes": "F15S",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_113321",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ef9csx3dk5j2kk3e7rxx.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/01",
+    "to": "2001/02",
+    "name": "DAEWOO KORANDO (KJ) 2.3",
+    "engineCodes": "E23",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11279",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ef9csx3dk5j2kk3e7rxx.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO (KJ) 2.3",
+    "engineCodes": "M 161.970",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11281",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ef9csx3dk5j2kk3e7rxx.png"
+        }
+      }
+    },
+    "model": "2.9 D",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO (KJ) 2.9 D",
+    "engineCodes": "MB-OM 662",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11880",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ef9csx3dk5j2kk3e7rxx.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO (KJ) 2.9 TD",
+    "engineCodes": "MB-OM 601 29TD",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11280",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ef9csx3dk5j2kk3e7rxx.png"
+        }
+      }
+    },
+    "model": "3.2 4x4",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO (KJ) 3.2 4x4",
+    "engineCodes": "M 104.995",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11882",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk9cszzaty340htfy9bb.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/02",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO Cabrio (KJ) 2.0 16V",
+    "engineCodes": "M 161.950",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_113317",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk9cszzaty340htfy9bb.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/02",
+    "to": "2001/02",
+    "name": "DAEWOO KORANDO Cabrio (KJ) 2.3",
+    "engineCodes": "E23",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11285",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk9cszzaty340htfy9bb.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/02",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO Cabrio (KJ) 2.3",
+    "engineCodes": "M 161.970",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_9094",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk9cszzaty340htfy9bb.png"
+        }
+      }
+    },
+    "model": "2.9 D",
+    "from": "1999/02",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO Cabrio (KJ) 2.9 D",
+    "engineCodes": "MB-OM 662",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10169",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk9cszzaty340htfy9bb.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1999/02",
+    "to": "n/a",
+    "name": "DAEWOO KORANDO Cabrio (KJ) 2.9 TD",
+    "engineCodes": "MB-OM 601 29TD",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_22101",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LABO",
+    "series": {
+      "title": "LABO Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1995/03",
+    "to": "1998/07",
+    "name": "DAEWOO LABO Platform/Chassis 0.8",
+    "engineCodes": "F8A",
+    "kw": "29",
+    "hp": "39",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_17580",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LACETTI",
+    "series": {
+      "title": "LACETTI Hatchback (KLAN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnngfmrlyz5cakkpwkyv.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2004/02",
+    "to": "n/a",
+    "name": "DAEWOO LACETTI Hatchback (KLAN) 1.4",
+    "engineCodes": "F14D3",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17962",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LACETTI",
+    "series": {
+      "title": "LACETTI Hatchback (KLAN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnngfmrlyz5cakkpwkyv.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/02",
+    "to": "n/a",
+    "name": "DAEWOO LACETTI Hatchback (KLAN) 1.6",
+    "engineCodes": "F16D3",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17963",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LACETTI",
+    "series": {
+      "title": "LACETTI Hatchback (KLAN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnngfmrlyz5cakkpwkyv.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2004/02",
+    "to": "n/a",
+    "name": "DAEWOO LACETTI Hatchback (KLAN) 1.8",
+    "engineCodes": "T18SED",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9030",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cd9oulnpv0szt81tjzge.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO LANOS (KLAT) 1.3",
+    "engineCodes": "A13SMS",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1349",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9032",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cd9oulnpv0szt81tjzge.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO LANOS (KLAT) 1.5",
+    "engineCodes": "A15SMS",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9034",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cd9oulnpv0szt81tjzge.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO LANOS (KLAT) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9031",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtl7deyxgqlexltday8u.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO LANOS Saloon (KLAT) 1.3",
+    "engineCodes": "A13SMS",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1349",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9033",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtl7deyxgqlexltday8u.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO LANOS Saloon (KLAT) 1.5",
+    "engineCodes": "A15SMS",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14138",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon (KLAT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtl7deyxgqlexltday8u.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/02",
+    "to": "n/a",
+    "name": "DAEWOO LANOS Saloon (KLAT) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22602",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEGANZA",
+    "series": {
+      "title": "LEGANZA (KLAV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b5flo0it1dirxdnbcgah.png"
+        }
+      }
+    },
+    "model": "1.8 CD",
+    "from": "1997/06",
+    "to": "2003/07",
+    "name": "DAEWOO LEGANZA (KLAV) 1.8 CD",
+    "engineCodes": "C18LE",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19429",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEGANZA",
+    "series": {
+      "title": "LEGANZA (KLAV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b5flo0it1dirxdnbcgah.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "2000/07",
+    "to": "2004/04",
+    "name": "DAEWOO LEGANZA (KLAV) 2.0 16V",
+    "engineCodes": "T20SED",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9029",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEGANZA",
+    "series": {
+      "title": "LEGANZA (KLAV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b5flo0it1dirxdnbcgah.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1997/06",
+    "to": "2002/12",
+    "name": "DAEWOO LEGANZA (KLAV) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700239",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEGANZA",
+    "series": {
+      "title": "LEGANZA (KLAV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b5flo0it1dirxdnbcgah.png"
+        }
+      }
+    },
+    "model": "2.0 8V E",
+    "from": "1997/04",
+    "to": "n/a",
+    "name": "DAEWOO LEGANZA (KLAV) 2.0 8V E",
+    "engineCodes": "CE20NE",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18629",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEGANZA",
+    "series": {
+      "title": "LEGANZA (KLAV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b5flo0it1dirxdnbcgah.png"
+        }
+      }
+    },
+    "model": "2.2 16V",
+    "from": "1999/04",
+    "to": "2002/12",
+    "name": "DAEWOO LEGANZA (KLAV) 2.2 16V",
+    "engineCodes": "T22SED",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2198",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22131",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEMANS",
+    "series": {
+      "title": "LEMANS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qaq3sxb2foz6grkydxxy.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/09",
+    "to": "1995/07",
+    "name": "DAEWOO LEMANS 1.6",
+    "engineCodes": "A16D",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22132",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "LEMANS",
+    "series": {
+      "title": "LEMANS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qaq3sxb2foz6grkydxxy.png"
+        }
+      }
+    },
+    "model": "2.0 GSE",
+    "from": "1990/09",
+    "to": "1993/07",
+    "name": "DAEWOO LEMANS 2.0 GSE",
+    "engineCodes": "C20LE",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26769",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MAGNUS",
+    "series": {
+      "title": "MAGNUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/apduf0nhltjcs4j6vmxr.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "2003/08",
+    "to": "2004/12",
+    "name": "DAEWOO MAGNUS 2.5",
+    "engineCodes": "X 25 D1",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "2492",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_121745",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MATIZ",
+    "series": {
+      "title": "MATIZ (M100, M150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dc7f7pdyhjhyyo2nlddv.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1998/09",
+    "to": "2003/04",
+    "name": "DAEWOO MATIZ (M100, M150) 0.8",
+    "engineCodes": "F8CV",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10005",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MATIZ",
+    "series": {
+      "title": "MATIZ (M100, M150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dc7f7pdyhjhyyo2nlddv.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1998/09",
+    "to": "n/a",
+    "name": "DAEWOO MATIZ (M100, M150) 0.8",
+    "engineCodes": "F8CV",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17234",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MATIZ",
+    "series": {
+      "title": "MATIZ (M100, M150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dc7f7pdyhjhyyo2nlddv.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2003/01",
+    "to": "n/a",
+    "name": "DAEWOO MATIZ (M100, M150) 1.0",
+    "engineCodes": "B10S",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "995",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14508",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftpaxswgfjn2yqq53og4.png"
+        }
+      }
+    },
+    "model": "2.2 TD",
+    "from": "1999/09",
+    "to": "n/a",
+    "name": "DAEWOO MUSSO (FJ) 2.2 TD",
+    "engineCodes": "MB OM 601",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2299",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11282",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftpaxswgfjn2yqq53og4.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO MUSSO (FJ) 2.3",
+    "engineCodes": "M 111.970",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11284",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftpaxswgfjn2yqq53og4.png"
+        }
+      }
+    },
+    "model": "2.9 D 4x4",
+    "from": "1999/01",
+    "to": "1999/09",
+    "name": "DAEWOO MUSSO (FJ) 2.9 D 4x4",
+    "engineCodes": "MB-OM 662",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14437",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftpaxswgfjn2yqq53og4.png"
+        }
+      }
+    },
+    "model": "2.9 TD 4x4",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO MUSSO (FJ) 2.9 TD 4x4",
+    "engineCodes": "OM662LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11283",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftpaxswgfjn2yqq53og4.png"
+        }
+      }
+    },
+    "model": "3.2 4x4",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "DAEWOO MUSSO (FJ) 3.2 4x4",
+    "engineCodes": "M 104.992",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7758",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nrcuvomcn3kfghyandoy.png"
+        }
+      }
+    },
+    "model": "1.5 (08, 68)",
+    "from": "1996/08",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA 1.5 (08, 68)",
+    "engineCodes": "G15MF",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4569",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nrcuvomcn3kfghyandoy.png"
+        }
+      }
+    },
+    "model": "1.5 (08, 68)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA 1.5 (08, 68)",
+    "engineCodes": "G15MF",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4570",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nrcuvomcn3kfghyandoy.png"
+        }
+      }
+    },
+    "model": "1.5 (08, 68)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA 1.5 (08, 68)",
+    "engineCodes": "G15MF",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4571",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nrcuvomcn3kfghyandoy.png"
+        }
+      }
+    },
+    "model": "1.5 16V (08, 68)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA 1.5 16V (08, 68)",
+    "engineCodes": "A15MF",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4574",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsyw1huj4jlwgss0cgjk.png"
+        }
+      }
+    },
+    "model": "1.5 16V (19)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA Saloon 1.5 16V (19)",
+    "engineCodes": "A15MF",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7757",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsyw1huj4jlwgss0cgjk.png"
+        }
+      }
+    },
+    "model": "1.5 (19)",
+    "from": "1996/08",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA Saloon 1.5 (19)",
+    "engineCodes": "G15MF",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4572",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsyw1huj4jlwgss0cgjk.png"
+        }
+      }
+    },
+    "model": "1.5 (19)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA Saloon 1.5 (19)",
+    "engineCodes": "G15MF",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4573",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NEXIA",
+    "series": {
+      "title": "NEXIA Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsyw1huj4jlwgss0cgjk.png"
+        }
+      }
+    },
+    "model": "1.5 (19)",
+    "from": "1995/02",
+    "to": "1997/08",
+    "name": "DAEWOO NEXIA Saloon 1.5 (19)",
+    "engineCodes": "G15MF",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10781",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ucjtqciw9pr2xvjyffdk.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/05",
+    "to": "1999/05",
+    "name": "DAEWOO NUBIRA (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9024",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ucjtqciw9pr2xvjyffdk.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA (J100) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128992",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnp3m81kpwbqpf7wssvd.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1999/06",
+    "to": "2002/07",
+    "name": "DAEWOO NUBIRA (J150) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128991",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnp3m81kpwbqpf7wssvd.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/06",
+    "to": "2002/07",
+    "name": "DAEWOO NUBIRA (J150) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128999",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Estate (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ka9g5yructksvpiye3tn.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1999/06",
+    "to": "2002/12",
+    "name": "DAEWOO NUBIRA Estate (J150) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_128998",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Estate (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ka9g5yructksvpiye3tn.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/06",
+    "to": "2002/07",
+    "name": "DAEWOO NUBIRA Estate (J150) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19433",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk6wsesykuraex58xso2.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2000/07",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Saloon (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9026",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk6wsesykuraex58xso2.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/05",
+    "to": "1999/05",
+    "name": "DAEWOO NUBIRA Saloon (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129352",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk6wsesykuraex58xso2.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "1997/04",
+    "to": "1999/05",
+    "name": "DAEWOO NUBIRA Saloon (J100) 1.8 16V",
+    "engineCodes": "L84(110CUL4)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19430",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk6wsesykuraex58xso2.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "2000/12",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Saloon (J100) 2.0 16V",
+    "engineCodes": "T20SED",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9025",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk6wsesykuraex58xso2.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Saloon (J100) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_128997",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qsl4uj6o7cptzvuebqi6.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1999/06",
+    "to": "2002/07",
+    "name": "DAEWOO NUBIRA Saloon (J150) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129080",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J150)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qsl4uj6o7cptzvuebqi6.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/06",
+    "to": "2002/07",
+    "name": "DAEWOO NUBIRA Saloon (J150) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27996",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J200)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssten8airjsmxescsrhq.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2003/10",
+    "to": "2004/12",
+    "name": "DAEWOO NUBIRA Saloon (J200) 1.4",
+    "engineCodes": "F14D3",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1399",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17237",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J200)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssten8airjsmxescsrhq.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2003/07",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Saloon (J200) 1.6",
+    "engineCodes": "F16D3",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17238",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Saloon (J200)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssten8airjsmxescsrhq.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2003/07",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Saloon (J200) 1.8",
+    "engineCodes": "T18SED",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19434",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crfbru9le6cbqi4vogpk.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/06",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19432",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crfbru9le6cbqi4vogpk.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2000/12",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9027",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crfbru9le6cbqi4vogpk.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1997/05",
+    "to": "1999/05",
+    "name": "DAEWOO NUBIRA Wagon (J100) 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19431",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crfbru9le6cbqi4vogpk.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "2000/12",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J100) 2.0 16V",
+    "engineCodes": "T20SED",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9028",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crfbru9le6cbqi4vogpk.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1997/05",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J100) 2.0 16V",
+    "engineCodes": "X 20 SED",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19800",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J200)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/grkh3yzpzgmeeaxexgqr.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2003/07",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J200) 1.6",
+    "engineCodes": "F16D3",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19801",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "NUBIRA",
+    "series": {
+      "title": "NUBIRA Wagon (J200)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/grkh3yzpzgmeeaxexgqr.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2003/07",
+    "to": "n/a",
+    "name": "DAEWOO NUBIRA Wagon (J200) 1.8",
+    "engineCodes": "T18SED",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_117013",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "PRINCE",
+    "series": {
+      "title": "PRINCE (J19)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiuvtyquzpmmwyzcho6t.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1993/08",
+    "to": "1998/08",
+    "name": "DAEWOO PRINCE (J19) 1.8",
+    "engineCodes": "C18LE",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21310",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "PRINCE",
+    "series": {
+      "title": "PRINCE (J19)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiuvtyquzpmmwyzcho6t.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1992/08",
+    "to": "1995/07",
+    "name": "DAEWOO PRINCE (J19) 2.0",
+    "engineCodes": "C20LZ",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21311",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "PRINCE",
+    "series": {
+      "title": "PRINCE (J19)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiuvtyquzpmmwyzcho6t.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1994/08",
+    "to": "1998/12",
+    "name": "DAEWOO PRINCE (J19) 2.0",
+    "engineCodes": "C 20 NED, C20LE",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28421",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "PRINCE",
+    "series": {
+      "title": "PRINCE (J19)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiuvtyquzpmmwyzcho6t.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1993/08",
+    "to": "1998/08",
+    "name": "DAEWOO PRINCE (J19) 2.0",
+    "engineCodes": "X 20 XEV",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20858",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ezwzduhhk186jmmf4qqw.png"
+        }
+      }
+    },
+    "model": "2.3 RX230 4x4",
+    "from": "2002/05",
+    "to": "n/a",
+    "name": "DAEWOO REXTON (GAB_) 2.3 RX230 4x4",
+    "engineCodes": "M 161.974",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16839",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ezwzduhhk186jmmf4qqw.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "2002/04",
+    "to": "n/a",
+    "name": "DAEWOO REXTON (GAB_) 2.9 TD",
+    "engineCodes": "OM 662.983",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16838",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ezwzduhhk186jmmf4qqw.png"
+        }
+      }
+    },
+    "model": "3.2 V6",
+    "from": "2002/04",
+    "to": "n/a",
+    "name": "DAEWOO REXTON (GAB_) 3.2 V6",
+    "engineCodes": "M 162.992",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19435",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TACUMA",
+    "series": {
+      "title": "TACUMA / REZZO (U100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bk4vdkdorx0xdqgnol3c.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/09",
+    "to": "n/a",
+    "name": "DAEWOO TACUMA / REZZO (U100) 1.8",
+    "engineCodes": "F18S2",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1761",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16515",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TACUMA",
+    "series": {
+      "title": "TACUMA / REZZO (U100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bk4vdkdorx0xdqgnol3c.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/09",
+    "to": "n/a",
+    "name": "DAEWOO TACUMA / REZZO (U100) 1.8",
+    "engineCodes": "F18S2",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1761",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14857",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TACUMA",
+    "series": {
+      "title": "TACUMA / REZZO (U100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bk4vdkdorx0xdqgnol3c.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/09",
+    "to": "n/a",
+    "name": "DAEWOO TACUMA / REZZO (U100) 1.8",
+    "engineCodes": "F18S2",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1761",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16518",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TACUMA",
+    "series": {
+      "title": "TACUMA / REZZO (U100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bk4vdkdorx0xdqgnol3c.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2001/09",
+    "to": "2004/12",
+    "name": "DAEWOO TACUMA / REZZO (U100) 2.0",
+    "engineCodes": "T20SED",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14858",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TACUMA",
+    "series": {
+      "title": "TACUMA / REZZO (U100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bk4vdkdorx0xdqgnol3c.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2000/09",
+    "to": "n/a",
+    "name": "DAEWOO TACUMA / REZZO (U100) 2.0",
+    "engineCodes": "C20SED, T20SED",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_121744",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TICO",
+    "series": {
+      "title": "TICO (KLY3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ag5xlw6wjoisjquauvzp.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1995/08",
+    "to": "1997/05",
+    "name": "DAEWOO TICO (KLY3) 0.8",
+    "engineCodes": "F8B",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4575",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TICO",
+    "series": {
+      "title": "TICO (KLY3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ag5xlw6wjoisjquauvzp.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1995/02",
+    "to": "2000/12",
+    "name": "DAEWOO TICO (KLY3) 0.8",
+    "engineCodes": "F8C",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19695",
+    "manufacturer": {
+      "title": "DAEWOO"
+    },
+    "family": "TICO",
+    "series": {
+      "title": "TICO (KLY3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ag5xlw6wjoisjquauvzp.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1996/01",
+    "to": "2000/12",
+    "name": "DAEWOO TICO (KLY3) 0.8",
+    "engineCodes": "F8CV",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "code": "CAR_800894",
+    "manufacturer": {
+      "title": "LEAPMOTOR"
+    },
+    "family": "C10",
+    "series": {
+      "title": "C10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "LEAPMOTOR C10 EV",
+    "engineCodes": "TZ220XY010",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801553",
+    "manufacturer": {
+      "title": "LEAPMOTOR"
+    },
+    "family": "C10",
+    "series": {
+      "title": "C10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "REEV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "LEAPMOTOR C10 REEV",
+    "engineCodes": "H15R, TZ220XY010",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800993",
+    "manufacturer": {
+      "title": "LEAPMOTOR"
+    },
+    "family": "T03",
+    "series": {
+      "title": "T03",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/08",
+    "to": "n/a",
+    "name": "LEAPMOTOR T03 EV",
+    "engineCodes": "TZ180XS007",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

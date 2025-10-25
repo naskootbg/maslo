@@ -1,0 +1,7506 @@
+[
+  {
+    "code": "CAR_151489",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "AVENGER",
+    "series": {
+      "title": "AVENGER (J2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ebap2zxym1a47wgfw1rv.png"
+        }
+      }
+    },
+    "model": "1.2 GSE T3",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "JEEP AVENGER (J2) 1.2 GSE T3",
+    "engineCodes": "EB2ADTD",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801000",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "AVENGER",
+    "series": {
+      "title": "AVENGER (J2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ebap2zxym1a47wgfw1rv.png"
+        }
+      }
+    },
+    "model": "1.2 Hybrid 4Xe",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "JEEP AVENGER (J2) 1.2 Hybrid 4Xe",
+    "engineCodes": "n/a",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156939",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "AVENGER",
+    "series": {
+      "title": "AVENGER (J2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ebap2zxym1a47wgfw1rv.png"
+        }
+      }
+    },
+    "model": "1.2 T3 e-Hybrid",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "JEEP AVENGER (J2) 1.2 T3 e-Hybrid",
+    "engineCodes": "n/a",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151490",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "AVENGER",
+    "series": {
+      "title": "AVENGER (J2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ebap2zxym1a47wgfw1rv.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "JEEP AVENGER (J2) Electric",
+    "engineCodes": "ZKW (ZK02)",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16223",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2001/09",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 2.4 4x4",
+    "engineCodes": "ED1",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20717",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.4 Laredo",
+    "from": "2001/10",
+    "to": "2004/09",
+    "name": "JEEP CHEROKEE (KJ) 2.4 Laredo",
+    "engineCodes": "ED1",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16225",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.5 CRD 4x4",
+    "from": "2001/09",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 2.5 CRD 4x4",
+    "engineCodes": "ENJ, R 425 DOHC",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_45002",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2004/09",
+    "to": "2006/12",
+    "name": "JEEP CHEROKEE (KJ) 2.8 CRD",
+    "engineCodes": "ENR",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17258",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD 4x4",
+    "from": "2002/11",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 2.8 CRD 4x4",
+    "engineCodes": "ENR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18793",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD 4x4",
+    "from": "2004/11",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 2.8 CRD 4x4",
+    "engineCodes": "ENR",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_45000",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "3.7",
+    "from": "2001/09",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 3.7",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16224",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "3.7 4x4",
+    "from": "2001/09",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 3.7 4x4",
+    "engineCodes": "EKG",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3698",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17737",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "3.7 4x4",
+    "from": "2003/08",
+    "to": "2008/01",
+    "name": "JEEP CHEROKEE (KJ) 3.7 4x4",
+    "engineCodes": "EKG",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_55917",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "3.7 4x4",
+    "from": "2001/09",
+    "to": "2007/10",
+    "name": "JEEP CHEROKEE (KJ) 3.7 4x4",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20718",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7yvkv7mpfogufppdwsu.png"
+        }
+      }
+    },
+    "model": "3.7 Laredo",
+    "from": "2001/10",
+    "to": "2004/09",
+    "name": "JEEP CHEROKEE (KJ) 3.7 Laredo",
+    "engineCodes": "EKG",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_31278",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "2.8 CRD 4x4",
+    "from": "2008/05",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KK) 2.8 CRD 4x4",
+    "engineCodes": "ENS",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_55928",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "2.8 CRD 4x4",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KK) 2.8 CRD 4x4",
+    "engineCodes": "ENS",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_131876",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "3.7 V6",
+    "from": "2008/01",
+    "to": "2013/03",
+    "name": "JEEP CHEROKEE (KK) 3.7 V6",
+    "engineCodes": "EKG",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12566",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "3.7 V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KK) 3.7 V6",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_33684",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "3.7 V6 4x4",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KK) 3.7 V6 4x4",
+    "engineCodes": "EKG",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12567",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p9ffmcv3kctnysitenoz.png"
+        }
+      }
+    },
+    "model": "3.7 V6 All-wheel Drive",
+    "from": "2008/01",
+    "to": "2012/08",
+    "name": "JEEP CHEROKEE (KK) 3.7 V6 All-wheel Drive",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_105892",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2014/04",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE (KL) 2.0 CRD",
+    "engineCodes": "EBS, EBT",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_105894",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2014/04",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE (KL) 2.0 CRD 4x4",
+    "engineCodes": "EBS, EBT",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_105875",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2014/04",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE (KL) 2.0 CRD 4x4",
+    "engineCodes": "EBS, EBT",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_135666",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.0 T-GDi",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.0 T-GDi",
+    "engineCodes": "EC1",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133714",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.2 CRD",
+    "engineCodes": "EBV",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133321",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.2 CRD",
+    "engineCodes": "EBV",
+    "kw": "143",
+    "hp": "195",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_116214",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2015/08",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE (KL) 2.2 CRD 4x4",
+    "engineCodes": "EBU, EBV, LAU 61",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133316",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.2 CRD 4x4",
+    "engineCodes": "EBV",
+    "kw": "143",
+    "hp": "195",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_116215",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2015/08",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE (KL) 2.2 CRD 4x4",
+    "engineCodes": "EBU, EBV, LAU 61",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106102",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.4",
+    "engineCodes": "ED6, EDD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_126993",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.4",
+    "engineCodes": "ED6",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100390",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.4 4x4",
+    "engineCodes": "ED6, EDD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107324",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.4 4x4",
+    "engineCodes": "ED6, ED8",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700546",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 2.4 4x4",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2400",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700545",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "3.2 4x4",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 3.2 4x4",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_128303",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "3.2 4x4",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 3.2 4x4",
+    "engineCodes": "EHB, EHK",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107322",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "3.2 V6",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 3.2 V6",
+    "engineCodes": "EHB, EHK",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100391",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/reyqwfwnakgjuklz58ge.png"
+        }
+      }
+    },
+    "model": "3.2 V6 4x4",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE (KL) 3.2 V6 4x4",
+    "engineCodes": "EHB, EHK",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_23095",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (SJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nahxkehadu1jdbj8geet.png"
+        }
+      }
+    },
+    "model": "4.2 4x4",
+    "from": "1979/09",
+    "to": "1983/12",
+    "name": "JEEP CHEROKEE (SJ) 4.2 4x4",
+    "engineCodes": "C258",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "4229",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23094",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (SJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nahxkehadu1jdbj8geet.png"
+        }
+      }
+    },
+    "model": "5.9 4x4",
+    "from": "1980/10",
+    "to": "1986/09",
+    "name": "JEEP CHEROKEE (SJ) 5.9 4x4",
+    "engineCodes": "N360",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "5894",
+    "liters": "5.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21526",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.1 D 4x4",
+    "from": "1986/10",
+    "to": "1992/09",
+    "name": "JEEP CHEROKEE (XJ) 2.1 D 4x4",
+    "engineCodes": "J8S 742",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16038",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.1 TD",
+    "from": "1989/06",
+    "to": "1992/03",
+    "name": "JEEP CHEROKEE (XJ) 2.1 TD",
+    "engineCodes": "J8S",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4598",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.1 TD",
+    "from": "1984/10",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.1 TD",
+    "engineCodes": "J8S",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21521",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5",
+    "engineCodes": "EPE",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21522",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5",
+    "engineCodes": "EPE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5139",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1995/10",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5",
+    "engineCodes": "EPE",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2469",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23097",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 4x4",
+    "from": "1984/10",
+    "to": "1986/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 4x4",
+    "engineCodes": "EPE",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_121502",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 4x4",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 4x4",
+    "engineCodes": "EPE",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21523",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 4x4",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 4x4",
+    "engineCodes": "EPE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7753",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 i 4x4",
+    "from": "1984/10",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 i 4x4",
+    "engineCodes": "EPE",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4595",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 i 4x4",
+    "from": "1991/12",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 i 4x4",
+    "engineCodes": "EPE, HX",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2469",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21520",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 SE",
+    "from": "1996/10",
+    "to": "1999/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 SE",
+    "engineCodes": "EPE",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4599",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 TD 4x4",
+    "from": "1988/01",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 TD 4x4",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23859",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "2.5 Tdi 4x4",
+    "from": "1996/10",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 2.5 Tdi 4x4",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21524",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0",
+    "engineCodes": "M400L",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21525",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 4x4",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 4x4",
+    "engineCodes": "M400L",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14432",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i",
+    "from": "1998/07",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i",
+    "engineCodes": "ERH",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_15426",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i",
+    "from": "1999/02",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i",
+    "engineCodes": "MX",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_57509",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i",
+    "from": "1990/10",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i",
+    "engineCodes": "ERH",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4596",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i",
+    "from": "1991/12",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i",
+    "engineCodes": "MX",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4597",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i",
+    "from": "1988/01",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i",
+    "engineCodes": "ERH",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5138",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.0 i 4x4",
+    "from": "1995/01",
+    "to": "2001/09",
+    "name": "JEEP CHEROKEE (XJ) 4.0 i 4x4",
+    "engineCodes": "ERH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_142984",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kq9sjipbpncym0v0nmuj.png"
+        }
+      }
+    },
+    "model": "4.2 4x4",
+    "from": "1983/10",
+    "to": "1986/09",
+    "name": "JEEP CHEROKEE (XJ) 4.2 4x4",
+    "engineCodes": "n/a",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "4229",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_143100",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE VAN (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/he4dulfq8vuvo0a0cklz.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2014/04",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE VAN (KL) 2.0 CRD",
+    "engineCodes": "EBS, EBT",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143101",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE VAN (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/he4dulfq8vuvo0a0cklz.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2015/08",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE VAN (KL) 2.2 CRD",
+    "engineCodes": "EBU, EBV",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143102",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE VAN (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/he4dulfq8vuvo0a0cklz.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2015/08",
+    "to": "2018/08",
+    "name": "JEEP CHEROKEE VAN (KL) 2.2 CRD",
+    "engineCodes": "EBU, EBV",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2184",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143099",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CHEROKEE",
+    "series": {
+      "title": "CHEROKEE VAN (KL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/he4dulfq8vuvo0a0cklz.png"
+        }
+      }
+    },
+    "model": "3.2 4x4",
+    "from": "2015/08",
+    "to": "n/a",
+    "name": "JEEP CHEROKEE VAN (KL) 3.2 4x4",
+    "engineCodes": "EHB",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_14536",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1983/01",
+    "to": "1987/12",
+    "name": "JEEP CJ5 - CJ8 2.0",
+    "engineCodes": "J5R-800",
+    "kw": "63",
+    "hp": "85",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14543",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "2.1 D",
+    "from": "1983/01",
+    "to": "1987/12",
+    "name": "JEEP CJ5 - CJ8 2.1 D",
+    "engineCodes": "J8S-800",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14544",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "2.4 D",
+    "from": "1983/01",
+    "to": "1987/12",
+    "name": "JEEP CJ5 - CJ8 2.4 D",
+    "engineCodes": "F145",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "2370",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14537",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1984/01",
+    "to": "1987/12",
+    "name": "JEEP CJ5 - CJ8 2.5",
+    "engineCodes": "Y150",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14538",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1979/09",
+    "to": "1983/12",
+    "name": "JEEP CJ5 - CJ8 2.5",
+    "engineCodes": "B151",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "2471",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14541",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "1972/01",
+    "to": "1987/12",
+    "name": "JEEP CJ5 - CJ8 4.2",
+    "engineCodes": "232S",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "4235",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14542",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "CJ5",
+    "series": {
+      "title": "CJ5 - CJ8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffi2anwzyekuk6q90n2o.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1973/01",
+    "to": "1981/12",
+    "name": "JEEP CJ5 - CJ8 5.0",
+    "engineCodes": "311N",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "4981",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30340",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "2.1 D",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP COMANCHE (MJ) 2.1 D",
+    "engineCodes": "J8S-814",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30339",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "2.1 D 4x4",
+    "from": "1986/01",
+    "to": "1990/09",
+    "name": "JEEP COMANCHE (MJ) 2.1 D 4x4",
+    "engineCodes": "J8S-814",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "2068",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30342",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP COMANCHE (MJ) 2.5",
+    "engineCodes": "EPE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30341",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "2.5 4x4",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP COMANCHE (MJ) 2.5 4x4",
+    "engineCodes": "EPE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30343",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "JEEP COMANCHE (MJ) 4.0",
+    "engineCodes": "MX400L",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30337",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "JEEP COMANCHE (MJ) 4.0",
+    "engineCodes": "ERH",
+    "kw": "130",
+    "hp": "178",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30336",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMANCHE",
+    "series": {
+      "title": "COMANCHE (MJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dn8hnwwnwqxsbirjhn6f.png"
+        }
+      }
+    },
+    "model": "4.0 4x4",
+    "from": "1987/10",
+    "to": "1996/09",
+    "name": "JEEP COMANCHE (MJ) 4.0 4x4",
+    "engineCodes": "ERH",
+    "kw": "130",
+    "hp": "178",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_133243",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19560",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2006/04",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19186",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "3.7 V6 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 3.7 V6 4x4",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3701",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19187",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_131413",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2008/01",
+    "to": "2009/12",
+    "name": "JEEP COMMANDER (XK, XH) 4.7 V8 4x4",
+    "engineCodes": "EVE",
+    "kw": "223",
+    "hp": "303",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133242",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "5.7 HEMI 4x4",
+    "from": "2009/06",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 5.7 HEMI 4x4",
+    "engineCodes": "EZH",
+    "kw": "255",
+    "hp": "347",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19188",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER (XK, XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rijw27tlyue5057cv0x2.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER (XK, XH) 5.7 V8 4x4",
+    "engineCodes": "EZB",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143108",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER VAN (XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cplmxkshv1accsga6luo.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER VAN (XH) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143107",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMMANDER",
+    "series": {
+      "title": "COMMANDER VAN (XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cplmxkshv1accsga6luo.png"
+        }
+      }
+    },
+    "model": "5.7 HEMI V8 4x4",
+    "from": "2005/09",
+    "to": "2010/12",
+    "name": "JEEP COMMANDER VAN (XH) 5.7 HEMI V8 4x4",
+    "engineCodes": "EZB",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_161686",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.2 Hybrid",
+    "from": "2025/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS 1.2 Hybrid",
+    "engineCodes": "n/a",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_161687",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS EV",
+    "engineCodes": "n/a",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11437",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.0",
+    "engineCodes": "ECN",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_53465",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.0",
+    "engineCodes": "ECN",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_21592",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.0 CRD",
+    "engineCodes": "ECD, ECE",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133230",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2007/02",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.0 CRD 4x4",
+    "engineCodes": "ECD",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19763",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2006/09",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.0 CRD 4x4",
+    "engineCodes": "ECE",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11453",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.2 CRD",
+    "engineCodes": "ENE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_108013",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.2 CRD 4x4",
+    "engineCodes": "ENE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9867",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2010/12",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.2 CRD 4x4",
+    "engineCodes": "OM 651.925",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2143",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_21591",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.4",
+    "engineCodes": "ED3, EDG, ERZ",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19762",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2006/09",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.4 4x4",
+    "engineCodes": "ED3, ERZ",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44906",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MK49)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fujsf9okc6ppihbuonkp.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MK49) 2.4 4x4",
+    "engineCodes": "ED3",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_141533",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.3",
+    "engineCodes": "552 82 328",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143535",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.3",
+    "engineCodes": "552 82 328",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144209",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.3 Hybrid 4x4",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.3 Hybrid 4x4",
+    "engineCodes": "46337540",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140403",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.3 Hybrid 4x4",
+    "from": "2020/04",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.3 Hybrid 4x4",
+    "engineCodes": "46337540",
+    "kw": "177",
+    "hp": "240",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127519",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.4 MultiAir",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.4 MultiAir",
+    "engineCodes": "552 63 624, EAQ",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127520",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.4 MultiAir 4x4",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.4 MultiAir 4x4",
+    "engineCodes": "552 63 623, EAQ",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147847",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.5 T4 Hybrid",
+    "from": "2022/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.5 T4 Hybrid",
+    "engineCodes": "46347812",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1469",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127521",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.6 CRD",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.6 CRD",
+    "engineCodes": "552 60 384, EJJ",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144208",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "1.6 Multijet",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 1.6 Multijet",
+    "engineCodes": "46346020",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127522",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 2.0 CRD 4x4",
+    "engineCodes": "552 63 087, 552 63 088, 552 83 099, 552 84 064, EBS, EBT",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_126318",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 2.0 CRD 4x4",
+    "engineCodes": "552 63 088, 552 83 099, EBS",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130389",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "2.0 Multijet II 4x4",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 2.0 Multijet II 4x4",
+    "engineCodes": "552 63 088, EBS, EBT",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146463",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "2.4 16V 4x4",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 2.4 16V 4x4",
+    "engineCodes": "n/a",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130631",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "COMPASS",
+    "series": {
+      "title": "COMPASS (MP, M6, MV, M7)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ogn02j8tk40hiip4jtlw.png"
+        }
+      }
+    },
+    "model": "2.4 MultiAir 4x4",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "JEEP COMPASS (MP, M6, MV, M7) 2.4 MultiAir 4x4",
+    "engineCodes": "ED6, EDD",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700516",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GLADIATOR",
+    "series": {
+      "title": "GLADIATOR  (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nh8src6xn5qkv3jzjcdr.png"
+        }
+      }
+    },
+    "model": "3.6 (ERC)",
+    "from": "2020/01",
+    "to": "n/a",
+    "name": "JEEP GLADIATOR  (JT) 3.6 (ERC)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_144083",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GLADIATOR",
+    "series": {
+      "title": "GLADIATOR Pickup (JT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dkabbrznysg0cuimeih4.png"
+        }
+      }
+    },
+    "model": "3.0 D 4WD",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "JEEP GLADIATOR Pickup (JT_) 3.0 D 4WD",
+    "engineCodes": "EXJ",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_137022",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GLADIATOR",
+    "series": {
+      "title": "GLADIATOR Pickup (JT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dkabbrznysg0cuimeih4.png"
+        }
+      }
+    },
+    "model": "3.6 VVT",
+    "from": "2019/04",
+    "to": "n/a",
+    "name": "JEEP GLADIATOR Pickup (JT_) 3.6 VVT",
+    "engineCodes": "ERC",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_5362",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "2.5 TD 4x4 (Z)",
+    "from": "1995/10",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 2.5 TD 4x4 (Z)",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20722",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "2.5 TD Laredo",
+    "from": "1996/10",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 2.5 TD Laredo",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5360",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "4.0 i 4x4 (Z)",
+    "from": "1995/10",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 4.0 i 4x4 (Z)",
+    "engineCodes": "S01",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4600",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "4.0 i 4x4 (ZJ)",
+    "from": "1992/06",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 4.0 i 4x4 (ZJ)",
+    "engineCodes": "ERH",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4601",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "4.0 i 4x4 (ZJ)",
+    "from": "1991/09",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 4.0 i 4x4 (ZJ)",
+    "engineCodes": "MX",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20719",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "4.0 Laredo",
+    "from": "1996/10",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 4.0 Laredo",
+    "engineCodes": "ERH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23092",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1996/10",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2",
+    "engineCodes": "ELF",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "5210",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23093",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2 4x4",
+    "from": "1996/10",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2 4x4",
+    "engineCodes": "ELF",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "5210",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5361",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2 4x4 (Z)",
+    "from": "1995/10",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2 4x4 (Z)",
+    "engineCodes": "Y01",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "5216",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4602",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2 i 4x4 (ZJ)",
+    "from": "1992/01",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2 i 4x4 (ZJ)",
+    "engineCodes": "ELF",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "5210",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4603",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2 i 4x4 (ZJ)",
+    "from": "1992/09",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2 i 4x4 (ZJ)",
+    "engineCodes": "Y",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "5210",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20721",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.2 Limited 4x4",
+    "from": "1996/10",
+    "to": "1998/09",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.2 Limited 4x4",
+    "engineCodes": "ELF",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "5210",
+    "liters": "5.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11029",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE I (ZJ, ZG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhjkebro0bmhelglrzp7.png"
+        }
+      }
+    },
+    "model": "5.9 i 4x4",
+    "from": "1997/08",
+    "to": "1999/04",
+    "name": "JEEP GRAND CHEROKEE I (ZJ, ZG) 5.9 i 4x4",
+    "engineCodes": "EML",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "5889",
+    "liters": "5.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16477",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "2.7 CRD 4x4",
+    "from": "2001/10",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 2.7 CRD 4x4",
+    "engineCodes": "ENF, OM 665.921",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2685",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23797",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "2.7 CRD 4x4",
+    "from": "2004/10",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 2.7 CRD 4x4",
+    "engineCodes": "DDAB",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2688",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10012",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "3.1 TD 4x4",
+    "from": "1999/04",
+    "to": "2001/12",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 3.1 TD 4x4",
+    "engineCodes": "EXA",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "3125",
+    "liters": "3.1",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30103",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1998/10",
+    "to": "2004/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.0",
+    "engineCodes": "ERH",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10010",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.0 4x4",
+    "from": "1999/04",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.0 4x4",
+    "engineCodes": "ERH",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_101116",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.7 4x4",
+    "from": "1998/09",
+    "to": "2004/08",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.7 4x4",
+    "engineCodes": "EVA",
+    "kw": "172",
+    "hp": "233",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10011",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "1999/04",
+    "to": "2000/08",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_15427",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "1999/04",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17736",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2003/06",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "167",
+    "hp": "227",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16478",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE II (WJ, WG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzjf3halacxmmdtrqnyx.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2001/10",
+    "to": "2005/09",
+    "name": "JEEP GRAND CHEROKEE II (WJ, WG) 4.7 V8 4x4",
+    "engineCodes": "EVC",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12569",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 CRD",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133227",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2006/05",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4706",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2006/05",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18808",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_105797",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 CRD 4x4",
+    "from": "2005/03",
+    "to": "2011/10",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 CRD 4x4",
+    "engineCodes": "EXL",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700430",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.0 TD V6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.0 TD V6",
+    "engineCodes": "n/a",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_12570",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.7 V6",
+    "from": "2004/10",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.7 V6",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3701",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_57253",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.7 V6 4x4",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.7 V6 4x4",
+    "engineCodes": "EKG",
+    "kw": "148",
+    "hp": "201",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18805",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "3.7 V6 4x4",
+    "from": "2004/10",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 3.7 V6 4x4",
+    "engineCodes": "EKG",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "3701",
+    "liters": "3.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_132056",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8",
+    "from": "2004/10",
+    "to": "2010/05",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8",
+    "engineCodes": "EVA, EVE",
+    "kw": "167",
+    "hp": "227",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_56846",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_59987",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2007/10",
+    "to": "2010/05",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8 4x4",
+    "engineCodes": "EVE",
+    "kw": "167",
+    "hp": "227",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18806",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8 4x4",
+    "engineCodes": "EVA",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_54929",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8 4x4",
+    "from": "2007/09",
+    "to": "2010/02",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8 4x4",
+    "engineCodes": "EVA, EVE",
+    "kw": "223",
+    "hp": "303",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_57252",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "4.7 V8 FLEX",
+    "from": "2004/10",
+    "to": "2010/05",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 4.7 V8 FLEX",
+    "engineCodes": "EVA, EVD, EVE",
+    "kw": "167",
+    "hp": "227",
+    "ccm": "4701",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_59986",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2005/06",
+    "to": "2008/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 5.7",
+    "engineCodes": "EZB",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18807",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2005/06",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 5.7 V8 4x4",
+    "engineCodes": "EZB",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_33687",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2009/01",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 5.7 V8 4x4",
+    "engineCodes": "EZD, EZH",
+    "kw": "259",
+    "hp": "352",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17401",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2009/01",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 5.7 V8 4x4",
+    "engineCodes": "EZD",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_19916",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "6.1 SRT8 4x4",
+    "from": "2006/03",
+    "to": "2010/12",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 6.1 SRT8 4x4",
+    "engineCodes": "ESF",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6059",
+    "liters": "6.1",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_59985",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE III (WH, WK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nagxdtzwcouomvjickcm.png"
+        }
+      }
+    },
+    "model": "6.1 SRT8 RWD",
+    "from": "2006/03",
+    "to": "2010/05",
+    "name": "JEEP GRAND CHEROKEE III (WH, WK) 6.1 SRT8 RWD",
+    "engineCodes": "ESF",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6059",
+    "liters": "6.1",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_107321",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 CRD",
+    "engineCodes": "EXF, EXN",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11458",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 CRD V6 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 CRD V6 4x4",
+    "engineCodes": "EXF, EXN",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_129356",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 CRD V6 4x4",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 CRD V6 4x4",
+    "engineCodes": "EXF, EXN",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11461",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 CRD V6 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 CRD V6 4x4",
+    "engineCodes": "EXF, EXN",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106092",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 CRD V6 4x4",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 CRD V6 4x4",
+    "engineCodes": "EXF, EXN",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_105659",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.0 TD V6 4x4",
+    "from": "2014/04",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.0 TD V6 4x4",
+    "engineCodes": "EXF, EXN",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_59988",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.6 V6",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.6 V6",
+    "engineCodes": "ERB",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_125070",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.6 V6 4x4",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.6 V6 4x4",
+    "engineCodes": "ERB",
+    "kw": "207",
+    "hp": "281",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_4664",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.6 V6 4x4",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.6 V6 4x4",
+    "engineCodes": "ERB",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_17123",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.6 V6 FlexFuel 4x4",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.6 V6 FlexFuel 4x4",
+    "engineCodes": "ERB",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_101099",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "3.6 VVT 4x4",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 3.6 VVT 4x4",
+    "engineCodes": "ERB, ERC",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_126953",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 5.7 4x4",
+    "engineCodes": "EZH",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_4676",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 5.7 V8 4x4",
+    "engineCodes": "EZH",
+    "kw": "259",
+    "hp": "352",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_126996",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "5.7 V8 4x4",
+    "from": "2013/05",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 5.7 V8 4x4",
+    "engineCodes": "EZH",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132266",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "6.2 i V8 4x4",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 6.2 i V8 4x4",
+    "engineCodes": "ESD",
+    "kw": "522",
+    "hp": "710",
+    "ccm": "6166",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16360",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "6.4 SRT8 4x4",
+    "from": "2011/03",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 6.4 SRT8 4x4",
+    "engineCodes": "ESG",
+    "kw": "344",
+    "hp": "468",
+    "ccm": "6417",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_121864",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "6.4 SRT8 4x4",
+    "from": "2011/06",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 6.4 SRT8 4x4",
+    "engineCodes": "ESG",
+    "kw": "347",
+    "hp": "472",
+    "ccm": "6417",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_129939",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE IV (WK, WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvvioqaikjleeoqgbn7.png"
+        }
+      }
+    },
+    "model": "6.4 SRT8 4x4",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE IV (WK, WK2) 6.4 SRT8 4x4",
+    "engineCodes": "ESG",
+    "kw": "351",
+    "hp": "477",
+    "ccm": "6417",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146336",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE L V (WL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xgphodsivgswxvmaco1q.png"
+        }
+      }
+    },
+    "model": "2.0 4xe Plug-in Hybrid",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE L V (WL) 2.0 4xe Plug-in Hybrid",
+    "engineCodes": "ECX",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700538",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE L V (WL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xgphodsivgswxvmaco1q.png"
+        }
+      }
+    },
+    "model": "3.6 (ERC)",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE L V (WL) 3.6 (ERC)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700612",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE V (WL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hkqam7iagl00twmh13g2.png"
+        }
+      }
+    },
+    "model": "5,7",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE V (WL) 5,7",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5700",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_143113",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE VAN (WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b84yffbna3nscverysap.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE VAN (WK2) 3.0 CRD",
+    "engineCodes": "EXF",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143114",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE VAN (WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b84yffbna3nscverysap.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE VAN (WK2) 3.0 CRD",
+    "engineCodes": "EXF",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143111",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE VAN (WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b84yffbna3nscverysap.png"
+        }
+      }
+    },
+    "model": "5.7 HEMI 4x4",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE VAN (WK2) 5.7 HEMI 4x4",
+    "engineCodes": "EZH",
+    "kw": "259",
+    "hp": "352",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143110",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND CHEROKEE VAN (WK2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b84yffbna3nscverysap.png"
+        }
+      }
+    },
+    "model": "V6 VVT",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "JEEP GRAND CHEROKEE VAN (WK2) V6 VVT",
+    "engineCodes": "ERB, ERC",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_700688",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND WAGONEER (WS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u7lteow9khpvdl64qxy5.png"
+        }
+      }
+    },
+    "model": "5.7 (EZL)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "JEEP GRAND WAGONEER (WS) 5.7 (EZL)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5700",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700608",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND WAGONEER (WS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u7lteow9khpvdl64qxy5.png"
+        }
+      }
+    },
+    "model": "6.4 (ESG)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "JEEP GRAND WAGONEER (WS) 6.4 (ESG)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6400",
+    "liters": "6.4",
+    "cylinders": "n/a",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_23096",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND WAGONEER Closed Off-Road Vehicle (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crcprwuylvv6frrbmqhp.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1983/10",
+    "to": "1986/09",
+    "name": "JEEP GRAND WAGONEER Closed Off-Road Vehicle (XJ) 2.5",
+    "engineCodes": "U150",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23098",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND WAGONEER Closed Off-Road Vehicle (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crcprwuylvv6frrbmqhp.png"
+        }
+      }
+    },
+    "model": "2.8 4WD",
+    "from": "1983/10",
+    "to": "1986/09",
+    "name": "JEEP GRAND WAGONEER Closed Off-Road Vehicle (XJ) 2.8 4WD",
+    "engineCodes": "W280",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "2835",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23099",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "GRAND",
+    "series": {
+      "title": "GRAND WAGONEER Closed Off-Road Vehicle (XJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/crcprwuylvv6frrbmqhp.png"
+        }
+      }
+    },
+    "model": "4.2 4WD",
+    "from": "1983/10",
+    "to": "1986/09",
+    "name": "JEEP GRAND WAGONEER Closed Off-Road Vehicle (XJ) 4.2 4WD",
+    "engineCodes": "M258",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "4229",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700270",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/de4zkdmzzaqo50sudyd7.png"
+        }
+      }
+    },
+    "model": "2.4 148CID L4 FI (1) DOHC",
+    "from": "2001/01",
+    "to": "2006/07",
+    "name": "JEEP LIBERTY 2.4 148CID L4 FI (1) DOHC",
+    "engineCodes": "n/a",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2400",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700369",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/de4zkdmzzaqo50sudyd7.png"
+        }
+      }
+    },
+    "model": "2.5 CRD 02-",
+    "from": "2001/09",
+    "to": "n/a",
+    "name": "JEEP LIBERTY 2.5 CRD 02-",
+    "engineCodes": "n/a",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700367",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/de4zkdmzzaqo50sudyd7.png"
+        }
+      }
+    },
+    "model": "2.8 CRD 171CID Diesel Turbo FI DOHC",
+    "from": "2005/01",
+    "to": "n/a",
+    "name": "JEEP LIBERTY 2.8 CRD 171CID Diesel Turbo FI DOHC",
+    "engineCodes": "n/a",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2800",
+    "liters": "2.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700368",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/de4zkdmzzaqo50sudyd7.png"
+        }
+      }
+    },
+    "model": "3.7 226CID V6 FI(K) SOHC",
+    "from": "2002/01",
+    "to": "n/a",
+    "name": "JEEP LIBERTY 3.7 226CID V6 FI(K) SOHC",
+    "engineCodes": "n/a",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700387",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tyhhqntkbmxxseoqabeb.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "JEEP LIBERTY 2.8 CRD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700386",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "LIBERTY",
+    "series": {
+      "title": "LIBERTY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tyhhqntkbmxxseoqabeb.png"
+        }
+      }
+    },
+    "model": "3.7",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "JEEP LIBERTY 3.7",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3700",
+    "liters": "3.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_11466",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2011/01",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.0",
+    "engineCodes": "ECN",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_127165",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.0 4x4",
+    "from": "2007/02",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.0 4x4",
+    "engineCodes": "ECN",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_56233",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.0 CRD",
+    "from": "2007/02",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.0 CRD",
+    "engineCodes": "ECD, ECE",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133233",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2007/02",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.0 CRD 4x4",
+    "engineCodes": "ECD",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_24540",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2007/02",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.0 CRD 4x4",
+    "engineCodes": "ECD, ECE",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_128596",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.2 CRD",
+    "from": "2011/01",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.2 CRD",
+    "engineCodes": "ENE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11465",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2011/01",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.2 CRD 4x4",
+    "engineCodes": "ENE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10156",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.2 CRD 4x4",
+    "from": "2011/01",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.2 CRD 4x4",
+    "engineCodes": "ENE",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_56234",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2009/06",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.4",
+    "engineCodes": "ED3, EDG",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_24539",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2008/01",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.4 4x4",
+    "engineCodes": "ED3, EDG",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_45006",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2007/02",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.4 4x4",
+    "engineCodes": "ED3",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30389",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT (MK74)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/moj33jpcepfqvwcaruuz.png"
+        }
+      }
+    },
+    "model": "2.4 Eco + 4x4",
+    "from": "2008/07",
+    "to": "2017/12",
+    "name": "JEEP PATRIOT (MK74) 2.4 Eco + 4x4",
+    "engineCodes": "ED3",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_149291",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.0 T-GDi",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.0 T-GDi",
+    "engineCodes": "552 82 151",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132331",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.0 T-GDi",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.0 T-GDi",
+    "engineCodes": "552 82 151, EKA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144113",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.3 PHEV 4Xe",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.3 PHEV 4Xe",
+    "engineCodes": "46337540",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140402",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.3 PHEV 4Xe",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.3 PHEV 4Xe",
+    "engineCodes": "46337540",
+    "kw": "177",
+    "hp": "240",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132332",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.3 T-GDi",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.3 T-GDi",
+    "engineCodes": "46351268, 552 82 328",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132333",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.3 T-GDi 4x4",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.3 T-GDi 4x4",
+    "engineCodes": "552 82 328, EYF",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1332",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133212",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2016/01",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.4",
+    "engineCodes": "552 63 624",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107046",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2014/07",
+    "to": "2018/12",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.4",
+    "engineCodes": "552 63 624, EAM",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107049",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.4 4x4",
+    "from": "2014/07",
+    "to": "2018/12",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.4 4x4",
+    "engineCodes": "552 63 623, EAM",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_148241",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.4 LPG",
+    "from": "2016/01",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.4 LPG",
+    "engineCodes": "552 77 701",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147846",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.5 T4 Hybrid",
+    "from": "2022/03",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.5 T4 Hybrid",
+    "engineCodes": "46347812",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1469",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107045",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2014/07",
+    "to": "2018/09",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.6",
+    "engineCodes": "552 63 842, EJH",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132589",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.6 CRD",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.6 CRD",
+    "engineCodes": "552 60 384, EJJ",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107050",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.6 CRD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.6 CRD",
+    "engineCodes": "552 60 384, 552 63 113, 552 80 444, EJK",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_149314",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.6 MultiJet",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.6 MultiJet",
+    "engineCodes": "46346020, 552 60 384, 552 80 444",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144112",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "1.6 MultiJet",
+    "from": "2020/02",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 1.6 MultiJet",
+    "engineCodes": "46346020",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_116883",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 2.0 CRD 4x4",
+    "engineCodes": "552 63 087, EBT",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107051",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 2.0 CRD 4x4",
+    "engineCodes": "552 63 087, 552 63 088, 552 83 099, 552 84 064, EBT",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_107052",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "2.0 CRD 4x4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 2.0 CRD 4x4",
+    "engineCodes": "552 63 088, 552 83 099, EBT",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700599",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE SUV (BU, B1, BV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/baeul3ie26fz7kldq4k6.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2014/09",
+    "to": "2022/08",
+    "name": "JEEP RENEGADE SUV (BU, B1, BV) 2.4",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2400",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_143117",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE VAN (BU, B1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pxbblp0h6s0o9tscjdvj.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE VAN (BU, B1) 1.4",
+    "engineCodes": "552 63 624",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143118",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE VAN (BU, B1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pxbblp0h6s0o9tscjdvj.png"
+        }
+      }
+    },
+    "model": "1.4 4x4",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE VAN (BU, B1) 1.4 4x4",
+    "engineCodes": "552 63 623",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143119",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE VAN (BU, B1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pxbblp0h6s0o9tscjdvj.png"
+        }
+      }
+    },
+    "model": "1.6 E-torQ",
+    "from": "2014/07",
+    "to": "2018/09",
+    "name": "JEEP RENEGADE VAN (BU, B1) 1.6 E-torQ",
+    "engineCodes": "552 63 842",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_143122",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "RENEGADE",
+    "series": {
+      "title": "RENEGADE VAN (BU, B1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pxbblp0h6s0o9tscjdvj.png"
+        }
+      }
+    },
+    "model": "1.6 MultiJet",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "JEEP RENEGADE VAN (BU, B1) 1.6 MultiJet",
+    "engineCodes": "552 63 113, 552 80 444",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_700689",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WAGONEER",
+    "series": {
+      "title": "WAGONEER (WS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flb9q91e8g5x6w6mcxau.png"
+        }
+      }
+    },
+    "model": "5.7 (EZL)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "JEEP WAGONEER (WS) 5.7 (EZL)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5700",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700607",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WAGONEER",
+    "series": {
+      "title": "WAGONEER (WS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flb9q91e8g5x6w6mcxau.png"
+        }
+      }
+    },
+    "model": "6.4 (ESG)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "JEEP WAGONEER (WS) 6.4 (ESG)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6400",
+    "liters": "6.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_27536",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WILLYS",
+    "series": {
+      "title": "WILLYS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1950/01",
+    "to": "1958/12",
+    "name": "JEEP WILLYS 2.2",
+    "engineCodes": "I41343",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2199",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4529",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1988/01",
+    "to": "1991/12",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 2.5",
+    "engineCodes": "E246L",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4530",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1991/12",
+    "to": "1996/08",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 2.5",
+    "engineCodes": "EPE",
+    "kw": "89",
+    "hp": "121",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4531",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1991/12",
+    "to": "1996/08",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 4.0",
+    "engineCodes": "ERH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_24593",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "4.0 2WD",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 4.0 2WD",
+    "engineCodes": "M400L",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_24594",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "4.0 4x4",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 4.0 4x4",
+    "engineCodes": "M400L",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18194",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "1986/08",
+    "to": "1989/08",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 4.2",
+    "engineCodes": "6L <C 2V>",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "4235",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20716",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER I (YJ, SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rswwxzdtvajctgfz4oin.png"
+        }
+      }
+    },
+    "model": "4.2 2WD",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "JEEP WRANGLER I (YJ, SJ_) 4.2 2WD",
+    "engineCodes": "n/a",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "4229",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17259",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2002/11",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 2.4",
+    "engineCodes": "ED1",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5612",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1996/08",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 2.5",
+    "engineCodes": "P00",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2464",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5613",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1996/08",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 4.0",
+    "engineCodes": "S01",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14407",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1998/06",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 4.0",
+    "engineCodes": "ERH",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_55969",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1996/08",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 4.0",
+    "engineCodes": "ERH",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17735",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER II (TJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxofztchqgvvtahzbnom.png"
+        }
+      }
+    },
+    "model": "4.0 Rubicon",
+    "from": "2003/08",
+    "to": "2007/04",
+    "name": "JEEP WRANGLER II (TJ) 4.0 Rubicon",
+    "engineCodes": "ERH",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "3964",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_6381",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 2.8 CRD",
+    "engineCodes": "ENS",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_28183",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "2.8 CRD",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 2.8 CRD",
+    "engineCodes": "ENS",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2777",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12487",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.6 V6",
+    "from": "2011/10",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 3.6 V6",
+    "engineCodes": "ERB",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_125060",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.6 V6",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 3.6 V6",
+    "engineCodes": "ERB",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_28182",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 3.8",
+    "engineCodes": "EGT",
+    "kw": "146",
+    "hp": "199",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_22024",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2007/04",
+    "to": "2011/12",
+    "name": "JEEP WRANGLER III (JK) 3.8",
+    "engineCodes": "EGT",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21750",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.8 RWD",
+    "from": "2007/10",
+    "to": "2010/09",
+    "name": "JEEP WRANGLER III (JK) 3.8 RWD",
+    "engineCodes": "EGT",
+    "kw": "146",
+    "hp": "199",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_22026",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "3.8 RWD",
+    "from": "2007/04",
+    "to": "2010/12",
+    "name": "JEEP WRANGLER III (JK) 3.8 RWD",
+    "engineCodes": "EGT",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700404",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER III (JK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b8jdrwn9gw8tkhixhxyc.png"
+        }
+      }
+    },
+    "model": "4.0 L6 242CID",
+    "from": "2006/01",
+    "to": "n/a",
+    "name": "JEEP WRANGLER III (JK) 4.0 L6 242CID",
+    "engineCodes": "n/a",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "3960",
+    "liters": "4.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_145708",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "2.0 4xe Plug-in Hybrid (JL74)",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 2.0 4xe Plug-in Hybrid (JL74)",
+    "engineCodes": "ECX",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_130547",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "2.0 T-GDi (JL72, JL74)",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 2.0 T-GDi (JL72, JL74)",
+    "engineCodes": "EC1",
+    "kw": "199",
+    "hp": "270",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_130548",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "2.2 Multijet II (JL72, JL74)",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 2.2 Multijet II (JL72, JL74)",
+    "engineCodes": "EBH",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2143",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700540",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "3.0 TD V6 (EXJ)",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 3.0 TD V6 (EXJ)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700560",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 3.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_147732",
+    "manufacturer": {
+      "title": "JEEP"
+    },
+    "family": "WRANGLER",
+    "series": {
+      "title": "WRANGLER IV (JL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arjmc7mtilh6h1trjgua.png"
+        }
+      }
+    },
+    "model": "6.4",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "JEEP WRANGLER IV (JL) 6.4",
+    "engineCodes": "ESG",
+    "kw": "346",
+    "hp": "470",
+    "ccm": "6417",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  }
+]

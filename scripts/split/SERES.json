@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CAR_145624",
+    "manufacturer": {
+      "title": "SERES"
+    },
+    "family": "3",
+    "series": {
+      "title": "3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/firmstiu3thvf2ljmyya.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2020/12",
+    "to": "n/a",
+    "name": "SERES 3 Electric",
+    "engineCodes": "TZ230XSIN107",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155099",
+    "manufacturer": {
+      "title": "SERES"
+    },
+    "family": "5",
+    "series": {
+      "title": "5 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "BEV All-wheel Drive",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "SERES 5 Coupe BEV All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "510",
+    "hp": "693",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155102",
+    "manufacturer": {
+      "title": "SERES"
+    },
+    "family": "5",
+    "series": {
+      "title": "5 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "SERES 5 Coupe EV All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "430",
+    "hp": "585",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155101",
+    "manufacturer": {
+      "title": "SERES"
+    },
+    "family": "5",
+    "series": {
+      "title": "5 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EVR All-wheel Drive",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "SERES 5 Coupe EVR All-wheel Drive",
+    "engineCodes": "ESP200, SFG15TR",
+    "kw": "510",
+    "hp": "693",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

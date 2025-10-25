@@ -1,0 +1,1794 @@
+[
+  {
+    "code": "CAR_27000",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP 700-4 AWD",
+    "from": "2011/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP 700-4 AWD",
+    "engineCodes": "L539C",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_117807",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP 720-4 AWD",
+    "from": "2013/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP 720-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "530",
+    "hp": "721",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_127663",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP 740-4 AWD",
+    "from": "2017/05",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP 740-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "544",
+    "hp": "740",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_113121",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP 750-4 AWD",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP 750-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "552",
+    "hp": "750",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132848",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP 770-4 SVJ AWD",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP 770-4 SVJ AWD",
+    "engineCodes": "L 539",
+    "kw": "566",
+    "hp": "770",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_146868",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rbh91r1xonhbphhftu33.png"
+        }
+      }
+    },
+    "model": "6.5 LP780-4 Ultimae",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Coupe 6.5 LP780-4 Ultimae",
+    "engineCodes": "L 539",
+    "kw": "574",
+    "hp": "780",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_26893",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP 700-4 AWD",
+    "from": "2013/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP 700-4 AWD",
+    "engineCodes": "L539C",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_120177",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP 700-4 SV AWD",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP 700-4 SV AWD",
+    "engineCodes": "L 539",
+    "kw": "552",
+    "hp": "751",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_135639",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP 720-4 AWD",
+    "from": "2013/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP 720-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "530",
+    "hp": "721",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_128595",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP 740-4 S AWD",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP 740-4 S AWD",
+    "engineCodes": "L 539",
+    "kw": "544",
+    "hp": "740",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_135801",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP 770-4 SVJ AWD",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP 770-4 SVJ AWD",
+    "engineCodes": "L 539",
+    "kw": "566",
+    "hp": "770",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_146867",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "AVENTADOR",
+    "series": {
+      "title": "AVENTADOR Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atnzi7bq5lnm6mrqivo3.png"
+        }
+      }
+    },
+    "model": "6.5 LP780-4 Ultimae",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI AVENTADOR Targa 6.5 LP780-4 Ultimae",
+    "engineCodes": "L 539",
+    "kw": "574",
+    "hp": "780",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_120133",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "CENTENARIO",
+    "series": {
+      "title": "CENTENARIO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtjei4cur2qh1oen9zza.png"
+        }
+      }
+    },
+    "model": "6.5 LP 770-4",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI CENTENARIO Coupe 6.5 LP 770-4",
+    "engineCodes": "L 539",
+    "kw": "566",
+    "hp": "770",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_100729",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cazckmocvzr0qfyjsyxm.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1988/09",
+    "to": "1990/07",
+    "name": "LAMBORGHINI COUNTACH 5.2",
+    "engineCodes": "UYH647",
+    "kw": "335",
+    "hp": "456",
+    "ccm": "5167",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12779",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cazckmocvzr0qfyjsyxm.png"
+        }
+      }
+    },
+    "model": "LP400",
+    "from": "1974/01",
+    "to": "1982/12",
+    "name": "LAMBORGHINI COUNTACH LP400",
+    "engineCodes": "UYH427",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "3929",
+    "liters": "4.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12780",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cazckmocvzr0qfyjsyxm.png"
+        }
+      }
+    },
+    "model": "LP500",
+    "from": "1974/01",
+    "to": "1974/12",
+    "name": "LAMBORGHINI COUNTACH LP500",
+    "engineCodes": "UYH477",
+    "kw": "324",
+    "hp": "440",
+    "ccm": "4971",
+    "liters": "5.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12781",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cazckmocvzr0qfyjsyxm.png"
+        }
+      }
+    },
+    "model": "LP500 S",
+    "from": "1982/01",
+    "to": "1985/12",
+    "name": "LAMBORGHINI COUNTACH LP500 S",
+    "engineCodes": "UYH612",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "4754",
+    "liters": "4.8",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12799",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cazckmocvzr0qfyjsyxm.png"
+        }
+      }
+    },
+    "model": "S Quattrovalvole",
+    "from": "1985/01",
+    "to": "1991/12",
+    "name": "LAMBORGHINI COUNTACH S Quattrovalvole",
+    "engineCodes": "L 507",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "5167",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_149240",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "COUNTACH",
+    "series": {
+      "title": "COUNTACH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.5 MHEV AWD",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "LAMBORGHINI COUNTACH 6.5 MHEV AWD",
+    "engineCodes": "L 539",
+    "kw": "599",
+    "hp": "814",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21533",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1990/03",
+    "to": "1999/01",
+    "name": "LAMBORGHINI DIABLO 5.7",
+    "engineCodes": "BFR1244",
+    "kw": "361",
+    "hp": "491",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_30495",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2000/04",
+    "to": "2003/08",
+    "name": "LAMBORGHINI DIABLO 6.0",
+    "engineCodes": "BFR526V",
+    "kw": "434",
+    "hp": "590",
+    "ccm": "5992",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12800",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "GT 2",
+    "from": "1998/01",
+    "to": "n/a",
+    "name": "LAMBORGHINI DIABLO GT 2",
+    "engineCodes": "BFR1740",
+    "kw": "470",
+    "hp": "640",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_14276",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "GT 5.9",
+    "from": "1999/10",
+    "to": "n/a",
+    "name": "LAMBORGHINI DIABLO GT 5.9",
+    "engineCodes": "BFR522V",
+    "kw": "423",
+    "hp": "575",
+    "ccm": "5992",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12801",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "SE",
+    "from": "1994/01",
+    "to": "1996/12",
+    "name": "LAMBORGHINI DIABLO SE",
+    "engineCodes": "BFR1248",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12802",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "SV",
+    "from": "1998/01",
+    "to": "n/a",
+    "name": "LAMBORGHINI DIABLO SV",
+    "engineCodes": "BFR1749",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12804",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "VT",
+    "from": "1998/08",
+    "to": "n/a",
+    "name": "LAMBORGHINI DIABLO VT",
+    "engineCodes": "BFR1749",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12803",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljmkzaik5iorrwlkrpr4.png"
+        }
+      }
+    },
+    "model": "VT All-wheel Drive",
+    "from": "1990/01",
+    "to": "1998/08",
+    "name": "LAMBORGHINI DIABLO VT All-wheel Drive",
+    "engineCodes": "BFR1244",
+    "kw": "361",
+    "hp": "492",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12805",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "DIABLO",
+    "series": {
+      "title": "DIABLO Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h1pe9syi5gmcxoraacl2.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1998/01",
+    "to": "2000/12",
+    "name": "LAMBORGHINI DIABLO Roadster 5.7",
+    "engineCodes": "BFR1749",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "5707",
+    "liters": "5.7",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12806",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "ESPADA",
+    "series": {
+      "title": "ESPADA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "400 GT",
+    "from": "1968/01",
+    "to": "1981/12",
+    "name": "LAMBORGHINI ESPADA 400 GT",
+    "engineCodes": "LP407",
+    "kw": "257",
+    "hp": "350",
+    "ccm": "3929",
+    "liters": "4.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17296",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "2003/08",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO 5.0",
+    "engineCodes": "L 510",
+    "kw": "368",
+    "hp": "500",
+    "ccm": "4961",
+    "liters": "5.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_53152",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "2006/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO 5.0",
+    "engineCodes": "L510R",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "4961",
+    "liters": "5.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18975",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "2005/07",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO 5.0",
+    "engineCodes": "L510R",
+    "kw": "382",
+    "hp": "520",
+    "ccm": "4961",
+    "liters": "5.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_100731",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.0 Superleggera",
+    "from": "2007/03",
+    "to": "2009/12",
+    "name": "LAMBORGHINI GALLARDO 5.0 Superleggera",
+    "engineCodes": "L510R",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "4961",
+    "liters": "5.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107465",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.2 AWD",
+    "from": "2010/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO 5.2 AWD",
+    "engineCodes": "CEH",
+    "kw": "419",
+    "hp": "570",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107600",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.2 LP 550-2",
+    "from": "2009/09",
+    "to": "2014/09",
+    "name": "LAMBORGHINI GALLARDO 5.2 LP 550-2",
+    "engineCodes": "CEH",
+    "kw": "405",
+    "hp": "551",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_131374",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.2 LP560-2",
+    "from": "2013/10",
+    "to": "2014/09",
+    "name": "LAMBORGHINI GALLARDO 5.2 LP560-2",
+    "engineCodes": "CMPA",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_53149",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/brm32mrwsw0uwlkafed2.png"
+        }
+      }
+    },
+    "model": "5.2 LP560-4",
+    "from": "2008/06",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO 5.2 LP560-4",
+    "engineCodes": "CMPA",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19380",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slaaxzmuonzwz9otd3pn.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "2005/08",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO SPYDER 5.0",
+    "engineCodes": "L510R",
+    "kw": "382",
+    "hp": "520",
+    "ccm": "4961",
+    "liters": "5.0",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_100841",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slaaxzmuonzwz9otd3pn.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO SPYDER 5.2",
+    "engineCodes": "CEH",
+    "kw": "405",
+    "hp": "551",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_105767",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slaaxzmuonzwz9otd3pn.png"
+        }
+      }
+    },
+    "model": "5.2 AWD",
+    "from": "2010/03",
+    "to": "2013/12",
+    "name": "LAMBORGHINI GALLARDO SPYDER 5.2 AWD",
+    "engineCodes": "CEH",
+    "kw": "419",
+    "hp": "570",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_29534",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "GALLARDO",
+    "series": {
+      "title": "GALLARDO SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slaaxzmuonzwz9otd3pn.png"
+        }
+      }
+    },
+    "model": "5.2 LP560-4",
+    "from": "2008/11",
+    "to": "n/a",
+    "name": "LAMBORGHINI GALLARDO SPYDER 5.2 LP560-4",
+    "engineCodes": "CMPA",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118527",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpggnoxzhkj8q7va8yiu.png"
+        }
+      }
+    },
+    "model": "5.2 LP 580-2",
+    "from": "2015/12",
+    "to": "2019/12",
+    "name": "LAMBORGHINI HURACÁN 5.2 LP 580-2",
+    "engineCodes": "CSJB, DKB",
+    "kw": "426",
+    "hp": "580",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_139073",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpggnoxzhkj8q7va8yiu.png"
+        }
+      }
+    },
+    "model": "5.2 LP 610-2",
+    "from": "2020/01",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN 5.2 LP 610-2",
+    "engineCodes": "DGFA",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_106463",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpggnoxzhkj8q7va8yiu.png"
+        }
+      }
+    },
+    "model": "5.2 LP 610-4",
+    "from": "2014/05",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN 5.2 LP 610-4",
+    "engineCodes": "CSJB, DKB",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_127664",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpggnoxzhkj8q7va8yiu.png"
+        }
+      }
+    },
+    "model": "5.2 Performante",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN 5.2 Performante",
+    "engineCodes": "DGFB",
+    "kw": "470",
+    "hp": "640",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_144087",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpggnoxzhkj8q7va8yiu.png"
+        }
+      }
+    },
+    "model": "LP 640-2",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN LP 640-2",
+    "engineCodes": "DGFB",
+    "kw": "470",
+    "hp": "640",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129301",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awbag5gwesxydqgstelw.png"
+        }
+      }
+    },
+    "model": "5.2 LP 580-2",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN SPYDER 5.2 LP 580-2",
+    "engineCodes": "CSJB, DKB",
+    "kw": "426",
+    "hp": "579",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_140604",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awbag5gwesxydqgstelw.png"
+        }
+      }
+    },
+    "model": "5.2 LP 610-2",
+    "from": "2020/05",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN SPYDER 5.2 LP 610-2",
+    "engineCodes": "DGFA",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_129302",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awbag5gwesxydqgstelw.png"
+        }
+      }
+    },
+    "model": "5.2 LP 610-4",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN SPYDER 5.2 LP 610-4",
+    "engineCodes": "CSJB, DKB",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_132917",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "HURACÁN",
+    "series": {
+      "title": "HURACÁN SPYDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awbag5gwesxydqgstelw.png"
+        }
+      }
+    },
+    "model": "5.2 Performante",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "LAMBORGHINI HURACÁN SPYDER 5.2 Performante",
+    "engineCodes": "BUJ, DGFB",
+    "kw": "470",
+    "hp": "640",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_12807",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "JALPA",
+    "series": {
+      "title": "JALPA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ztoiwaclqyp4xdme6ksd.png"
+        }
+      }
+    },
+    "model": "P 350",
+    "from": "1982/01",
+    "to": "1987/12",
+    "name": "LAMBORGHINI JALPA P 350",
+    "engineCodes": "UYH351",
+    "kw": "188",
+    "hp": "255",
+    "ccm": "3485",
+    "liters": "3.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12809",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "LM-001",
+    "series": {
+      "title": "LM-001",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ohdug3owqfobzevlpqhc.png"
+        }
+      }
+    },
+    "model": "4.8",
+    "from": "1980/01",
+    "to": "1983/12",
+    "name": "LAMBORGHINI LM-001 4.8",
+    "engineCodes": "LP487",
+    "kw": "244",
+    "hp": "332",
+    "ccm": "4754",
+    "liters": "4.8",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12811",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "LM-002",
+    "series": {
+      "title": "LM-002",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eyix5o95ttwgr40ehf7z.png"
+        }
+      }
+    },
+    "model": "4.8",
+    "from": "1983/01",
+    "to": "1985/08",
+    "name": "LAMBORGHINI LM-002 4.8",
+    "engineCodes": "UHY510",
+    "kw": "244",
+    "hp": "332",
+    "ccm": "4754",
+    "liters": "4.8",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12810",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "LM-002",
+    "series": {
+      "title": "LM-002",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eyix5o95ttwgr40ehf7z.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "1985/08",
+    "to": "1992/12",
+    "name": "LAMBORGHINI LM-002 5.2",
+    "engineCodes": "UYH647",
+    "kw": "330",
+    "hp": "450",
+    "ccm": "5167",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16353",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "MURCIÉLAGO",
+    "series": {
+      "title": "MURCIÉLAGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r4nunjqcw4emi5iriibg.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2001/11",
+    "to": "2006/12",
+    "name": "LAMBORGHINI MURCIÉLAGO 6.2",
+    "engineCodes": "L535",
+    "kw": "426",
+    "hp": "579",
+    "ccm": "6192",
+    "liters": "6.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19379",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "MURCIÉLAGO",
+    "series": {
+      "title": "MURCIÉLAGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r4nunjqcw4emi5iriibg.png"
+        }
+      }
+    },
+    "model": "LP 640",
+    "from": "2006/04",
+    "to": "n/a",
+    "name": "LAMBORGHINI MURCIÉLAGO LP 640",
+    "engineCodes": "L537",
+    "kw": "471",
+    "hp": "641",
+    "ccm": "6496",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18253",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "MURCIÉLAGO",
+    "series": {
+      "title": "MURCIÉLAGO Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtljd6q8xlwuxkhuu3jg.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2004/08",
+    "to": "n/a",
+    "name": "LAMBORGHINI MURCIÉLAGO Roadster 6.2",
+    "engineCodes": "L535",
+    "kw": "426",
+    "hp": "579",
+    "ccm": "6192",
+    "liters": "6.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_54911",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "REVENTON",
+    "series": {
+      "title": "REVENTON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amgdj8qfebmfwrebubju.png"
+        }
+      }
+    },
+    "model": "6.5",
+    "from": "2007/09",
+    "to": "2009/03",
+    "name": "LAMBORGHINI REVENTON 6.5",
+    "engineCodes": "L0640F",
+    "kw": "478",
+    "hp": "650",
+    "ccm": "6496",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_154541",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "REVUELTO",
+    "series": {
+      "title": "REVUELTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j5f7qvirzn3rtfsw6r6r.png"
+        }
+      }
+    },
+    "model": "PHEV All-wheel Drive",
+    "from": "2023/05",
+    "to": "n/a",
+    "name": "LAMBORGHINI REVUELTO PHEV All-wheel Drive",
+    "engineCodes": "L 545",
+    "kw": "747",
+    "hp": "1016",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_143287",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "SIAN",
+    "series": {
+      "title": "SIAN FKP 37 Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/to5r0zhsqjulhacaf6ng.png"
+        }
+      }
+    },
+    "model": "6.5 MHEV AWD",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "LAMBORGHINI SIAN FKP 37 Roadster 6.5 MHEV AWD",
+    "engineCodes": "L 539",
+    "kw": "602",
+    "hp": "818",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_130419",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "URUS",
+    "series": {
+      "title": "URUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvepgxumkwhn9fgtai88.png"
+        }
+      }
+    },
+    "model": "4.0 All-wheel Drive",
+    "from": "2018/02",
+    "to": "n/a",
+    "name": "LAMBORGHINI URUS 4.0 All-wheel Drive",
+    "engineCodes": "DHU",
+    "kw": "478",
+    "hp": "650",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151011",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "URUS",
+    "series": {
+      "title": "URUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvepgxumkwhn9fgtai88.png"
+        }
+      }
+    },
+    "model": "4.0 All-wheel Drive",
+    "from": "2022/11",
+    "to": "n/a",
+    "name": "LAMBORGHINI URUS 4.0 All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "490",
+    "hp": "666",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117808",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "VENENO",
+    "series": {
+      "title": "VENENO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t4sziqdvrul8psaafoog.png"
+        }
+      }
+    },
+    "model": "6.5 LP750-4 AWD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "LAMBORGHINI VENENO 6.5 LP750-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "551",
+    "hp": "749",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129519",
+    "manufacturer": {
+      "title": "LAMBORGHINI"
+    },
+    "family": "VENENO",
+    "series": {
+      "title": "VENENO Targa",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uictbmz1jqiuf40v1hi7.png"
+        }
+      }
+    },
+    "model": "6.5 LP750-4 AWD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "LAMBORGHINI VENENO Targa 6.5 LP750-4 AWD",
+    "engineCodes": "L 539",
+    "kw": "551",
+    "hp": "749",
+    "ccm": "6498",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  }
+]

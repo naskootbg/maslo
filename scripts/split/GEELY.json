@@ -1,0 +1,954 @@
+[
+  {
+    "code": "CAR_146424",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BINYUE",
+    "series": {
+      "title": "BINYUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/myxkgyh4gpj6xqtkndfl.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2020/02",
+    "to": "n/a",
+    "name": "GEELY BINYUE 1.5 T",
+    "engineCodes": "JLH-3G15TD",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19071",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BL",
+    "series": {
+      "title": "BL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzlhtj6tbvjalwei59u6.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY BL 1.3",
+    "engineCodes": "8A, MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19072",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BL",
+    "series": {
+      "title": "BL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzlhtj6tbvjalwei59u6.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY BL 1.5",
+    "engineCodes": "5A-FE, MR479QA",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128312",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BORUI",
+    "series": {
+      "title": "BORUI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ex3qp5vibubxi60chrmb.png"
+        }
+      }
+    },
+    "model": "1.8 T",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "GEELY BORUI 1.8 T",
+    "engineCodes": "JLE-4G18TDC",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133330",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BORUI",
+    "series": {
+      "title": "BORUI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ex3qp5vibubxi60chrmb.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "GEELY BORUI 2.4",
+    "engineCodes": "JLD-4G24",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_119666",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BOYUE",
+    "series": {
+      "title": "BOYUE (MR6453)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfzweupxboirtvjcwhst.png"
+        }
+      }
+    },
+    "model": "1.8 TD",
+    "from": "2016/03",
+    "to": "n/a",
+    "name": "GEELY BOYUE (MR6453) 1.8 TD",
+    "engineCodes": "JLE-4G18TDB, JLE-4G18TDC",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119664",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BOYUE",
+    "series": {
+      "title": "BOYUE (MR6453)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfzweupxboirtvjcwhst.png"
+        }
+      }
+    },
+    "model": "1.8 TD AWD",
+    "from": "2016/03",
+    "to": "n/a",
+    "name": "GEELY BOYUE (MR6453) 1.8 TD AWD",
+    "engineCodes": "JLE-4G18TDB",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_135245",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BOYUE",
+    "series": {
+      "title": "BOYUE PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fug0m1fch1weheayv6zx.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "GEELY BOYUE PRO 1.5",
+    "engineCodes": "JLH-3G15TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140075",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "BOYUE",
+    "series": {
+      "title": "BOYUE PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fug0m1fch1weheayv6zx.png"
+        }
+      }
+    },
+    "model": "MHEV AWD",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "GEELY BOYUE PRO MHEV AWD",
+    "engineCodes": "JLH-3G15TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19073",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "CK",
+    "series": {
+      "title": "CK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j8ngwhlquobfxfzitvkx.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY CK 1.3",
+    "engineCodes": "8A-FE, MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19074",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "CK",
+    "series": {
+      "title": "CK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j8ngwhlquobfxfzitvkx.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY CK 1.5",
+    "engineCodes": "5A-FE, MR479QA",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19075",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "CK",
+    "series": {
+      "title": "CK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j8ngwhlquobfxfzitvkx.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2005/09",
+    "to": "2011/06",
+    "name": "GEELY CK 1.6",
+    "engineCodes": "MR481QA",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1587",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134330",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "EMGRAND",
+    "series": {
+      "title": "EMGRAND Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eadfyfwskdfh2xyqtxwl.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "GEELY EMGRAND Saloon 1.8",
+    "engineCodes": "JL4G18",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1792",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_135592",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "EMGRAND",
+    "series": {
+      "title": "EMGRAND Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eadfyfwskdfh2xyqtxwl.png"
+        }
+      }
+    },
+    "model": "Flexfuel Taxi",
+    "from": "2018/01",
+    "to": "n/a",
+    "name": "GEELY EMGRAND Saloon Flexfuel Taxi",
+    "engineCodes": "JLC-4M18B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1799",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_122173",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "GC7",
+    "series": {
+      "title": "GC7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nqghf31klxtgoivten06.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "GEELY GC7 1.5",
+    "engineCodes": "JL4G15D",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25688",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "HAOQING",
+    "series": {
+      "title": "HAOQING Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bj3cj5x4cqgoongwwugy.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1998/05",
+    "to": "2001/08",
+    "name": "GEELY HAOQING Hatchback 1.0",
+    "engineCodes": "JL376QE, TJ376Q",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_25723",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "HISOON",
+    "series": {
+      "title": "HISOON Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n7etaqn1wjsgj4tsuqsz.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2004/07",
+    "to": "2009/12",
+    "name": "GEELY HISOON Hatchback 1.5",
+    "engineCodes": "MR479QA",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_25736",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "HISOON",
+    "series": {
+      "title": "HISOON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e0fwbaad1wvz4vernyhh.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2004/07",
+    "to": "2009/10",
+    "name": "GEELY HISOON Saloon 1.3",
+    "engineCodes": "MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19081",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "HQ",
+    "series": {
+      "title": "HQ SRV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xpx4lmwi31ju7dy6blsl.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY HQ SRV 1.1",
+    "engineCodes": "JL378QE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1046",
+    "liters": "1.1",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_25737",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MARINDO",
+    "series": {
+      "title": "MARINDO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqm1vsp1isk7vqa6xjuf.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2005/03",
+    "to": "n/a",
+    "name": "GEELY MARINDO 1.5",
+    "engineCodes": "JL479QA, MR479QA",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25738",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MEIRI",
+    "series": {
+      "title": "MEIRI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1999/06",
+    "to": "2004/08",
+    "name": "GEELY MEIRI 1.3",
+    "engineCodes": "8A",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19083",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MR",
+    "series": {
+      "title": "MR Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY MR Hatchback 1.3",
+    "engineCodes": "MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19086",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MR",
+    "series": {
+      "title": "MR Sedan",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY MR Sedan 1.1",
+    "engineCodes": "JL378QE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1046",
+    "liters": "1.1",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19087",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MR",
+    "series": {
+      "title": "MR Sedan",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY MR Sedan 1.3",
+    "engineCodes": "MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19088",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "MR",
+    "series": {
+      "title": "MR Sedan",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY MR Sedan 1.5",
+    "engineCodes": "MR479QA",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19089",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "PU",
+    "series": {
+      "title": "PU",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fckfwyyroo1q1conoumk.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY PU 1.0",
+    "engineCodes": "JL376QE",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_19090",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "PU",
+    "series": {
+      "title": "PU",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fckfwyyroo1q1conoumk.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY PU 1.1",
+    "engineCodes": "JL378QE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1046",
+    "liters": "1.1",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_19091",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "PU",
+    "series": {
+      "title": "PU",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fckfwyyroo1q1conoumk.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "GEELY PU 1.3",
+    "engineCodes": "MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_133394",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "SL",
+    "series": {
+      "title": "SL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nkdeugdnlbu4ruhdi363.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2011/01",
+    "to": "2013/12",
+    "name": "GEELY SL 1.5",
+    "engineCodes": "JLY-4G15",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25739",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "URBAN",
+    "series": {
+      "title": "URBAN NANNY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2004/05",
+    "to": "n/a",
+    "name": "GEELY URBAN NANNY 1.0",
+    "engineCodes": "JL376QE",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_25740",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "URBAN",
+    "series": {
+      "title": "URBAN NANNY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2004/05",
+    "to": "n/a",
+    "name": "GEELY URBAN NANNY 1.1",
+    "engineCodes": "JL378QE, JT378QE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1046",
+    "liters": "1.1",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_25741",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "URBAN",
+    "series": {
+      "title": "URBAN NANNY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2004/05",
+    "to": "n/a",
+    "name": "GEELY URBAN NANNY 1.3",
+    "engineCodes": "MR479Q",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_15900",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "VISION",
+    "series": {
+      "title": "VISION Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2009/05",
+    "to": "n/a",
+    "name": "GEELY VISION Saloon 1.5",
+    "engineCodes": "JL4G15D",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_136342",
+    "manufacturer": {
+      "title": "GEELY"
+    },
+    "family": "XINGYUE",
+    "series": {
+      "title": "XINGYUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uyrvaa1ldvjcqe6tragk.png"
+        }
+      }
+    },
+    "model": "350T AWD",
+    "from": "2019/05",
+    "to": "n/a",
+    "name": "GEELY XINGYUE 350T AWD",
+    "engineCodes": "JLH-4G20TDB",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1969",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

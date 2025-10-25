@@ -1,0 +1,5098 @@
+[
+  {
+    "code": "CAR_3241",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "111 C/L/S",
+    "from": "1990/03",
+    "to": "1998/12",
+    "name": "ROVER 100 / METRO Hatchback (XP) 111 C/L/S",
+    "engineCodes": "11 K2A, 11 K2D",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1120",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13982",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "114 GSi",
+    "from": "1994/10",
+    "to": "1995/10",
+    "name": "ROVER 100 / METRO Hatchback (XP) 114 GSi",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13853",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "114 GTI 16V",
+    "from": "1990/03",
+    "to": "1991/08",
+    "name": "ROVER 100 / METRO Hatchback (XP) 114 GTI 16V",
+    "engineCodes": "14 K4C, 14 K4D",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5036",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "114 GTI 16V",
+    "from": "1991/08",
+    "to": "1998/12",
+    "name": "ROVER 100 / METRO Hatchback (XP) 114 GTI 16V",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3242",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "114 GTI/GT 16V Cat",
+    "from": "1990/03",
+    "to": "1998/12",
+    "name": "ROVER 100 / METRO Hatchback (XP) 114 GTI/GT 16V Cat",
+    "engineCodes": "14 K4C, 14 K4D",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3240",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "114 S/L/GTA",
+    "from": "1990/03",
+    "to": "1998/12",
+    "name": "ROVER 100 / METRO Hatchback (XP) 114 S/L/GTA",
+    "engineCodes": "14 K2A, 14 K2D",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7714",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 / METRO Hatchback (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uiczdy71rwq59apzjn91.png"
+        }
+      }
+    },
+    "model": "115 D",
+    "from": "1994/12",
+    "to": "1998/12",
+    "name": "ROVER 100 / METRO Hatchback (XP) 115 D",
+    "engineCodes": "TUD 5",
+    "kw": "42",
+    "hp": "57",
+    "ccm": "1527",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4020",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 Convertible (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wn3d8x4nruqcxcyehtgj.png"
+        }
+      }
+    },
+    "model": "111",
+    "from": "1994/04",
+    "to": "1997/10",
+    "name": "ROVER 100 Convertible (XP) 111",
+    "engineCodes": "11 K2D",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1120",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4080",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 Convertible (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wn3d8x4nruqcxcyehtgj.png"
+        }
+      }
+    },
+    "model": "114",
+    "from": "1994/04",
+    "to": "1997/10",
+    "name": "ROVER 100 Convertible (XP) 114",
+    "engineCodes": "14 K2A, 14 K2D",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_14004",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "100",
+    "series": {
+      "title": "100 Convertible (XP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wn3d8x4nruqcxcyehtgj.png"
+        }
+      }
+    },
+    "model": "114",
+    "from": "1997/03",
+    "to": "1998/10",
+    "name": "ROVER 100 Convertible (XP) 114",
+    "engineCodes": "14 K4F",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_100375",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Coupe (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/irs5smgrg9fqytsy2fd9.png"
+        }
+      }
+    },
+    "model": "216",
+    "from": "1996/01",
+    "to": "1997/12",
+    "name": "ROVER 200 Coupe (XW) 216",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3229",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Coupe (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/irs5smgrg9fqytsy2fd9.png"
+        }
+      }
+    },
+    "model": "216",
+    "from": "1992/10",
+    "to": "1999/06",
+    "name": "ROVER 200 Coupe (XW) 216",
+    "engineCodes": "D 16 A8",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4082",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Coupe (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/irs5smgrg9fqytsy2fd9.png"
+        }
+      }
+    },
+    "model": "220 GSi",
+    "from": "1994/05",
+    "to": "1999/06",
+    "name": "ROVER 200 Coupe (XW) 220 GSi",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3230",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 Coupe (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/irs5smgrg9fqytsy2fd9.png"
+        }
+      }
+    },
+    "model": "220 Turbo",
+    "from": "1992/10",
+    "to": "1999/06",
+    "name": "ROVER 200 Coupe (XW) 220 Turbo",
+    "engineCodes": "20 T4G",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3172",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 I Saloon (XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yerq9os8cw3oycxmimel.png"
+        }
+      }
+    },
+    "model": "213 S",
+    "from": "1985/09",
+    "to": "1989/09",
+    "name": "ROVER 200 I Saloon (XH) 213 S",
+    "engineCodes": "EV 2",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3173",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 I Saloon (XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yerq9os8cw3oycxmimel.png"
+        }
+      }
+    },
+    "model": "216",
+    "from": "1985/03",
+    "to": "1989/09",
+    "name": "ROVER 200 I Saloon (XH) 216",
+    "engineCodes": "16 H",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3174",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 I Saloon (XH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yerq9os8cw3oycxmimel.png"
+        }
+      }
+    },
+    "model": "216 Vitesse",
+    "from": "1984/09",
+    "to": "1989/09",
+    "name": "ROVER 200 I Saloon (XH) 216 Vitesse",
+    "engineCodes": "16 H",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3226",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Convertible (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsucz98fe2kppobn1d3t.png"
+        }
+      }
+    },
+    "model": "214 1.4",
+    "from": "1992/01",
+    "to": "1999/11",
+    "name": "ROVER 200 II Convertible (XW) 214 1.4",
+    "engineCodes": "14 K4C, 14 K4D",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18845",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Convertible (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsucz98fe2kppobn1d3t.png"
+        }
+      }
+    },
+    "model": "214 1.4",
+    "from": "1990/04",
+    "to": "1992/09",
+    "name": "ROVER 200 II Convertible (XW) 214 1.4",
+    "engineCodes": "14 K4C",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3227",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Convertible (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsucz98fe2kppobn1d3t.png"
+        }
+      }
+    },
+    "model": "214 1.4i 16V",
+    "from": "1993/01",
+    "to": "1999/11",
+    "name": "ROVER 200 II Convertible (XW) 214 1.4i 16V",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3228",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Convertible (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsucz98fe2kppobn1d3t.png"
+        }
+      }
+    },
+    "model": "216 1.6i",
+    "from": "1992/01",
+    "to": "1999/11",
+    "name": "ROVER 200 II Convertible (XW) 216 1.6i",
+    "engineCodes": "D 16 A8",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_7975",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Convertible (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vsucz98fe2kppobn1d3t.png"
+        }
+      }
+    },
+    "model": "216 1.6i 16V",
+    "from": "1996/01",
+    "to": "1999/11",
+    "name": "ROVER 200 II Convertible (XW) 216 1.6i 16V",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12299",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "211",
+    "from": "1998/01",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 211",
+    "engineCodes": "11 K2D",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1120",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5328",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "214 i",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 214 i",
+    "engineCodes": "14 K2F",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5329",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "214 Si",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 214 Si",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5330",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "216 Si",
+    "from": "1995/11",
+    "to": "1999/06",
+    "name": "ROVER 200 II Hatchback (RF) 216 Si",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5331",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "218 K Vi",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 218 K Vi",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_55393",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "218 Si",
+    "from": "1999/08",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 218 Si",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5332",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "220 D/SD",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 220 D/SD",
+    "engineCodes": "20 T2R",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5333",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nk1wput9nio06ovxx1hf.png"
+        }
+      }
+    },
+    "model": "220 SDi",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 200 II Hatchback (RF) 220 SDi",
+    "engineCodes": "20 T2N",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_131672",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1992/10",
+    "to": "1995/12",
+    "name": "ROVER 200 II Hatchback (XW) 2.0",
+    "engineCodes": "20T4F2",
+    "kw": "152",
+    "hp": "207",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4015",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "214",
+    "from": "1993/09",
+    "to": "1995/12",
+    "name": "ROVER 200 II Hatchback (XW) 214",
+    "engineCodes": "14 K2A, 14 K2D",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8248",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "214 GSi/Si",
+    "from": "1990/01",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 214 GSi/Si",
+    "engineCodes": "14 K4C",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3220",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "214 GSi/Si",
+    "from": "1992/12",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 214 GSi/Si",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3219",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "214 Si/Gsi",
+    "from": "1989/10",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 214 Si/Gsi",
+    "engineCodes": "14 K4C, 14 K4D",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3221",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "216 GSi",
+    "from": "1990/01",
+    "to": "1995/12",
+    "name": "ROVER 200 II Hatchback (XW) 216 GSi",
+    "engineCodes": "D 16 Z2",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3222",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "216 GTi",
+    "from": "1990/01",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 216 GTi",
+    "engineCodes": "D 16 A8",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3218",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "218 TD",
+    "from": "1991/09",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 218 TD",
+    "engineCodes": "XUD 7TE",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1769",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3223",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "220 GTi",
+    "from": "1993/01",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 220 GTi",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3224",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "220 GTi",
+    "from": "1991/09",
+    "to": "1995/10",
+    "name": "ROVER 200 II Hatchback (XW) 220 GTi",
+    "engineCodes": "20 M4F",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3225",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "200",
+    "series": {
+      "title": "200 II Hatchback (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ho2u733vgpunbylywz3c.png"
+        }
+      }
+    },
+    "model": "220 Turbo",
+    "from": "1993/01",
+    "to": "1995/12",
+    "name": "ROVER 200 II Hatchback (XW) 220 Turbo",
+    "engineCodes": "20 T4G",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_137055",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 (P6)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sc0entorntukf0yax3up.png"
+        }
+      }
+    },
+    "model": "2200",
+    "from": "1971/09",
+    "to": "1977/10",
+    "name": "ROVER 2000-3500 (P6) 2200",
+    "engineCodes": "22HL",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2205",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14254",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2000",
+    "from": "1982/10",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2000",
+    "engineCodes": "20V",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14255",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2300",
+    "from": "1977/09",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2300",
+    "engineCodes": "10 C, 11 C",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "2350",
+    "liters": "2.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14256",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2400 TD",
+    "from": "1982/05",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2400 TD",
+    "engineCodes": "HR 492 HT",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2393",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144663",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2600",
+    "from": "1980/10",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2600",
+    "engineCodes": "12 C, 13 C",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "2597",
+    "liters": "2.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3179",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2600",
+    "from": "1977/09",
+    "to": "1982/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2600",
+    "engineCodes": "12 C, 13 C",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "2597",
+    "liters": "2.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3178",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "2600 S",
+    "from": "1982/10",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 2600 S",
+    "engineCodes": "12 C, 13 C",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2597",
+    "liters": "2.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3180",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "3500",
+    "from": "1976/06",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 3500",
+    "engineCodes": "38 A, 39 A",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "3528",
+    "liters": "3.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5087",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "2000-3500",
+    "series": {
+      "title": "2000-3500 Hatchback (SD1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sthhjmaa3hzgfhyn9h7g.png"
+        }
+      }
+    },
+    "model": "3500 Vitesse",
+    "from": "1982/10",
+    "to": "1986/10",
+    "name": "ROVER 2000-3500 Hatchback (SD1) 3500 Vitesse",
+    "engineCodes": "30 A, 31 A",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "3528",
+    "liters": "3.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18762",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.1 16V",
+    "from": "2004/01",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.1 16V",
+    "engineCodes": "11 K4F",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1120",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14630",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "1999/10",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.4 16V",
+    "engineCodes": "14 K4M",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14631",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "1999/10",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.4 16V",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14632",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1999/10",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.6 16V",
+    "engineCodes": "16 K4F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14633",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "1999/10",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.8 16V",
+    "engineCodes": "18 K4F",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14634",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 1.8 16V",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14635",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "1999/10",
+    "to": "2005/05",
+    "name": "ROVER 25 I Hatchback (RF) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9413",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "25",
+    "series": {
+      "title": "25 I Hatchback (RF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpa8fhfzgup1prinwgql.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "2002/01",
+    "to": "2004/12",
+    "name": "ROVER 25 I Hatchback (RF) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_54948",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "414",
+    "from": "1996/03",
+    "to": "1999/12",
+    "name": "ROVER 400 II (RT) 414",
+    "engineCodes": "14 K2F",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5660",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "414 Si",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 414 Si",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5661",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 416 Si",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5662",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/03",
+    "to": "1999/06",
+    "name": "ROVER 400 II (RT) 416 Si",
+    "engineCodes": "D 16 Y3",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58728",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 416 Si",
+    "engineCodes": "D16B2",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5664",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "420 D",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 420 D",
+    "engineCodes": "20 T2R",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5665",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "420 Di",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 420 Di",
+    "engineCodes": "20 T2N",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5663",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/unahqgjs3lzwnkoz7245.png"
+        }
+      }
+    },
+    "model": "420 Si Lux",
+    "from": "1995/12",
+    "to": "2000/03",
+    "name": "ROVER 400 II (RT) 420 Si Lux",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3231",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "414 GSI/SI",
+    "from": "1990/04",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 414 GSI/SI",
+    "engineCodes": "14 K4C, 14 K4D",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3233",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "414 GSI/SI Cat",
+    "from": "1992/10",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 414 GSI/SI Cat",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3234",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "416 GSI",
+    "from": "1990/04",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 416 GSI",
+    "engineCodes": "D 16 Z2",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3235",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "416 GTI",
+    "from": "1990/04",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 416 GTI",
+    "engineCodes": "D 16 A8",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13981",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "418 D",
+    "from": "1991/09",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 418 D",
+    "engineCodes": "XUD9",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3232",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "418 TD",
+    "from": "1991/09",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 418 TD",
+    "engineCodes": "XUD 7TE",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1769",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3236",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "420 GSI/SLI/GTI/Vite",
+    "from": "1993/01",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 420 GSI/SLI/GTI/Vite",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3237",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "420 GTI/GSI/Vitesse",
+    "from": "1992/02",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 420 GTI/GSI/Vitesse",
+    "engineCodes": "20 M4F",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3238",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qm4ugucaidgq9t58p9w7.png"
+        }
+      }
+    },
+    "model": "420 Turbo",
+    "from": "1993/01",
+    "to": "1995/04",
+    "name": "ROVER 400 II (XW) 420 Turbo",
+    "engineCodes": "20 T4G",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27134",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "414",
+    "from": "1996/03",
+    "to": "1997/12",
+    "name": "ROVER 400 II Hatchback (RT) 414",
+    "engineCodes": "14 K2F",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4723",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "414 Si",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 414 Si",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4724",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 416 Si",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4725",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/06",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 416 Si",
+    "engineCodes": "D 16 Y3",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58727",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "416 Si",
+    "from": "1995/06",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 416 Si",
+    "engineCodes": "D16B2",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5382",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "420 D",
+    "from": "1995/11",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 420 D",
+    "engineCodes": "20 T2R",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5383",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "420 Di",
+    "from": "1995/05",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 420 Di",
+    "engineCodes": "20 T2N",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5666",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 II Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ayz7xf54jppf7gev0q5k.png"
+        }
+      }
+    },
+    "model": "420 Si Lux",
+    "from": "1995/12",
+    "to": "2000/03",
+    "name": "ROVER 400 II Hatchback (RT) 420 Si Lux",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4016",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 Tourer (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqlt3hodg8zebchcttos.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1994/05",
+    "to": "1998/11",
+    "name": "ROVER 400 Tourer (XW) 1.6 i",
+    "engineCodes": "D 16 Z2",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4017",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 Tourer (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqlt3hodg8zebchcttos.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1994/05",
+    "to": "1998/11",
+    "name": "ROVER 400 Tourer (XW) 1.6 i",
+    "engineCodes": "D 16 A8",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_5667",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 Tourer (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqlt3hodg8zebchcttos.png"
+        }
+      }
+    },
+    "model": "1.8 i",
+    "from": "1996/06",
+    "to": "1998/11",
+    "name": "ROVER 400 Tourer (XW) 1.8 i",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4019",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 Tourer (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqlt3hodg8zebchcttos.png"
+        }
+      }
+    },
+    "model": "1.8 TD",
+    "from": "1993/09",
+    "to": "1998/11",
+    "name": "ROVER 400 Tourer (XW) 1.8 TD",
+    "engineCodes": "XUD 7TE",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1769",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4018",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "400",
+    "series": {
+      "title": "400 Tourer (XW)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqlt3hodg8zebchcttos.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1994/05",
+    "to": "1998/11",
+    "name": "ROVER 400 Tourer (XW) 2.0 i",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14636",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 1.4",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14637",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 1.6",
+    "engineCodes": "16 K4F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14638",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 1.8",
+    "engineCodes": "18 K4F",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14639",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9455",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "2004/01",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14640",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Hatchback (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/satozvtqq0issf84pym9.png"
+        }
+      }
+    },
+    "model": "2.0 V6",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Hatchback (RT) 2.0 V6",
+    "engineCodes": "20 K4F",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14700",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 1.4",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14701",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 1.6",
+    "engineCodes": "16 K4F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14702",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 1.8",
+    "engineCodes": "18 K4F",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14704",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9456",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "2.0 iDT",
+    "from": "2004/01",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 2.0 iDT",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14703",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "45",
+    "series": {
+      "title": "45 I Saloon (RT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w2nxxjxt5str578nz3ra.png"
+        }
+      }
+    },
+    "model": "2.0 V6",
+    "from": "2000/02",
+    "to": "2005/05",
+    "name": "ROVER 45 I Saloon (RT) 2.0 V6",
+    "engineCodes": "20 K4F",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5588",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "618 i/Si",
+    "from": "1996/03",
+    "to": "1999/02",
+    "name": "ROVER 600 I (RH) 618 i/Si",
+    "engineCodes": "F 18 A3",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1850",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4010",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "620 i",
+    "from": "1993/08",
+    "to": "1996/06",
+    "name": "ROVER 600 I (RH) 620 i",
+    "engineCodes": "F 20 Z2",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4721",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "620 Sdi",
+    "from": "1994/05",
+    "to": "1999/06",
+    "name": "ROVER 600 I (RH) 620 Sdi",
+    "engineCodes": "20 T2N",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4011",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "620 Si",
+    "from": "1993/08",
+    "to": "1999/02",
+    "name": "ROVER 600 I (RH) 620 Si",
+    "engineCodes": "F 20 Z1",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4083",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "620 Ti Vitesse",
+    "from": "1994/05",
+    "to": "1998/08",
+    "name": "ROVER 600 I (RH) 620 Ti Vitesse",
+    "engineCodes": "20 T4G",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4012",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "600",
+    "series": {
+      "title": "600 I (RH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6bjyljagzzdlxeqraaf.png"
+        }
+      }
+    },
+    "model": "623 Si",
+    "from": "1993/08",
+    "to": "1999/06",
+    "name": "ROVER 600 I (RH) 623 Si",
+    "engineCodes": "H 23 A3",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "2259",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10439",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1999/02",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 1.8",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17787",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo",
+    "from": "2003/05",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 1.8 Turbo",
+    "engineCodes": "18 K4G",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10463",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "2.0 CDT",
+    "from": "1999/02",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 2.0 CDT",
+    "engineCodes": "204D2",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17785",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2003/02",
+    "to": "2005/04",
+    "name": "ROVER 75 (RJ) 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10461",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "2.0 V6",
+    "from": "1999/02",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 2.0 V6",
+    "engineCodes": "20 K4F",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10462",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "2.5 V6",
+    "from": "1999/02",
+    "to": "2001/10",
+    "name": "ROVER 75 (RJ) 2.5 V6",
+    "engineCodes": "KV 6",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16341",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "2.5 V6",
+    "from": "2001/10",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 2.5 V6",
+    "engineCodes": "25 K4F",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9411",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uuffbukvetfkbj6mczuq.png"
+        }
+      }
+    },
+    "model": "4.6 V8",
+    "from": "2004/10",
+    "to": "2005/05",
+    "name": "ROVER 75 (RJ) 4.6 V8",
+    "engineCodes": "46F2F, V99WFH",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "4601",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15906",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2001/08",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 1.8",
+    "engineCodes": "K 1.8",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17788",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo",
+    "from": "2003/05",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 1.8 Turbo",
+    "engineCodes": "18 K4G",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15909",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "2.0 CDT",
+    "from": "2001/08",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 2.0 CDT",
+    "engineCodes": "204D2, M 47 R",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17786",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2003/02",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15907",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "2.0 V6",
+    "from": "2001/08",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 2.0 V6",
+    "engineCodes": "20 K4F",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15908",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "2.5 V6",
+    "from": "2001/08",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 2.5 V6",
+    "engineCodes": "KV 6",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11825",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "75",
+    "series": {
+      "title": "75 I Tourer (RJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qypi3qwmwqpvhvbrfwpa.png"
+        }
+      }
+    },
+    "model": "4.6 V8",
+    "from": "2003/10",
+    "to": "2005/05",
+    "name": "ROVER 75 I Tourer (RJ) 4.6 V8",
+    "engineCodes": "46F2F, V99WFH",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "4601",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20174",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1988/10",
+    "to": "1991/10",
+    "name": "ROVER 800 (XS) 2.0 Turbo",
+    "engineCodes": "20 HT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13965",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820",
+    "from": "1988/10",
+    "to": "1991/10",
+    "name": "ROVER 800 (XS) 820",
+    "engineCodes": "20HC",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3185",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820 16 V I/SI (XS)",
+    "from": "1986/10",
+    "to": "1988/10",
+    "name": "ROVER 800 (XS) 820 16 V I/SI (XS)",
+    "engineCodes": "20 HD",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3193",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820 16V Turbo (RS)",
+    "from": "1992/01",
+    "to": "1999/02",
+    "name": "ROVER 800 (XS) 820 16V Turbo (RS)",
+    "engineCodes": "T 16",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13966",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820e",
+    "from": "1986/10",
+    "to": "1991/10",
+    "name": "ROVER 800 (XS) 820e",
+    "engineCodes": "20 HS",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3191",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820 I/SI (RS)",
+    "from": "1992/01",
+    "to": "1999/02",
+    "name": "ROVER 800 (XS) 820 I/SI (RS)",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3190",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820 SI (XS)",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ROVER 800 (XS) 820 SI (XS)",
+    "engineCodes": "20 HD M 16",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12964",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "820 Sport",
+    "from": "1994/04",
+    "to": "1996/03",
+    "name": "ROVER 800 (XS) 820 Sport",
+    "engineCodes": "20 T4G",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3188",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "825 D/SD (XS)",
+    "from": "1990/01",
+    "to": "1999/02",
+    "name": "ROVER 800 (XS) 825 D/SD (XS)",
+    "engineCodes": "425 SL1RR, 492 4 SHIRG",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5669",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "825 Si Lux (RS)",
+    "from": "1996/04",
+    "to": "1999/02",
+    "name": "ROVER 800 (XS) 825 Si Lux (RS)",
+    "engineCodes": "25 K4F",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3195",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "825 SI/Sterling Catalytic-Conv (XS)",
+    "from": "1986/10",
+    "to": "1991/12",
+    "name": "ROVER 800 (XS) 825 SI/Sterling Catalytic-Conv (XS)",
+    "engineCodes": "C 25 A1",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3182",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "825 SI/Sterling (XS)",
+    "from": "1986/10",
+    "to": "1988/10",
+    "name": "ROVER 800 (XS) 825 SI/Sterling (XS)",
+    "engineCodes": "C 25 A2",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3183",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "825 SI/Sterling (XS)",
+    "from": "1987/01",
+    "to": "1991/12",
+    "name": "ROVER 800 (XS) 825 SI/Sterling (XS)",
+    "engineCodes": "C 25 A2",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3197",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "827 SI/Sterling Catalytic-Conv (XS)",
+    "from": "1988/02",
+    "to": "1999/02",
+    "name": "ROVER 800 (XS) 827 SI/Sterling Catalytic-Conv (XS)",
+    "engineCodes": "C 27 A1",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3184",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykgueirgpto9xfzukkk3.png"
+        }
+      }
+    },
+    "model": "827 SI/Sterling (XS)",
+    "from": "1988/02",
+    "to": "1991/12",
+    "name": "ROVER 800 (XS) 827 SI/Sterling (XS)",
+    "engineCodes": "C 27 A2",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_125004",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vvz10ojijezphv1crvqu.png"
+        }
+      }
+    },
+    "model": "820",
+    "from": "1996/02",
+    "to": "1997/10",
+    "name": "ROVER 800 Coupe 820",
+    "engineCodes": "20 T4G",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_116061",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vvz10ojijezphv1crvqu.png"
+        }
+      }
+    },
+    "model": "820 16V",
+    "from": "1997/07",
+    "to": "1999/02",
+    "name": "ROVER 800 Coupe 820 16V",
+    "engineCodes": "n/a",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4013",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vvz10ojijezphv1crvqu.png"
+        }
+      }
+    },
+    "model": "825 SD",
+    "from": "1993/09",
+    "to": "1999/02",
+    "name": "ROVER 800 Coupe 825 SD",
+    "engineCodes": "425 SL1RR, 492 4 SHIRG",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_5670",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vvz10ojijezphv1crvqu.png"
+        }
+      }
+    },
+    "model": "825 Si (RS)",
+    "from": "1996/04",
+    "to": "1999/02",
+    "name": "ROVER 800 Coupe 825 Si (RS)",
+    "engineCodes": "25 K4F",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3199",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vvz10ojijezphv1crvqu.png"
+        }
+      }
+    },
+    "model": "827 24V (RS)",
+    "from": "1992/08",
+    "to": "1999/02",
+    "name": "ROVER 800 Coupe 827 24V (RS)",
+    "engineCodes": "C 27 A1",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_27653",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1996/02",
+    "to": "1998/10",
+    "name": "ROVER 800 Hatchback (XS) 2.5",
+    "engineCodes": "25 K4F",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_27655",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "2.5 Si",
+    "from": "1996/02",
+    "to": "1998/10",
+    "name": "ROVER 800 Hatchback (XS) 2.5 Si",
+    "engineCodes": "25 K4F",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20175",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "2.5 Sterling",
+    "from": "1988/10",
+    "to": "1991/10",
+    "name": "ROVER 800 Hatchback (XS) 2.5 Sterling",
+    "engineCodes": "C 25 A2",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125132",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820",
+    "from": "1988/10",
+    "to": "1991/10",
+    "name": "ROVER 800 Hatchback (XS) 820",
+    "engineCodes": "20 HT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3194",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820 16V Turbo (RS)",
+    "from": "1991/11",
+    "to": "1999/02",
+    "name": "ROVER 800 Hatchback (XS) 820 16V Turbo (RS)",
+    "engineCodes": "T 16",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3181",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820 i/Si (XS)",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ROVER 800 Hatchback (XS) 820 i/Si (XS)",
+    "engineCodes": "20 HD",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3192",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820 I/SI (XS)",
+    "from": "1991/01",
+    "to": "1999/02",
+    "name": "ROVER 800 Hatchback (XS) 820 I/SI (XS)",
+    "engineCodes": "20 T4H",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3189",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820 SI (XS)",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ROVER 800 Hatchback (XS) 820 SI (XS)",
+    "engineCodes": "20 HD M 16",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12963",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "820 Sport",
+    "from": "1994/04",
+    "to": "1996/03",
+    "name": "ROVER 800 Hatchback (XS) 820 Sport",
+    "engineCodes": "20 T4G",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3187",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "825 D/SD (XS)",
+    "from": "1992/01",
+    "to": "1999/02",
+    "name": "ROVER 800 Hatchback (XS) 825 D/SD (XS)",
+    "engineCodes": "425 SL1RR, 492 4 SHIRG",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3198",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "827 24V I/SI Cat (RS)",
+    "from": "1992/01",
+    "to": "1999/02",
+    "name": "ROVER 800 Hatchback (XS) 827 24V I/SI Cat (RS)",
+    "engineCodes": "C 27 A1",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3196",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "827 Vitesse Catalytic-Conv (XS)",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ROVER 800 Hatchback (XS) 827 Vitesse Catalytic-Conv (XS)",
+    "engineCodes": "C 27 A1",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3186",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "800",
+    "series": {
+      "title": "800 Hatchback (XS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ghvgi6u8coylvwwzeozt.png"
+        }
+      }
+    },
+    "model": "827 Vitesse/SLI",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ROVER 800 Hatchback (XS) 827 Vitesse/SLI",
+    "engineCodes": "C 27 A2",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2675",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_54962",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "CITYROVER",
+    "series": {
+      "title": "CITYROVER Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6vqz9tt8wyl3ruwgybm.png"
+        }
+      }
+    },
+    "model": "1.4 Elegance",
+    "from": "2003/09",
+    "to": "2005/12",
+    "name": "ROVER CITYROVER Hatchback 1.4 Elegance",
+    "engineCodes": "14K2, 475 Si",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1405",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13850",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "COUPE",
+    "series": {
+      "title": "COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wg0bhus6p9wxl2hesv0c.png"
+        }
+      }
+    },
+    "model": "1.6 16 V",
+    "from": "1996/03",
+    "to": "1999/11",
+    "name": "ROVER COUPE 1.6 16 V",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13851",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "COUPE",
+    "series": {
+      "title": "COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wg0bhus6p9wxl2hesv0c.png"
+        }
+      }
+    },
+    "model": "1.8 16 V",
+    "from": "1996/03",
+    "to": "1999/11",
+    "name": "ROVER COUPE 1.8 16 V",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1795",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13253",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cfnh07xd4kiilesgocrx.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1990/09",
+    "to": "1995/01",
+    "name": "ROVER MAESTRO Hatchback 1.3",
+    "engineCodes": "12 HE",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13252",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cfnh07xd4kiilesgocrx.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1990/09",
+    "to": "1995/01",
+    "name": "ROVER MAESTRO Hatchback 1.3",
+    "engineCodes": "12 HE",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13254",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cfnh07xd4kiilesgocrx.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/09",
+    "to": "1995/01",
+    "name": "ROVER MAESTRO Hatchback 1.6",
+    "engineCodes": "16 H",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13852",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cfnh07xd4kiilesgocrx.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "1990/09",
+    "to": "1992/10",
+    "name": "ROVER MAESTRO Hatchback 2.0 D",
+    "engineCodes": "B2A",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13255",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cfnh07xd4kiilesgocrx.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "1990/09",
+    "to": "1995/01",
+    "name": "ROVER MAESTRO Hatchback 2.0 TD",
+    "engineCodes": "BB",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4087",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (XN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhwsk88yt78arpoog8i6.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1992/09",
+    "to": "1995/04",
+    "name": "ROVER MINI Convertible (XN) 1300",
+    "engineCodes": "12 A2E",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_20499",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (XN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lhwsk88yt78arpoog8i6.png"
+        }
+      }
+    },
+    "model": "1.3 S",
+    "from": "1998/02",
+    "to": "2001/05",
+    "name": "ROVER MINI Convertible (XN) 1.3 S",
+    "engineCodes": "12 A2L",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3092",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1000",
+    "from": "1990/08",
+    "to": "1993/06",
+    "name": "ROVER MINI Hatchback 1000",
+    "engineCodes": "99 H, 99 HD 81",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3171",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1992/10",
+    "to": "2000/11",
+    "name": "ROVER MINI Hatchback 1300",
+    "engineCodes": "12 A2B",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3096",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1992/01",
+    "to": "1995/04",
+    "name": "ROVER MINI Hatchback 1300",
+    "engineCodes": "12 A2D",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3095",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1991/01",
+    "to": "1991/12",
+    "name": "ROVER MINI Hatchback 1300",
+    "engineCodes": "12 A2A",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3097",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1992/01",
+    "to": "2000/11",
+    "name": "ROVER MINI Hatchback 1300",
+    "engineCodes": "12 A2E, 12 A2L",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132390",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhvnojyolqbdlyxix6kh.png"
+        }
+      }
+    },
+    "model": "1.3 Cooper",
+    "from": "1992/01",
+    "to": "1996/10",
+    "name": "ROVER MINI Hatchback 1.3 Cooper",
+    "engineCodes": "12 A2E",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59031",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI-MOKE",
+    "series": {
+      "title": "MINI-MOKE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orqazckapbktukr2rras.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1986/09",
+    "to": "1993/09",
+    "name": "ROVER MINI-MOKE 1.0",
+    "engineCodes": "99 H",
+    "kw": "26",
+    "hp": "35",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_13673",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MINI-MOKE",
+    "series": {
+      "title": "MINI-MOKE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orqazckapbktukr2rras.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1990/05",
+    "to": "1992/12",
+    "name": "ROVER MINI-MOKE 1.0",
+    "engineCodes": "99 H",
+    "kw": "34",
+    "hp": "46",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_13986",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g2hklz8veoubfl7077zn.png"
+        }
+      }
+    },
+    "model": "2.0 D Turbo",
+    "from": "1988/10",
+    "to": "1995/10",
+    "name": "ROVER MONTEGO 2.0 D Turbo",
+    "engineCodes": "BB",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13985",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g2hklz8veoubfl7077zn.png"
+        }
+      }
+    },
+    "model": "2.0 GTi",
+    "from": "1985/02",
+    "to": "1991/10",
+    "name": "ROVER MONTEGO 2.0 GTi",
+    "engineCodes": "20 H",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13983",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g2hklz8veoubfl7077zn.png"
+        }
+      }
+    },
+    "model": "2.0 i Cat",
+    "from": "1990/12",
+    "to": "1994/10",
+    "name": "ROVER MONTEGO 2.0 i Cat",
+    "engineCodes": "20 H",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13988",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6p5bmum7iy5x4krq1wp.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1984/10",
+    "to": "1988/10",
+    "name": "ROVER MONTEGO Estate (XE) 1.3",
+    "engineCodes": "12 HL",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_13984",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6p5bmum7iy5x4krq1wp.png"
+        }
+      }
+    },
+    "model": "2.0 GTi",
+    "from": "1988/10",
+    "to": "1991/10",
+    "name": "ROVER MONTEGO Estate (XE) 2.0 GTi",
+    "engineCodes": "20 H",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3136",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6p5bmum7iy5x4krq1wp.png"
+        }
+      }
+    },
+    "model": "2.0 GTI/LXI",
+    "from": "1990/12",
+    "to": "1993/12",
+    "name": "ROVER MONTEGO Estate (XE) 2.0 GTI/LXI",
+    "engineCodes": "20 H",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3239",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6p5bmum7iy5x4krq1wp.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-D",
+    "from": "1993/01",
+    "to": "1993/12",
+    "name": "ROVER MONTEGO Estate (XE) 2.0 Turbo-D",
+    "engineCodes": "BB",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17796",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "STREETWISE",
+    "series": {
+      "title": "STREETWISE Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ocq3kjhmnr1de4rcje97.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2003/08",
+    "to": "2005/05",
+    "name": "ROVER STREETWISE Hatchback 1.4",
+    "engineCodes": "14 K4M",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17794",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "STREETWISE",
+    "series": {
+      "title": "STREETWISE Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ocq3kjhmnr1de4rcje97.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2003/08",
+    "to": "2005/05",
+    "name": "ROVER STREETWISE Hatchback 1.4",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17795",
+    "manufacturer": {
+      "title": "ROVER"
+    },
+    "family": "STREETWISE",
+    "series": {
+      "title": "STREETWISE Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ocq3kjhmnr1de4rcje97.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2003/08",
+    "to": "2005/05",
+    "name": "ROVER STREETWISE Hatchback 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

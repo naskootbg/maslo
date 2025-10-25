@@ -1,0 +1,786 @@
+[
+  {
+    "code": "CAR_131801",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CAMARGUE",
+    "series": {
+      "title": "CAMARGUE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ats3vbm4n5wlqh1bhvfq.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1974/06",
+    "to": "1987/12",
+    "name": "ROLLS-ROYCE CAMARGUE Coupe 6.7",
+    "engineCodes": "n/a",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_116776",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE II Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sczqcsyfvlc38jqndjob.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1985/09",
+    "to": "1989/12",
+    "name": "ROLLS-ROYCE CORNICHE II Convertible 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_48552",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1970/09",
+    "to": "1974/12",
+    "name": "ROLLS-ROYCE CORNICHE Saloon 6.7",
+    "engineCodes": "L 410",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131804",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1977/10",
+    "to": "1984/06",
+    "name": "ROLLS-ROYCE CORNICHE Saloon 6.75",
+    "engineCodes": "n/a",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14719",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE V Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fmyg7pbdtu2sk8du7ohj.png"
+        }
+      }
+    },
+    "model": "6.7 V8 Turbo",
+    "from": "2000/01",
+    "to": "2002/09",
+    "name": "ROLLS-ROYCE CORNICHE V Convertible 6.7 V8 Turbo",
+    "engineCodes": "L 410 M1T",
+    "kw": "242",
+    "hp": "329",
+    "ccm": "6748",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_132411",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CULLINAN",
+    "series": {
+      "title": "CULLINAN (RR31)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ik8gccmn2cj9ys9nr9qa.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2018/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE CULLINAN (RR31) V12",
+    "engineCodes": "N74 B68 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137571",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "CULLINAN",
+    "series": {
+      "title": "CULLINAN (RR31)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ik8gccmn2cj9ys9nr9qa.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2019/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE CULLINAN (RR31) V12",
+    "engineCodes": "N74 B68 A",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117936",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "DAWN",
+    "series": {
+      "title": "DAWN (RR6)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vrrwl65nyidbyijmhjsz.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2016/02",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE DAWN (RR6) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128144",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "DAWN",
+    "series": {
+      "title": "DAWN (RR6)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vrrwl65nyidbyijmhjsz.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE DAWN (RR6) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "442",
+    "hp": "601",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34829",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST I (RR4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzqe2cmhpjgq4svl1hpg.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2009/12",
+    "to": "2020/03",
+    "name": "ROLLS-ROYCE GHOST I (RR4) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_119914",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST I (RR4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzqe2cmhpjgq4svl1hpg.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2016/03",
+    "to": "2020/03",
+    "name": "ROLLS-ROYCE GHOST I (RR4) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "450",
+    "hp": "612",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_100502",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST I (RR4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzqe2cmhpjgq4svl1hpg.png"
+        }
+      }
+    },
+    "model": "V-Specification",
+    "from": "2014/01",
+    "to": "2014/06",
+    "name": "ROLLS-ROYCE GHOST I (RR4) V-Specification",
+    "engineCodes": "N74 B66 A",
+    "kw": "442",
+    "hp": "601",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_141812",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST II (RR21)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b3h4ou0e1huorbacdgbo.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE GHOST II (RR21) V12",
+    "engineCodes": "N74 B68 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_148391",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST II (RR21)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b3h4ou0e1huorbacdgbo.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE GHOST II (RR21) V12",
+    "engineCodes": "N74 B68 A",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_141813",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "GHOST",
+    "series": {
+      "title": "GHOST II Extended Wheelbase (RR22)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tvwew81bpfhuf2kbeeor.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE GHOST II Extended Wheelbase (RR22) V12",
+    "engineCodes": "N74 B68 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17329",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "PHANTOM",
+    "series": {
+      "title": "PHANTOM VII (RR1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsolvkkwgp2ijacuzbv2.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2003/01",
+    "to": "2017/07",
+    "name": "ROLLS-ROYCE PHANTOM VII (RR1) V12",
+    "engineCodes": "N73 B68 A",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_34893",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "PHANTOM",
+    "series": {
+      "title": "PHANTOM VII Coupe (RR3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ocnibqfpvqtkb60us6o9.png"
+        }
+      }
+    },
+    "model": "6.75 V12",
+    "from": "2008/06",
+    "to": "2017/07",
+    "name": "ROLLS-ROYCE PHANTOM VII Coupe (RR3) 6.75 V12",
+    "engineCodes": "N73 B68 A",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34830",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "PHANTOM",
+    "series": {
+      "title": "PHANTOM VII Drophead Coupe (RR2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tphdgqhs91iwx4jprj08.png"
+        }
+      }
+    },
+    "model": "6.75 V12",
+    "from": "2007/06",
+    "to": "2017/07",
+    "name": "ROLLS-ROYCE PHANTOM VII Drophead Coupe (RR2) 6.75 V12",
+    "engineCodes": "N73 B68 A",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128606",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "PHANTOM",
+    "series": {
+      "title": "PHANTOM VIII (RR11, RR12)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lph1foql0xmmkr7dlvay.png"
+        }
+      }
+    },
+    "model": "V12, V12 EWB",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE PHANTOM VIII (RR11, RR12) V12, V12 EWB",
+    "engineCodes": "N74 B68 A",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "6749",
+    "liters": "6.75",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_150950",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SILVER",
+    "series": {
+      "title": "SILVER DAWN Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pne8qokxgnpeyzimkj3b.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1994/09",
+    "to": "1997/12",
+    "name": "ROLLS-ROYCE SILVER DAWN Saloon 6.7",
+    "engineCodes": "L 410 M1T",
+    "kw": "182",
+    "hp": "247",
+    "ccm": "6748",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13322",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SILVER",
+    "series": {
+      "title": "SILVER SERAPH",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hq3wdewufah9uiioysrp.png"
+        }
+      }
+    },
+    "model": "5.4",
+    "from": "1998/03",
+    "to": "2002/09",
+    "name": "ROLLS-ROYCE SILVER SERAPH 5.4",
+    "engineCodes": "M73 B54",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "5379",
+    "liters": "5.4",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_119802",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SILVER",
+    "series": {
+      "title": "SILVER SHADOW Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/klm4nkc7ijmn8ry9n7dm.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1977/01",
+    "to": "1980/12",
+    "name": "ROLLS-ROYCE SILVER SHADOW Saloon 6.7",
+    "engineCodes": "L 410 M",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12787",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SILVER",
+    "series": {
+      "title": "SILVER SPIRIT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lbppc199ztqyrhublkpw.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1990/12",
+    "to": "1996/09",
+    "name": "ROLLS-ROYCE SILVER SPIRIT 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_150586",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SILVER",
+    "series": {
+      "title": "SILVER SPIRIT MK I Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vafbsdetgytljylniyd7.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1986/01",
+    "to": "1986/12",
+    "name": "ROLLS-ROYCE SILVER SPIRIT MK I Saloon 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_801346",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SPECTRE",
+    "series": {
+      "title": "SPECTRE (RR25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sxyc7ijtiizufvqavqvy.png"
+        }
+      }
+    },
+    "model": "Black Badge",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE SPECTRE (RR25) Black Badge",
+    "engineCodes": "XE2",
+    "kw": "485",
+    "hp": "659",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_155846",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "SPECTRE",
+    "series": {
+      "title": "SPECTRE (RR25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sxyc7ijtiizufvqavqvy.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE SPECTRE (RR25) EV",
+    "engineCodes": "XE2",
+    "kw": "430",
+    "hp": "585",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_139294",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "WRAITH",
+    "series": {
+      "title": "WRAITH (RR5)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uzenl3fhd6desnen2bqo.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE WRAITH (RR5) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_25931",
+    "manufacturer": {
+      "title": "ROLLS-ROYCE"
+    },
+    "family": "WRAITH",
+    "series": {
+      "title": "WRAITH (RR5)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uzenl3fhd6desnen2bqo.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "ROLLS-ROYCE WRAITH (RR5) V12",
+    "engineCodes": "N74 B66 A",
+    "kw": "465",
+    "hp": "632",
+    "ccm": "6592",
+    "liters": "6.6",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "code": "CAR_12939",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cchogla8nb2e8pslex3v.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1988/09",
+    "to": "1998/12",
+    "name": "GEO METRO 1.0",
+    "engineCodes": "3L <6>",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12941",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cchogla8nb2e8pslex3v.png"
+        }
+      }
+    },
+    "model": "1.3 GTI",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "GEO METRO 1.3 GTI",
+    "engineCodes": "G13B",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1299",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12940",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cchogla8nb2e8pslex3v.png"
+        }
+      }
+    },
+    "model": "1.3 i",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "GEO METRO 1.3 i",
+    "engineCodes": "G13BA",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1299",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12944",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x7rc5oahp6gpe5smffnp.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "GEO METRO Convertible 1.0",
+    "engineCodes": "3L <6>",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12945",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x7rc5oahp6gpe5smffnp.png"
+        }
+      }
+    },
+    "model": "1.3 i",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "GEO METRO Convertible 1.3 i",
+    "engineCodes": "G13BA",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1299",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12942",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/efaavdogjm8ufvf2w2yb.png"
+        }
+      }
+    },
+    "model": "1.3 i",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "GEO METRO Saloon 1.3 i",
+    "engineCodes": "G13BA",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1299",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_116597",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "PRIZM",
+    "series": {
+      "title": "PRIZM Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wgralhucy0cfmftemunz.png"
+        }
+      }
+    },
+    "model": "1.6 GSI",
+    "from": "1989/09",
+    "to": "1992/12",
+    "name": "GEO PRIZM Saloon 1.6 GSI",
+    "engineCodes": "4AGE",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1587",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_42638",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "PRIZM",
+    "series": {
+      "title": "PRIZM Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utxntno3yvrqjnvupesn.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1992/09",
+    "to": "1997/12",
+    "name": "GEO PRIZM Saloon 1.8",
+    "engineCodes": "7AFE",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1762",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12979",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtw3nawsldzuxw0tkx2g.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1989/01",
+    "to": "1991/03",
+    "name": "GEO STORM Coupe 1.6 i",
+    "engineCodes": "4XE1V3",
+    "kw": "71",
+    "hp": "96",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12980",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtw3nawsldzuxw0tkx2g.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1989/01",
+    "to": "1991/03",
+    "name": "GEO STORM Coupe 1.6 i 16V",
+    "engineCodes": "4XE1U",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12983",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/exjorq3tixqnco6wifxm.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Coupe 1.6 i",
+    "engineCodes": "4XE1V3",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12984",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/exjorq3tixqnco6wifxm.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Coupe 1.6 i 16V",
+    "engineCodes": "4XE1U",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12985",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/exjorq3tixqnco6wifxm.png"
+        }
+      }
+    },
+    "model": "1.8 i 16V",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Coupe 1.8 i 16V",
+    "engineCodes": "4XF1U",
+    "kw": "105",
+    "hp": "142",
+    "ccm": "1809",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12981",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ugfgfrw9etdb44ibqof8.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1989/01",
+    "to": "1991/03",
+    "name": "GEO STORM Hatchback 1.6 i",
+    "engineCodes": "4XE1V3",
+    "kw": "71",
+    "hp": "96",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12982",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ugfgfrw9etdb44ibqof8.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1989/01",
+    "to": "1991/03",
+    "name": "GEO STORM Hatchback 1.6 i 16V",
+    "engineCodes": "4XE1U",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12986",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6th46kjctdukh9hfdhj.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Hatchback 1.6 i",
+    "engineCodes": "4XE1V3",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12987",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6th46kjctdukh9hfdhj.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Hatchback 1.6 i 16V",
+    "engineCodes": "4XE1U",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12988",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "STORM",
+    "series": {
+      "title": "STORM Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f6th46kjctdukh9hfdhj.png"
+        }
+      }
+    },
+    "model": "1.8 i 16V",
+    "from": "1991/04",
+    "to": "1993/12",
+    "name": "GEO STORM Hatchback 1.8 i 16V",
+    "engineCodes": "4XF1U",
+    "kw": "105",
+    "hp": "142",
+    "ccm": "1809",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12989",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Cabrio",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slmfhgb9psctz0c7pvi3.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Cabrio 1.6 i",
+    "engineCodes": "G16A",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12990",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Cabrio",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slmfhgb9psctz0c7pvi3.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Cabrio 1.6 i 16V",
+    "engineCodes": "G16B",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12993",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Cabrio",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slmfhgb9psctz0c7pvi3.png"
+        }
+      }
+    },
+    "model": "2.0 i 16V",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Cabrio 2.0 i 16V",
+    "engineCodes": "J20A",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12991",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hbuywyopqkqeoyemcxpf.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Station Wagon 1.6 i",
+    "engineCodes": "G16A",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12992",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hbuywyopqkqeoyemcxpf.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Station Wagon 1.6 i 16V",
+    "engineCodes": "G16B",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12996",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hbuywyopqkqeoyemcxpf.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1994/12",
+    "to": "1998/12",
+    "name": "GEO TRACKER Station Wagon 1.9 D",
+    "engineCodes": "XUD9",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12994",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hbuywyopqkqeoyemcxpf.png"
+        }
+      }
+    },
+    "model": "2.0 i 16V",
+    "from": "1988/01",
+    "to": "1998/12",
+    "name": "GEO TRACKER Station Wagon 2.0 i 16V",
+    "engineCodes": "J20A",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12995",
+    "manufacturer": {
+      "title": "GEO"
+    },
+    "family": "TRACKER",
+    "series": {
+      "title": "TRACKER Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hbuywyopqkqeoyemcxpf.png"
+        }
+      }
+    },
+    "model": "2.0 i V6",
+    "from": "1994/12",
+    "to": "1998/12",
+    "name": "GEO TRACKER Station Wagon 2.0 i V6",
+    "engineCodes": "H 20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  }
+]

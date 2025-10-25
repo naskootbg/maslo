@@ -1,0 +1,6330 @@
+[
+  {
+    "code": "CAR_106490",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper",
+    "engineCodes": "B36 A15 A, B38 A15 A, B38 A15 F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106480",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper D",
+    "engineCodes": "B37 C15 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124256",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_142437",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper S",
+    "engineCodes": "B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106497",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124257",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106499",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128713",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "MINI MINI (F55) Cooper S JCW",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_108011",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2014/05",
+    "to": "2017/10",
+    "name": "MINI MINI (F55) One",
+    "engineCodes": "B38 A12 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129118",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "MINI MINI (F55) One",
+    "engineCodes": "B38 A15 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_108012",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI (F55) One D",
+    "engineCodes": "B37 C15 A",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_111894",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "One First",
+    "from": "2014/11",
+    "to": "2017/10",
+    "name": "MINI MINI (F55) One First",
+    "engineCodes": "B38 A12 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129119",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdy1q87yum6mvsa7e7cp.png"
+        }
+      }
+    },
+    "model": "One First",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "MINI MINI (F55) One First",
+    "engineCodes": "B38 A15 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100572",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2013/12",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper",
+    "engineCodes": "B36 A15 A, B38 A15 A, B38 A15 F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100571",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2013/12",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper D",
+    "engineCodes": "B37 C15 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_121964",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_142433",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper S",
+    "engineCodes": "B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100573",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2013/12",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123158",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2014/06",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106508",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2014/06",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_136727",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper SE / Electric",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper SE / Electric",
+    "engineCodes": "IB1P25B",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128712",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2013/12",
+    "to": "n/a",
+    "name": "MINI MINI (F56) Cooper S JCW",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_111113",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "MINI MINI (F56) John Cooper Works",
+    "engineCodes": "B46 A20 B, B48 A20 B",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_137845",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "John Cooper Works GP",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "MINI MINI (F56) John Cooper Works GP",
+    "engineCodes": "B48 A20 E",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100899",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2014/04",
+    "to": "2017/10",
+    "name": "MINI MINI (F56) One",
+    "engineCodes": "B38 A12 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129121",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "MINI MINI (F56) One",
+    "engineCodes": "B38 A15 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100898",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2014/03",
+    "to": "n/a",
+    "name": "MINI MINI (F56) One D",
+    "engineCodes": "B37 C15 A",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106513",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "One First",
+    "from": "2014/07",
+    "to": "2017/10",
+    "name": "MINI MINI (F56) One First",
+    "engineCodes": "B38 A12 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129125",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kcvonz1sva26uouf0dck.png"
+        }
+      }
+    },
+    "model": "One First",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "MINI MINI (F56) One First",
+    "engineCodes": "B38 A15 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801507",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F66, F65)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhvvtjfs8ncr3n9f12rn.png"
+        }
+      }
+    },
+    "model": "Cooper C",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "MINI MINI (F66, F65) Cooper C",
+    "engineCodes": "B48 A20 P",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157882",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F66, F65)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhvvtjfs8ncr3n9f12rn.png"
+        }
+      }
+    },
+    "model": "Cooper C (F65)",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MINI MINI (F66, F65) Cooper C (F65)",
+    "engineCodes": "B38 A15 P",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157883",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F66, F65)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhvvtjfs8ncr3n9f12rn.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MINI MINI (F66, F65) Cooper S",
+    "engineCodes": "B48 A20 P",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_800984",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (F66, F65)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhvvtjfs8ncr3n9f12rn.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "MINI MINI (F66, F65) John Cooper Works",
+    "engineCodes": "B48 A20 S",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15890",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2001/06",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) Cooper",
+    "engineCodes": "W10 B16 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16600",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2002/03",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) Cooper S",
+    "engineCodes": "W11 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18307",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2004/07",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) Cooper S",
+    "engineCodes": "W11 B16 A",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28363",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2006/03",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) John Cooper Works",
+    "engineCodes": "W11 B16 A",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15889",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2001/06",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) One",
+    "engineCodes": "W10 B16 A",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17171",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2003/06",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) One D",
+    "engineCodes": "1ND",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1364",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19304",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2003/06",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) One D",
+    "engineCodes": "W17 D14 (1ND)",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1364",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_25139",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "S Works",
+    "from": "2003/11",
+    "to": "2005/06",
+    "name": "MINI MINI (R50, R53) S Works",
+    "engineCodes": "W11 B16 A",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17793",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R50, R53)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l4s7nda3dcgkglxe0aqw.png"
+        }
+      }
+    },
+    "model": "Works",
+    "from": "2003/11",
+    "to": "2006/09",
+    "name": "MINI MINI (R50, R53) Works",
+    "engineCodes": "W11 B16 A",
+    "kw": "155",
+    "hp": "210",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5373",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2006/09",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper",
+    "engineCodes": "N12 B16 A, N16 B16 A",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19859",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2006/10",
+    "to": "2012/02",
+    "name": "MINI MINI (R56) Cooper",
+    "engineCodes": "N12 B16 A, N16 B16 A",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33053",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2009/09",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper",
+    "engineCodes": "N12 B16 A, N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22486",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2006/11",
+    "to": "2010/09",
+    "name": "MINI MINI (R56) Cooper D",
+    "engineCodes": "9HZ (DV6TED4), W16 D16 (9HZ)",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_34920",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2010/06",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9894",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2011/02",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper D",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7071",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/03",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19862",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2006/10",
+    "to": "2010/02",
+    "name": "MINI MINI (R56) Cooper S",
+    "engineCodes": "N14 B16 A, N14 B16 AB",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33054",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/03",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6449",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/02",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9895",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/02",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59416",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper S John Cooper Works",
+    "from": "2006/11",
+    "to": "2010/02",
+    "name": "MINI MINI (R56) Cooper S John Cooper Works",
+    "engineCodes": "N14 B16 A, N14 B16 AB",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11881",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "Cooper S John Cooper Works",
+    "from": "2011/10",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) Cooper S John Cooper Works",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_32009",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2007/11",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) John Cooper Works",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_57564",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "John Cooper Works GP",
+    "from": "2012/09",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) John Cooper Works GP",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31111",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2009/03",
+    "to": "2010/03",
+    "name": "MINI MINI (R56) One",
+    "engineCodes": "N12 B14 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22485",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2006/11",
+    "to": "2010/03",
+    "name": "MINI MINI (R56) One",
+    "engineCodes": "N12 B14 A",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33051",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2010/03",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33052",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2010/03",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33056",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2009/06",
+    "to": "2010/07",
+    "name": "MINI MINI (R56) One D",
+    "engineCodes": "9HZ (DV6TED4)",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3040",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2010/07",
+    "to": "2013/11",
+    "name": "MINI MINI (R56) One D",
+    "engineCodes": "N47 C16 A",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133127",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI (R56)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zexvl4fwiodlqvhrtkyd.png"
+        }
+      }
+    },
+    "model": "One LPG",
+    "from": "2009/03",
+    "to": "2010/03",
+    "name": "MINI MINI (R56) One LPG",
+    "engineCodes": "N12 B14 A",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158427",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI ACEMAN (J05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pwjsora5lhz8a1ctwlds.png"
+        }
+      }
+    },
+    "model": "E",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "MINI MINI ACEMAN (J05) E",
+    "engineCodes": "HC0",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801002",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI ACEMAN (J05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pwjsora5lhz8a1ctwlds.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2025/01",
+    "to": "n/a",
+    "name": "MINI MINI ACEMAN (J05) John Cooper Works",
+    "engineCodes": "n/a",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158428",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI ACEMAN (J05)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pwjsora5lhz8a1ctwlds.png"
+        }
+      }
+    },
+    "model": "SE",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "MINI MINI ACEMAN (J05) SE",
+    "engineCodes": "HC0",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115115",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2015/07",
+    "to": "2024/02",
+    "name": "MINI MINI CLUBMAN (F54) Cooper",
+    "engineCodes": "B36 A15 A, B38 A15 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124246",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2014/12",
+    "to": "2019/07",
+    "name": "MINI MINI CLUBMAN (F54) Cooper D",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_115117",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2015/07",
+    "to": "2024/02",
+    "name": "MINI MINI CLUBMAN (F54) Cooper D",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124237",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S",
+    "engineCodes": "B48 A20 A, B48 A20 F",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142161",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_115116",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124251",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S ALL4",
+    "engineCodes": "B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142162",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S ALL4",
+    "engineCodes": "B46 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_118988",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2016/03",
+    "to": "2024/01",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S ALL4",
+    "engineCodes": "B48 A20 A",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124249",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2015/02",
+    "to": "2019/07",
+    "name": "MINI MINI CLUBMAN (F54) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_117584",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2015/02",
+    "to": "2024/01",
+    "name": "MINI MINI CLUBMAN (F54) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124252",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2015/04",
+    "to": "2019/07",
+    "name": "MINI MINI CLUBMAN (F54) Cooper SD ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_118987",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2016/03",
+    "to": "2024/01",
+    "name": "MINI MINI CLUBMAN (F54) Cooper SD ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_128704",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2014/11",
+    "to": "2018/06",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S JCW",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_128710",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW ALL4",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) Cooper S JCW ALL4",
+    "engineCodes": "B48 A20 A",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123438",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2016/11",
+    "to": "2019/06",
+    "name": "MINI MINI CLUBMAN (F54) John Cooper Works",
+    "engineCodes": "B48 A20 B",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_136257",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "MINI MINI CLUBMAN (F54) John Cooper Works",
+    "engineCodes": "B48 A20 E",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_117581",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2015/11",
+    "to": "2024/01",
+    "name": "MINI MINI CLUBMAN (F54) One",
+    "engineCodes": "B38 A15 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_117583",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (F54)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amjpnd7expeklhmomczk.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2015/11",
+    "to": "2024/01",
+    "name": "MINI MINI CLUBMAN (F54) One D",
+    "engineCodes": "B37 C15 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17256",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23446",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2007/10",
+    "to": "2013/12",
+    "name": "MINI MINI CLUBMAN (R55) Cooper",
+    "engineCodes": "N12 B16 A, N16 B16 A",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33075",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23447",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2007/10",
+    "to": "2010/02",
+    "name": "MINI MINI CLUBMAN (R55) Cooper D",
+    "engineCodes": "9HZ (DV6TED4)",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34919",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9896",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2011/02",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper D",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23444",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2007/10",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper S",
+    "engineCodes": "N14 B16 AB, N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23445",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2007/08",
+    "to": "2010/07",
+    "name": "MINI MINI CLUBMAN (R55) Cooper S",
+    "engineCodes": "N14 B16 A, N14 B16 AB",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33076",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9359",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15059",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/02",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9897",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/02",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_53158",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "Cooper S John Cooper Works",
+    "from": "2008/10",
+    "to": "2010/02",
+    "name": "MINI MINI CLUBMAN (R55) Cooper S John Cooper Works",
+    "engineCodes": "N14 B16 AB",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32012",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2007/11",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) John Cooper Works",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34994",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2009/03",
+    "to": "2010/02",
+    "name": "MINI MINI CLUBMAN (R55) One",
+    "engineCodes": "N12 B14 A",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1397",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33074",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34918",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBMAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knbkyd68hbqdzikwqgpr.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2010/03",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBMAN (R55) One D",
+    "engineCodes": "N47 C16 A",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_58525",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBVAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yiavz7oiupoiw2lk3qph.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2012/12",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBVAN (R55) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_58527",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBVAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yiavz7oiupoiw2lk3qph.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2012/12",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBVAN (R55) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_58526",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI CLUBVAN (R55)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yiavz7oiupoiw2lk3qph.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2012/12",
+    "to": "2014/06",
+    "name": "MINI MINI CLUBVAN (R55) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_117578",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper",
+    "engineCodes": "B36 A15 A, B38 A15 A, B38 A15 F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_117580",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper D",
+    "engineCodes": "B37 C15 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_124267",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_142438",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper S",
+    "engineCodes": "B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_117579",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_124270",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2015/05",
+    "to": "2019/07",
+    "name": "MINI MINI Convertible (F57) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_119009",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2016/03",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_154734",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper SE",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper SE",
+    "engineCodes": "IB1P25B",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128711",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) Cooper S JCW",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118110",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2016/03",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) John Cooper Works",
+    "engineCodes": "B46 A20 B, B48 A20 B",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_119014",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2016/03",
+    "to": "2017/10",
+    "name": "MINI MINI Convertible (F57) One",
+    "engineCodes": "B38 A12 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_129127",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/urbqbprv1a9y5kpllfga.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F57) One",
+    "engineCodes": "B38 A15 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800981",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjkgtnmogs9czyq4s783.png"
+        }
+      }
+    },
+    "model": "Cooper C",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F67) Cooper C",
+    "engineCodes": "B48 A20 P",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800980",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjkgtnmogs9czyq4s783.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F67) Cooper S",
+    "engineCodes": "B48 A20 P",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800982",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (F67)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjkgtnmogs9czyq4s783.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "MINI MINI Convertible (F67) John Cooper Works",
+    "engineCodes": "B48 A20 S",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17817",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R52)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwkvpjksckiyt0xbflsz.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2004/04",
+    "to": "2008/07",
+    "name": "MINI MINI Convertible (R52) Cooper",
+    "engineCodes": "W10 B16 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_21092",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R52)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwkvpjksckiyt0xbflsz.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2004/07",
+    "to": "2007/11",
+    "name": "MINI MINI Convertible (R52) Cooper S",
+    "engineCodes": "W11 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17818",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R52)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwkvpjksckiyt0xbflsz.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2004/07",
+    "to": "2008/07",
+    "name": "MINI MINI Convertible (R52) Cooper S",
+    "engineCodes": "W11 B16 A",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_19303",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R52)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwkvpjksckiyt0xbflsz.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2004/07",
+    "to": "2007/11",
+    "name": "MINI MINI Convertible (R52) John Cooper Works",
+    "engineCodes": "W11 B16 A",
+    "kw": "155",
+    "hp": "210",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17816",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R52)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwkvpjksckiyt0xbflsz.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2004/07",
+    "to": "2007/11",
+    "name": "MINI MINI Convertible (R52) One",
+    "engineCodes": "W10 B16 A",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16125",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2008/12",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) Cooper",
+    "engineCodes": "N12 B16 A, N16 B16 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_31140",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2008/12",
+    "to": "2010/07",
+    "name": "MINI MINI Convertible (R57) Cooper",
+    "engineCodes": "N12 B16 A",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_33078",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/03",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34917",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2009/05",
+    "to": "2013/11",
+    "name": "MINI MINI Convertible (R57) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9898",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2011/02",
+    "to": "2015/05",
+    "name": "MINI MINI Convertible (R57) Cooper D",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_124760",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2007/10",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) Cooper S",
+    "engineCodes": "N14 B16 A, N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_31141",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2008/12",
+    "to": "2010/07",
+    "name": "MINI MINI Convertible (R57) Cooper S",
+    "engineCodes": "N14 B16 A, N14 B16 AB",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_33079",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/02",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_129030",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2008/04",
+    "to": "2010/07",
+    "name": "MINI MINI Convertible (R57) Cooper S",
+    "engineCodes": "N14 B16 A, N14 B16 AB",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3783",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/02",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128490",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/01",
+    "to": "2015/05",
+    "name": "MINI MINI Convertible (R57) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9915",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2009/06",
+    "to": "2015/05",
+    "name": "MINI MINI Convertible (R57) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_32010",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2008/08",
+    "to": "2015/05",
+    "name": "MINI MINI Convertible (R57) John Cooper Works",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_33077",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Convertible (R57)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tuc1sko3cyxhqpoga7mp.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2009/09",
+    "to": "2015/06",
+    "name": "MINI MINI Convertible (R57) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_156379",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COOPER (J01)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e33pt2ekj46k3bwm5tqb.png"
+        }
+      }
+    },
+    "model": "Cooper E",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COOPER (J01) Cooper E",
+    "engineCodes": "HC0",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_156380",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COOPER (J01)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e33pt2ekj46k3bwm5tqb.png"
+        }
+      }
+    },
+    "model": "Cooper SE",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COOPER (J01) Cooper SE",
+    "engineCodes": "HC0",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801001",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COOPER (J01)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e33pt2ekj46k3bwm5tqb.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2025/01",
+    "to": "n/a",
+    "name": "MINI MINI COOPER (J01) John Cooper Works",
+    "engineCodes": "HC0002N0",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123350",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper",
+    "engineCodes": "B36 A15 A, B38 A15 A, B38 A15 F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123356",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper ALL4",
+    "engineCodes": "B38 A15 A, B38 A15 F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123816",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper D",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123362",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper D",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123820",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper D ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123364",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper D ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123815",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_140889",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123357",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123819",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S ALL4",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_140890",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S ALL4",
+    "engineCodes": "B46 A20 A, B48 A20 A, B48 A20 F",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123358",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper S ALL4",
+    "engineCodes": "B46 A20 A, B48 A20 A",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123817",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123369",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SD",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123821",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SD ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123370",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SD ALL4",
+    "engineCodes": "B47 C20 A, B47 C20 B",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_140885",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SE",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SE",
+    "engineCodes": "B38 A15 A, IA1",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_125347",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "Cooper SE ALL4",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) Cooper SE ALL4",
+    "engineCodes": "B38 A15 A, IA1",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_125348",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2017/03",
+    "to": "2019/06",
+    "name": "MINI MINI COUNTRYMAN (F60) John Cooper Works ALL4",
+    "engineCodes": "B48 A20 B",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_136258",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) John Cooper Works ALL4",
+    "engineCodes": "B48 A20 E",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_127861",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) One",
+    "engineCodes": "B38 A15 A",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_127864",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (F60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbijyj8hipnmqq7nzaov.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (F60) One D",
+    "engineCodes": "B37 C15 A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16133",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_105656",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34923",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_108624",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper ALL4",
+    "from": "2012/11",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper ALL4",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_108611",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper ALL4",
+    "from": "2012/11",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34924",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9916",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper D",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34926",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper D ALL4",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9926",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper D ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34925",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_106282",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/07",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7423",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6074",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34927",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_106283",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2014/07",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_124730",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9917",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6443",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper SD ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9918",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2011/03",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) Cooper SD ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_56172",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2012/11",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) John Cooper Works ALL4",
+    "engineCodes": "N18 B16 C",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34921",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "One",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) One",
+    "engineCodes": "N16 B16 A",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_34922",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (R60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/alevxjcjzkp2z37a6m9d.png"
+        }
+      }
+    },
+    "model": "One D",
+    "from": "2010/08",
+    "to": "2016/10",
+    "name": "MINI MINI COUNTRYMAN (R60) One D",
+    "engineCodes": "N47 C16 A",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_156334",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "1.5 C",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) 1.5 C",
+    "engineCodes": "B38 A15 P",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_157704",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "D",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) D",
+    "engineCodes": "B47 C20 B",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel/Electro",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_157705",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "E",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) E",
+    "engineCodes": "HB0",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_156335",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) John Cooper Works ALL4",
+    "engineCodes": "B48 A20 H",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_158296",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) John Cooper Works ALL4",
+    "engineCodes": "B48 A20 H",
+    "kw": "233",
+    "hp": "317",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_157703",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "S ALL4",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) S ALL4",
+    "engineCodes": "B48 A20 P",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_157706",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI COUNTRYMAN (U25)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qtvrkdbgals35wafrbfb.png"
+        }
+      }
+    },
+    "model": "SE ALL4",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MINI MINI COUNTRYMAN (U25) SE ALL4",
+    "engineCodes": "XE2",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17434",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/12",
+    "to": "2015/04",
+    "name": "MINI MINI Coupe (R58) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11693",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2010/12",
+    "to": "2015/04",
+    "name": "MINI MINI Coupe (R58) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17420",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/12",
+    "to": "2015/04",
+    "name": "MINI MINI Coupe (R58) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11698",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2010/12",
+    "to": "2015/04",
+    "name": "MINI MINI Coupe (R58) Cooper S",
+    "engineCodes": "N14 B16 A, N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17453",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2010/12",
+    "to": "2015/05",
+    "name": "MINI MINI Coupe (R58) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11705",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2010/12",
+    "to": "2015/05",
+    "name": "MINI MINI Coupe (R58) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7450",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2010/12",
+    "to": "2015/04",
+    "name": "MINI MINI Coupe (R58) Cooper S JCW",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11701",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Coupe (R58)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulhjuondt29vyueodt5m.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2010/12",
+    "to": "2015/05",
+    "name": "MINI MINI Coupe (R58) John Cooper Works",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58868",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2012/04",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107864",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper ALL4",
+    "from": "2013/07",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper ALL4",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_108618",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper ALL4",
+    "from": "2012/11",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58873",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2012/04",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper D",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115267",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper D",
+    "from": "2012/07",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper D",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58881",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2012/04",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper D ALL4",
+    "engineCodes": "N47 C16 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_53236",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper D ALL4",
+    "from": "2012/03",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper D ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58870",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2012/11",
+    "to": "2016/10",
+    "name": "MINI MINI PACEMAN (R61) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_106284",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2014/07",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_124371",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2012/03",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58872",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2012/03",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_106285",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper S ALL4",
+    "from": "2012/03",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper S ALL4",
+    "engineCodes": "N18 B16 A",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58882",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2012/03",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_124370",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2012/04",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper SD ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58883",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "Cooper SD ALL4",
+    "from": "2012/04",
+    "to": "2016/09",
+    "name": "MINI MINI PACEMAN (R61) Cooper SD ALL4",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58887",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI PACEMAN (R61)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bchr04juwn7hbenkddid.png"
+        }
+      }
+    },
+    "model": "John Cooper Works ALL4",
+    "from": "2013/03",
+    "to": "2016/10",
+    "name": "MINI MINI PACEMAN (R61) John Cooper Works ALL4",
+    "engineCodes": "N18 B16 C",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17492",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15285",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper",
+    "engineCodes": "N16 B16 A",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3952",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15286",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper S",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper S",
+    "engineCodes": "N18 B16 A",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17619",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15288",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper SD",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper SD",
+    "engineCodes": "N47 C20 A",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3775",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "Cooper S JCW",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) Cooper S JCW",
+    "engineCodes": "N18 B16 A",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15287",
+    "manufacturer": {
+      "title": "MINI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI Roadster (R59)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skk8cqhw9rqdylyofrrx.png"
+        }
+      }
+    },
+    "model": "John Cooper Works",
+    "from": "2011/11",
+    "to": "2015/04",
+    "name": "MINI MINI Roadster (R59) John Cooper Works",
+    "engineCodes": "N14 B16 C, N18 B16 C",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  }
+]

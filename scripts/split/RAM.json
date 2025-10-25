@@ -1,0 +1,1290 @@
+[
+  {
+    "code": "CAR_106931",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "3.0 TD 4WD",
+    "from": "2013/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 3.0 TD 4WD",
+    "engineCodes": "EXF",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107670",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2015/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 3.6",
+    "engineCodes": "ERB",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107671",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "3.6 4WD",
+    "from": "2014/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 3.6 4WD",
+    "engineCodes": "ERB",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54507",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 5.7",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106204",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2010/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "291",
+    "hp": "396",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54506",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gcnbx4goe5vorfxlnhjk.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Crew Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_800046",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "3.0 4x4",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 3.0 4x4",
+    "engineCodes": "EFH",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "2993",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_800050",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "3.0 4x4",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 3.0 4x4",
+    "engineCodes": "EFC",
+    "kw": "403",
+    "hp": "548",
+    "ccm": "2993",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700564",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 3.0 CRD",
+    "engineCodes": "n/a",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_140970",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "3.0 D 4x4",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 3.0 D 4x4",
+    "engineCodes": "EXH",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_140998",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "3.6 eTorque mild hybrid 4x4",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 3.6 eTorque mild hybrid 4x4",
+    "engineCodes": "ERG",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134367",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 5.7",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700565",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 5.7 4x4",
+    "engineCodes": "n/a",
+    "kw": "257",
+    "hp": "350",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134369",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 5.7 4x4",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700690",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "5.7 (EZL)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 5.7 (EZL)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5700",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_145125",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "6.2 TRX",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 6.2 TRX",
+    "engineCodes": "ESD",
+    "kw": "523",
+    "hp": "711",
+    "ccm": "6166",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700566",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Crew Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqvavdwlac3e2verp9wp.png"
+        }
+      }
+    },
+    "model": "6.2 V8 SRT",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "RAM 1500 Crew Cab Pickup (DT) 6.2 V8 SRT",
+    "engineCodes": "n/a",
+    "kw": "524",
+    "hp": "713",
+    "ccm": "6166",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106933",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skpw9n2gvmoyed6vfex3.png"
+        }
+      }
+    },
+    "model": "3.0 TD 4WD",
+    "from": "2013/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Extended Cab Pickup (DS) 3.0 TD 4WD",
+    "engineCodes": "EXF",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_140988",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skpw9n2gvmoyed6vfex3.png"
+        }
+      }
+    },
+    "model": "3.6 4WD",
+    "from": "2017/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Extended Cab Pickup (DS) 3.6 4WD",
+    "engineCodes": "ERB",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54497",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skpw9n2gvmoyed6vfex3.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Extended Cab Pickup (DS) 5.7",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106206",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skpw9n2gvmoyed6vfex3.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2010/09",
+    "to": "2012/12",
+    "name": "RAM 1500 Extended Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "291",
+    "hp": "396",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54496",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/skpw9n2gvmoyed6vfex3.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Extended Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700567",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "3.0 CRD",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 3.0 CRD",
+    "engineCodes": "n/a",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_137721",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 5.7",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700568",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 5.7 4x4",
+    "engineCodes": "n/a",
+    "kw": "257",
+    "hp": "350",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_137722",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "5.7 4x4",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 5.7 4x4",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700691",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "5,7 (EZL)",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 5,7 (EZL)",
+    "engineCodes": "EZL",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5700",
+    "liters": "5.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700569",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Extended Cab Pickup (DT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/usglubckfmjj8gyqhcz1.png"
+        }
+      }
+    },
+    "model": "6.2 V8 SRT",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "RAM 1500 Extended Cab Pickup (DT) 6.2 V8 SRT",
+    "engineCodes": "n/a",
+    "kw": "524",
+    "hp": "713",
+    "ccm": "6166",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106929",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "3.0 TD 4WD",
+    "from": "2013/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 3.0 TD 4WD",
+    "engineCodes": "EXF",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_107672",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2013/01",
+    "to": "2018/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 3.6",
+    "engineCodes": "ERB",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_113226",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "3.6 4WD",
+    "from": "2013/01",
+    "to": "2018/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 3.6 4WD",
+    "engineCodes": "ERB",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_105960",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 5.7",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106202",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2010/09",
+    "to": "2012/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "291",
+    "hp": "396",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_105961",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "1500",
+    "series": {
+      "title": "1500 Standard Cab Pickup (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/feea8guqsib7sqkxhe2i.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2012/09",
+    "to": "2018/12",
+    "name": "RAM 1500 Standard Cab Pickup (DS) 5.7 4WD",
+    "engineCodes": "EZH",
+    "kw": "295",
+    "hp": "401",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54615",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ly0gfnvyszdyfoand5yz.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "RAM 2500 Crew Cab Pickup (DJ) 5.7",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54616",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ly0gfnvyszdyfoand5yz.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2010/09",
+    "to": "2018/12",
+    "name": "RAM 2500 Crew Cab Pickup (DJ) 5.7 4WD",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106939",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ly0gfnvyszdyfoand5yz.png"
+        }
+      }
+    },
+    "model": "6.4 4WD",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "RAM 2500 Crew Cab Pickup (DJ) 6.4 4WD",
+    "engineCodes": "ESA, ESB",
+    "kw": "306",
+    "hp": "416",
+    "ccm": "6424",
+    "liters": "6.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_118797",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ly0gfnvyszdyfoand5yz.png"
+        }
+      }
+    },
+    "model": "6.7 D 4WD",
+    "from": "2015/11",
+    "to": "2021/05",
+    "name": "RAM 2500 Crew Cab Pickup (DJ) 6.7 D 4WD",
+    "engineCodes": "ETJ",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "6690",
+    "liters": "6.7",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59532",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ly0gfnvyszdyfoand5yz.png"
+        }
+      }
+    },
+    "model": "6.7 D 4WD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "RAM 2500 Crew Cab Pickup (DJ) 6.7 D 4WD",
+    "engineCodes": "ETJ, ETK, ETL",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "6690",
+    "liters": "6.7",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54619",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Extended Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4d6psku0qp6vjtyxdv1.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2010/09",
+    "to": "2018/12",
+    "name": "RAM 2500 Extended Crew Cab Pickup (DJ) 5.7",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54620",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Extended Crew Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4d6psku0qp6vjtyxdv1.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2010/09",
+    "to": "2018/12",
+    "name": "RAM 2500 Extended Crew Cab Pickup (DJ) 5.7 4WD",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_52373",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Standard Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vveyexcthix5xeywopmn.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "2009/09",
+    "to": "2018/12",
+    "name": "RAM 2500 Standard Cab Pickup (DJ) 5.7",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_54621",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "2500",
+    "series": {
+      "title": "2500 Standard Cab Pickup (DJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vveyexcthix5xeywopmn.png"
+        }
+      }
+    },
+    "model": "5.7 4WD",
+    "from": "2009/09",
+    "to": "2018/12",
+    "name": "RAM 2500 Standard Cab Pickup (DJ) 5.7 4WD",
+    "engineCodes": "EZC",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "5654",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59522",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "3500",
+    "series": {
+      "title": "3500 Crew Cab Pickup (D2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ibmomvqwq4jxfekrejmv.png"
+        }
+      }
+    },
+    "model": "6.7 D 4WD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "RAM 3500 Crew Cab Pickup (D2) 6.7 D 4WD",
+    "engineCodes": "ETJ, ETK, ETL, ETM",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "6690",
+    "liters": "6.7",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59538",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "3500",
+    "series": {
+      "title": "3500 Extended Crew Cab Pickup (D2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ik1jemiucob7mv1btoki.png"
+        }
+      }
+    },
+    "model": "6.7 D 4WD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "RAM 3500 Extended Crew Cab Pickup (D2) 6.7 D 4WD",
+    "engineCodes": "ETJ, ETK, ETL",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "6690",
+    "liters": "6.7",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59508",
+    "manufacturer": {
+      "title": "RAM"
+    },
+    "family": "3500",
+    "series": {
+      "title": "3500 Standard Cab Pickup (D2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ssje9anfoxf0lcd97dye.png"
+        }
+      }
+    },
+    "model": "6.7 D 4WD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "RAM 3500 Standard Cab Pickup (D2) 6.7 D 4WD",
+    "engineCodes": "ETJ, ETK, ETL",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "6690",
+    "liters": "6.7",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  }
+]

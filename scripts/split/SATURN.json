@@ -1,0 +1,142 @@
+[
+  {
+    "code": "CAR_48708",
+    "manufacturer": {
+      "title": "SATURN"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ybkymfdhbxqtijhrldlw.png"
+        }
+      }
+    },
+    "model": "1.9",
+    "from": "1990/09",
+    "to": "1996/12",
+    "name": "SATURN SC Coupe 1.9",
+    "engineCodes": "LL0",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1901",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_700536",
+    "manufacturer": {
+      "title": "SATURN"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dh0whnzohbyivx4uc44b.png"
+        }
+      }
+    },
+    "model": "1.9",
+    "from": "1997/08",
+    "to": "2002/08",
+    "name": "SATURN SC Coupe 1.9",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1900",
+    "liters": "1.9",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_48719",
+    "manufacturer": {
+      "title": "SATURN"
+    },
+    "family": "SL",
+    "series": {
+      "title": "SL Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlstwooh7uznsxf80ygh.png"
+        }
+      }
+    },
+    "model": "1.9",
+    "from": "1990/09",
+    "to": "1996/12",
+    "name": "SATURN SL Saloon 1.9",
+    "engineCodes": "LL0",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1901",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700537",
+    "manufacturer": {
+      "title": "SATURN"
+    },
+    "family": "SL",
+    "series": {
+      "title": "SL Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oyro7vim6taalora7l91.png"
+        }
+      }
+    },
+    "model": "1.9",
+    "from": "1997/09",
+    "to": "2002/08",
+    "name": "SATURN SL Saloon 1.9",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1900",
+    "liters": "1.9",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_54485",
+    "manufacturer": {
+      "title": "SATURN"
+    },
+    "family": "VUE",
+    "series": {
+      "title": "VUE SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9h3rhougzfnadv10xub.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2008/09",
+    "to": "2009/12",
+    "name": "SATURN VUE SUV 3.5",
+    "engineCodes": "LZ4",
+    "kw": "166",
+    "hp": "226",
+    "ccm": "3510",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

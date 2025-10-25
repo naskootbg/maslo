@@ -1,0 +1,1066 @@
+[
+  {
+    "code": "CAR_9919",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "125P",
+    "series": {
+      "title": "125P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jtvghssvvsy0dxkibk13.png"
+        }
+      }
+    },
+    "model": "1.3 1300",
+    "from": "1967/10",
+    "to": "1992/08",
+    "name": "FSO 125P 1.3 1300",
+    "engineCodes": "116 C 076",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9920",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "125P",
+    "series": {
+      "title": "125P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jtvghssvvsy0dxkibk13.png"
+        }
+      }
+    },
+    "model": "1.5 1500",
+    "from": "1967/10",
+    "to": "1992/08",
+    "name": "FSO 125P 1.5 1500",
+    "engineCodes": "115 C 076",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9921",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "125P",
+    "series": {
+      "title": "125P Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xd92tw3gedwxaqpilfmq.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1967/10",
+    "to": "1992/08",
+    "name": "FSO 125P Estate 1.3",
+    "engineCodes": "116 C 076",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9924",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "125P",
+    "series": {
+      "title": "125P Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xd92tw3gedwxaqpilfmq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1967/10",
+    "to": "1992/08",
+    "name": "FSO 125P Estate 1.5",
+    "engineCodes": "115 C 076",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_108197",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "125P",
+    "series": {
+      "title": "125P Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ue2xd7qiehkh7mt67eip.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1975/06",
+    "to": "1989/12",
+    "name": "FSO 125P Pickup 1.5",
+    "engineCodes": "115 C 076",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_12919",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "126P",
+    "series": {
+      "title": "126P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpeqb2rcw0wonzsk2hm.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1972/09",
+    "to": "1977/07",
+    "name": "FSO 126P 0.6",
+    "engineCodes": "126A0000",
+    "kw": "17",
+    "hp": "23",
+    "ccm": "594",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9922",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "126P",
+    "series": {
+      "title": "126P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpeqb2rcw0wonzsk2hm.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1977/07",
+    "to": "1991/12",
+    "name": "FSO 126P 0.6",
+    "engineCodes": "126 A1.048",
+    "kw": "22",
+    "hp": "30",
+    "ccm": "652",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17744",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "126P",
+    "series": {
+      "title": "126P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpeqb2rcw0wonzsk2hm.png"
+        }
+      }
+    },
+    "model": "650",
+    "from": "1981/07",
+    "to": "2000/09",
+    "name": "FSO 126P 650",
+    "engineCodes": "126 A1.048",
+    "kw": "18",
+    "hp": "24",
+    "ccm": "652",
+    "liters": "0.65",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9925",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "127P",
+    "series": {
+      "title": "127P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqocucm42ngv4f0ocgrq.png"
+        }
+      }
+    },
+    "model": "0.9",
+    "from": "1969/10",
+    "to": "1976/10",
+    "name": "FSO 127P 0.9",
+    "engineCodes": "100 GL.000",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9923",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "132P",
+    "series": {
+      "title": "132P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/saq8s7cwgt1pmxi80rcb.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1974/01",
+    "to": "1978/09",
+    "name": "FSO 132P 1.6",
+    "engineCodes": "132 AB.0A.0",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1592",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9927",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "132P",
+    "series": {
+      "title": "132P",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/saq8s7cwgt1pmxi80rcb.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1975/07",
+    "to": "1978/09",
+    "name": "FSO 132P 1.8",
+    "engineCodes": "132 A1.000",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33617",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xv95htkfxkjsqv7z9jp0.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Hatchback 1.4",
+    "engineCodes": "A13SM",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1349",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33618",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xv95htkfxkjsqv7z9jp0.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Hatchback 1.5",
+    "engineCodes": "A15SM",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33619",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xv95htkfxkjsqv7z9jp0.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Hatchback 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33614",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkll6p5iuchs4id8tbmz.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Saloon 1.4",
+    "engineCodes": "A13SM",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1349",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33615",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkll6p5iuchs4id8tbmz.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Saloon 1.5",
+    "engineCodes": "A15SM",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33616",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "LANOS",
+    "series": {
+      "title": "LANOS Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkll6p5iuchs4id8tbmz.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "2004/05",
+    "to": "2008/10",
+    "name": "FSO LANOS Saloon 1.6 16V",
+    "engineCodes": "A16DMS",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_138781",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "MATIZ",
+    "series": {
+      "title": "MATIZ",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cvlvbrtjgk1xs0ecnsip.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "2000/06",
+    "to": "2005/04",
+    "name": "FSO MATIZ 0.8",
+    "engineCodes": "F8CV",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "796",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_138782",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "MATIZ",
+    "series": {
+      "title": "MATIZ",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cvlvbrtjgk1xs0ecnsip.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2000/06",
+    "to": "2005/04",
+    "name": "FSO MATIZ 1.0",
+    "engineCodes": "B10S",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "995",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123124",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oyvxqrymqhij37yuazr5.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1983/07",
+    "to": "1988/07",
+    "name": "FSO POLONEZ Estate 1.5",
+    "engineCodes": "115 C.074",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123125",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oyvxqrymqhij37yuazr5.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1988/08",
+    "to": "1995/10",
+    "name": "FSO POLONEZ Estate 1.6",
+    "engineCodes": "116C070",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123126",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oyvxqrymqhij37yuazr5.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1985/04",
+    "to": "1995/10",
+    "name": "FSO POLONEZ Estate 1.9 D",
+    "engineCodes": "XUD9",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_12920",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hipypbcentv9ymcjpong.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1978/01",
+    "to": "1980/12",
+    "name": "FSO POLONEZ I 1.3",
+    "engineCodes": "116 C 076",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9929",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hipypbcentv9ymcjpong.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1977/10",
+    "to": "1988/08",
+    "name": "FSO POLONEZ I 1.5",
+    "engineCodes": "AA",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12921",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hipypbcentv9ymcjpong.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1978/01",
+    "to": "1988/08",
+    "name": "FSO POLONEZ I 1.5",
+    "engineCodes": "115 C.074",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12922",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hipypbcentv9ymcjpong.png"
+        }
+      }
+    },
+    "model": "1.5 Turbo",
+    "from": "1978/01",
+    "to": "1991/12",
+    "name": "FSO POLONEZ I 1.5 Turbo",
+    "engineCodes": "115 C 082",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9935",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hipypbcentv9ymcjpong.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1986/08",
+    "to": "1988/08",
+    "name": "FSO POLONEZ I 1.6",
+    "engineCodes": "CB",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9936",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a4azdhagj8ptxtixlmzr.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1988/08",
+    "to": "1992/08",
+    "name": "FSO POLONEZ II 1.5",
+    "engineCodes": "AA",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9932",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a4azdhagj8ptxtixlmzr.png"
+        }
+      }
+    },
+    "model": "1.5 i",
+    "from": "1988/08",
+    "to": "1992/08",
+    "name": "FSO POLONEZ II 1.5 i",
+    "engineCodes": "115 C.074",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9937",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a4azdhagj8ptxtixlmzr.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1988/08",
+    "to": "1992/08",
+    "name": "FSO POLONEZ II 1.6",
+    "engineCodes": "CB",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9933",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a4azdhagj8ptxtixlmzr.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1988/08",
+    "to": "1992/08",
+    "name": "FSO POLONEZ II 1.9 D",
+    "engineCodes": "XUD 9A",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9959",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qbbyxkrj5am0nt6xs8kk.png"
+        }
+      }
+    },
+    "model": "1.4 i 16V",
+    "from": "1992/09",
+    "to": "2002/03",
+    "name": "FSO POLONEZ III 1.4 i 16V",
+    "engineCodes": "Rover K16 DOHC",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1398",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100701",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qbbyxkrj5am0nt6xs8kk.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1994/05",
+    "to": "1997/12",
+    "name": "FSO POLONEZ III 1.5",
+    "engineCodes": "AA",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9960",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qbbyxkrj5am0nt6xs8kk.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1992/09",
+    "to": "2002/03",
+    "name": "FSO POLONEZ III 1.6 i",
+    "engineCodes": "147CK46",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9939",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qbbyxkrj5am0nt6xs8kk.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "1992/09",
+    "to": "2002/03",
+    "name": "FSO POLONEZ III 1.9 D",
+    "engineCodes": "XUD 9A",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123120",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k8mrydnmjezxhagiqzam.png"
+        }
+      }
+    },
+    "model": "1.4 i 16V",
+    "from": "1992/09",
+    "to": "2002/03",
+    "name": "FSO POLONEZ III Saloon 1.4 i 16V",
+    "engineCodes": "EL14K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1398",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117500",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k8mrydnmjezxhagiqzam.png"
+        }
+      }
+    },
+    "model": "1.4 MPi",
+    "from": "1995/10",
+    "to": "1998/10",
+    "name": "FSO POLONEZ III Saloon 1.4 MPi",
+    "engineCodes": "14K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9940",
+    "manufacturer": {
+      "title": "FSO"
+    },
+    "family": "POLONEZ",
+    "series": {
+      "title": "POLONEZ III Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k8mrydnmjezxhagiqzam.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1992/09",
+    "to": "2002/03",
+    "name": "FSO POLONEZ III Saloon 1.6 i",
+    "engineCodes": "147CK46",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

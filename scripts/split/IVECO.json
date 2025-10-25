@@ -1,0 +1,170 @@
+[
+  {
+    "code": "CAR_30760",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kglg7wcsdzz7jrva6eib.png"
+        }
+      }
+    },
+    "model": "3.0 HPI",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Pickup 3.0 HPI",
+    "engineCodes": "F1CE0481F",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30761",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kglg7wcsdzz7jrva6eib.png"
+        }
+      }
+    },
+    "model": "3.0 HPT",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Pickup 3.0 HPT",
+    "engineCodes": "F1CE0481H",
+    "kw": "130",
+    "hp": "176",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30758",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Single Cab",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iataoeus5hcf2ufnli2h.png"
+        }
+      }
+    },
+    "model": "3.0 HPI",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Single Cab 3.0 HPI",
+    "engineCodes": "F1CE0481F",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_30759",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Single Cab",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iataoeus5hcf2ufnli2h.png"
+        }
+      }
+    },
+    "model": "3.0 HPT",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Single Cab 3.0 HPT",
+    "engineCodes": "F1CE0481H",
+    "kw": "130",
+    "hp": "176",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_30756",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vhkbmfmhcj8tjzukwutv.png"
+        }
+      }
+    },
+    "model": "3.0 HPI",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Station Wagon 3.0 HPI",
+    "engineCodes": "F1CE0481F",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30757",
+    "manufacturer": {
+      "title": "IVECO"
+    },
+    "family": "MASSIF",
+    "series": {
+      "title": "MASSIF Station Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vhkbmfmhcj8tjzukwutv.png"
+        }
+      }
+    },
+    "model": "3.0 HPT",
+    "from": "2008/10",
+    "to": "2011/02",
+    "name": "IVECO MASSIF Station Wagon 3.0 HPT",
+    "engineCodes": "F1CE0481H",
+    "kw": "130",
+    "hp": "176",
+    "ccm": "2998",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  }
+]

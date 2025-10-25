@@ -1,0 +1,898 @@
+[
+  {
+    "code": "CAR_117879",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "2206",
+    "series": {
+      "title": "2206",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vdhetficjqvwza4qgfpm.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2006/01",
+    "to": "n/a",
+    "name": "UAZ 2206 2.4 4x4",
+    "engineCodes": "UMZ-4178",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_117878",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "2206",
+    "series": {
+      "title": "2206",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vdhetficjqvwza4qgfpm.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2006/01",
+    "to": "n/a",
+    "name": "UAZ 2206 2.4 4x4",
+    "engineCodes": "UMZ 4178.10",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_13419",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "31512",
+    "series": {
+      "title": "31512 Open Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzsa9nf0ldebiwg8zb2o.png"
+        }
+      }
+    },
+    "model": "2.1 D",
+    "from": "1998/01",
+    "to": "2002/02",
+    "name": "UAZ 31512 Open Off-Road Vehicle 2.1 D",
+    "engineCodes": "XUD11 A",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "2138",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_13422",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "31512",
+    "series": {
+      "title": "31512 Open Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzsa9nf0ldebiwg8zb2o.png"
+        }
+      }
+    },
+    "model": "4.3 V6",
+    "from": "1997/07",
+    "to": "2000/02",
+    "name": "UAZ 31512 Open Off-Road Vehicle 4.3 V6",
+    "engineCodes": "UMZ-417811",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "4299",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_132996",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "3160",
+    "series": {
+      "title": "3160 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fyqo35tapyjsoht20e7u.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2000/02",
+    "to": "2007/12",
+    "name": "UAZ 3160 Closed Off-Road Vehicle 2.4",
+    "engineCodes": "4CT90",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "2417",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_13423",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "3160",
+    "series": {
+      "title": "3160 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fyqo35tapyjsoht20e7u.png"
+        }
+      }
+    },
+    "model": "2.4 i",
+    "from": "1994/01",
+    "to": "2003/12",
+    "name": "UAZ 3160 Closed Off-Road Vehicle 2.4 i",
+    "engineCodes": "UMZ 4178.10",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_13424",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "3160",
+    "series": {
+      "title": "3160 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fyqo35tapyjsoht20e7u.png"
+        }
+      }
+    },
+    "model": "2.4 TD",
+    "from": "1994/01",
+    "to": "2003/12",
+    "name": "UAZ 3160 Closed Off-Road Vehicle 2.4 TD",
+    "engineCodes": "HP 492 HT",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "2393",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_13425",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "3160",
+    "series": {
+      "title": "3160 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fyqo35tapyjsoht20e7u.png"
+        }
+      }
+    },
+    "model": "2.9",
+    "from": "1994/01",
+    "to": "2003/12",
+    "name": "UAZ 3160 Closed Off-Road Vehicle 2.9",
+    "engineCodes": "UMZ- 4218",
+    "kw": "76",
+    "hp": "104",
+    "ccm": "2890",
+    "liters": "2.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_13426",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "3160",
+    "series": {
+      "title": "3160 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fyqo35tapyjsoht20e7u.png"
+        }
+      }
+    },
+    "model": "2.9 i",
+    "from": "1994/01",
+    "to": "2003/12",
+    "name": "UAZ 3160 Closed Off-Road Vehicle 2.9 i",
+    "engineCodes": "UMZ- 421310",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2890",
+    "liters": "2.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10128",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "452",
+    "series": {
+      "title": "452 Bus (2206_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gsn90tva3tpqoz1wdrfe.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1966/08",
+    "to": "2011/11",
+    "name": "UAZ 452 Bus (2206_) 2.4",
+    "engineCodes": "UMZ 451M",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "2445",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_127310",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "452",
+    "series": {
+      "title": "452 Van (3741_, 3962_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cdnxmbeki6rskcpctudy.png"
+        }
+      }
+    },
+    "model": "2.7 4x4",
+    "from": "1996/10",
+    "to": "2001/03",
+    "name": "UAZ 452 Van (3741_, 3962_) 2.7 4x4",
+    "engineCodes": "409210",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_10126",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "469",
+    "series": {
+      "title": "469 / 469 B",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1kqvpbsasi9ctge5wsc.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1972/12",
+    "to": "1984/08",
+    "name": "UAZ 469 / 469 B 2.4",
+    "engineCodes": "UMZ 451M",
+    "kw": "52",
+    "hp": "72",
+    "ccm": "2445",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10127",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "469",
+    "series": {
+      "title": "469 / 469 B",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1kqvpbsasi9ctge5wsc.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1984/09",
+    "to": "1993/09",
+    "name": "UAZ 469 / 469 B 2.4",
+    "engineCodes": "ZMZ- 402110",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "2445",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_150703",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "CARGO",
+    "series": {
+      "title": "CARGO (23602)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x1ahxoote8uytybaz7r7.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "2016/10",
+    "to": "2017/12",
+    "name": "UAZ CARGO (23602) 2.2",
+    "engineCodes": "ZMZ-51432",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "2235",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_150701",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "CARGO",
+    "series": {
+      "title": "CARGO (23602)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x1ahxoote8uytybaz7r7.png"
+        }
+      }
+    },
+    "model": "2.6",
+    "from": "2011/02",
+    "to": "2017/12",
+    "name": "UAZ CARGO (23602) 2.6",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_10136",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "CARGO",
+    "series": {
+      "title": "CARGO (23602)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x1ahxoote8uytybaz7r7.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2008/11",
+    "to": "2017/09",
+    "name": "UAZ CARGO (23602) 2.7",
+    "engineCodes": "ZMZ-409.10, ZMZ-40904",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_150702",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "CARGO",
+    "series": {
+      "title": "CARGO (23602)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x1ahxoote8uytybaz7r7.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2016/10",
+    "to": "2017/12",
+    "name": "UAZ CARGO (23602) 2.7",
+    "engineCodes": "ZMZ-40906",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_150700",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "CARGO",
+    "series": {
+      "title": "CARGO (23602)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x1ahxoote8uytybaz7r7.png"
+        }
+      }
+    },
+    "model": "2.7 LPG",
+    "from": "2011/02",
+    "to": "2017/09",
+    "name": "UAZ CARGO (23602) 2.7 LPG",
+    "engineCodes": "ZMZ-40904",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_10138",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffbybc0fndoewul1dkbu.png"
+        }
+      }
+    },
+    "model": "2.2 D",
+    "from": "2007/01",
+    "to": "2013/12",
+    "name": "UAZ HUNTER (31519_) 2.2 D",
+    "engineCodes": "YA3151",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "2235",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_113937",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffbybc0fndoewul1dkbu.png"
+        }
+      }
+    },
+    "model": "2.2 D 4x4 (31519)",
+    "from": "2006/04",
+    "to": "2009/07",
+    "name": "UAZ HUNTER (31519_) 2.2 D 4x4 (31519)",
+    "engineCodes": "ZMZ-5143.10",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2235",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133238",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffbybc0fndoewul1dkbu.png"
+        }
+      }
+    },
+    "model": "2.6 D",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ HUNTER (31519_) 2.6 D",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10137",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffbybc0fndoewul1dkbu.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2004/07",
+    "to": "n/a",
+    "name": "UAZ HUNTER (31519_) 2.7",
+    "engineCodes": "ZMZ-409.10, ZMZ-40904, ZMZ-40905",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133240",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ffbybc0fndoewul1dkbu.png"
+        }
+      }
+    },
+    "model": "2.7 LPG",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ HUNTER (31519_) 2.7 LPG",
+    "engineCodes": "ZMZ-40904",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133209",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER Open Off-Road Vehicle (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yw3o5vz7ktvfmbmrha5x.png"
+        }
+      }
+    },
+    "model": "2.6 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ HUNTER Open Off-Road Vehicle (31519_) 2.6 4x4",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133214",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "HUNTER",
+    "series": {
+      "title": "HUNTER Open Off-Road Vehicle (31519_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yw3o5vz7ktvfmbmrha5x.png"
+        }
+      }
+    },
+    "model": "2.7 LPG 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ HUNTER Open Off-Road Vehicle (31519_) 2.7 LPG 4x4",
+    "engineCodes": "ZMZ-40904",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10134",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bdtg6birfr8p5rzwwpag.png"
+        }
+      }
+    },
+    "model": "2.3 D",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "UAZ PATRIOT 2.3 D",
+    "engineCodes": "F1AE0481A",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2286",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133236",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bdtg6birfr8p5rzwwpag.png"
+        }
+      }
+    },
+    "model": "2.6 D",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ PATRIOT 2.6 D",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10135",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bdtg6birfr8p5rzwwpag.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2004/07",
+    "to": "n/a",
+    "name": "UAZ PATRIOT 2.7",
+    "engineCodes": "ZMZ- 409210",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10133",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PATRIOT",
+    "series": {
+      "title": "PATRIOT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bdtg6birfr8p5rzwwpag.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2004/07",
+    "to": "n/a",
+    "name": "UAZ PATRIOT 2.7",
+    "engineCodes": "ZMZ-409.10",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133235",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y0obhinqkbkvppd9vbjl.png"
+        }
+      }
+    },
+    "model": "2.6 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ PICKUP 2.6 4x4",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_133232",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y0obhinqkbkvppd9vbjl.png"
+        }
+      }
+    },
+    "model": "2.7 LPG 4x4",
+    "from": "2011/02",
+    "to": "n/a",
+    "name": "UAZ PICKUP 2.7 LPG 4x4",
+    "engineCodes": "ZMZ-40904",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2693",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_13427",
+    "manufacturer": {
+      "title": "UAZ"
+    },
+    "family": "SIMBIR",
+    "series": {
+      "title": "SIMBIR (3162) Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/itvjkvf1g0fz2logaorr.png"
+        }
+      }
+    },
+    "model": "2.9 i",
+    "from": "1997/01",
+    "to": "n/a",
+    "name": "UAZ SIMBIR (3162) Closed Off-Road Vehicle 2.9 i",
+    "engineCodes": "UMZ- 421310",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2890",
+    "liters": "2.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  }
+]

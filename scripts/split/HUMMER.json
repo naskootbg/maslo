@@ -1,0 +1,590 @@
+[
+  {
+    "code": "CAR_44427",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "H1",
+    "series": {
+      "title": "H1 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.5 D 4WD",
+    "from": "2001/09",
+    "to": "2003/12",
+    "name": "HUMMER H1 Closed Off-Road Vehicle 6.5 D 4WD",
+    "engineCodes": "TZA",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "6473",
+    "liters": "6.5",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_44431",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "H2",
+    "series": {
+      "title": "H2 Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2003/09",
+    "to": "2004/12",
+    "name": "HUMMER H2 Closed Off-Road Vehicle 6.0 AWD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "236",
+    "hp": "321",
+    "ccm": "5965",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12749",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uxtnm4mt1p1ie27szwd8.png"
+        }
+      }
+    },
+    "model": "6.5 D",
+    "from": "1992/01",
+    "to": "1997/09",
+    "name": "HUMMER HUMMER H1 6.5 D",
+    "engineCodes": "AZA",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "6473",
+    "liters": "6.5",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12750",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uxtnm4mt1p1ie27szwd8.png"
+        }
+      }
+    },
+    "model": "6.5 Turbo D",
+    "from": "1992/01",
+    "to": "2004/12",
+    "name": "HUMMER HUMMER H1 6.5 Turbo D",
+    "engineCodes": "TZA",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "6473",
+    "liters": "6.5",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_25089",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2002/09",
+    "to": "2004/09",
+    "name": "HUMMER HUMMER H2 6.0 AWD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "232",
+    "hp": "315",
+    "ccm": "5964",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_31649",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2004/10",
+    "to": "2009/12",
+    "name": "HUMMER HUMMER H2 6.0 AWD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "242",
+    "hp": "329",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18257",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.2 AWD",
+    "from": "2004/10",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H2 6.2 AWD",
+    "engineCodes": "L92",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18443",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.2 FLEX AWD",
+    "from": "2008/09",
+    "to": "2009/12",
+    "name": "HUMMER HUMMER H2 6.2 FLEX AWD",
+    "engineCodes": "L9H",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700346",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.2 V8 vin8 378CID [L92] FLEX OHV",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H2 6.2 V8 vin8 378CID [L92] FLEX OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6199",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700345",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/md5vuairnnyqtzztouvw.png"
+        }
+      }
+    },
+    "model": "6.2 V8 vin8 378CID [L92] OHV",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H2 6.2 V8 vin8 378CID [L92] OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6199",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_18809",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2  SUT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eq2nrcvttkgaeyy6arzi.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2004/09",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H2  SUT 6.0 AWD",
+    "engineCodes": "LQ4(364CUV8)",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_18255",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2  SUT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eq2nrcvttkgaeyy6arzi.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2007/09",
+    "to": "2008/12",
+    "name": "HUMMER HUMMER H2  SUT 6.0 AWD",
+    "engineCodes": "LQ4",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_120505",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H2  SUT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eq2nrcvttkgaeyy6arzi.png"
+        }
+      }
+    },
+    "model": "6.2 Flexfuel AWD",
+    "from": "2008/09",
+    "to": "2009/12",
+    "name": "HUMMER HUMMER H2  SUT 6.2 Flexfuel AWD",
+    "engineCodes": "L92",
+    "kw": "293",
+    "hp": "398",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_18977",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ueyzqz26vsjexayp75lu.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2005/04",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H3 3.5",
+    "engineCodes": "L52",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3460",
+    "liters": "3.5",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_28398",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ueyzqz26vsjexayp75lu.png"
+        }
+      }
+    },
+    "model": "3.7 4WD",
+    "from": "2006/09",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H3 3.7 4WD",
+    "engineCodes": "LLR",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3653",
+    "liters": "3.7",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_25435",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ueyzqz26vsjexayp75lu.png"
+        }
+      }
+    },
+    "model": "3.7 4WD",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H3 3.7 4WD",
+    "engineCodes": "LLR",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3653",
+    "liters": "3.7",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_51049",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ueyzqz26vsjexayp75lu.png"
+        }
+      }
+    },
+    "model": "5.3 Flexfuel 4WD",
+    "from": "2009/09",
+    "to": "2010/12",
+    "name": "HUMMER HUMMER H3 5.3 Flexfuel 4WD",
+    "engineCodes": "LH9",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30391",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ueyzqz26vsjexayp75lu.png"
+        }
+      }
+    },
+    "model": "5.3 V8 AWD",
+    "from": "2008/10",
+    "to": "n/a",
+    "name": "HUMMER HUMMER H3 5.3 V8 AWD",
+    "engineCodes": "LH8(325CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5327",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_53710",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bnhu78dymyduclf728sv.png"
+        }
+      }
+    },
+    "model": "3.7 4WD",
+    "from": "2008/10",
+    "to": "2010/12",
+    "name": "HUMMER HUMMER H3T 3.7 4WD",
+    "engineCodes": "LLR",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3653",
+    "liters": "3.7",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_53712",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bnhu78dymyduclf728sv.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2008/10",
+    "to": "2009/12",
+    "name": "HUMMER HUMMER H3T 5.3 4WD",
+    "engineCodes": "LH8(325CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5327",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_28754",
+    "manufacturer": {
+      "title": "HUMMER"
+    },
+    "family": "HUMMER",
+    "series": {
+      "title": "HUMMER H3T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bnhu78dymyduclf728sv.png"
+        }
+      }
+    },
+    "model": "5.3 V8",
+    "from": "2008/10",
+    "to": "2010/12",
+    "name": "HUMMER HUMMER H3T 5.3 V8",
+    "engineCodes": "LH8(325CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5327",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  }
+]

@@ -1,0 +1,1010 @@
+[
+  {
+    "code": "CAR_32406",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "10",
+    "series": {
+      "title": "10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zj9kbnhcag9rsjr5fq1s.png"
+        }
+      }
+    },
+    "model": "1.2 60",
+    "from": "2005/10",
+    "to": "n/a",
+    "name": "ZASTAVA 10 1.2 60",
+    "engineCodes": "188 A4.000",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125106",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "10",
+    "series": {
+      "title": "10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zj9kbnhcag9rsjr5fq1s.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "2005/10",
+    "to": "n/a",
+    "name": "ZASTAVA 10 1.9 D",
+    "engineCodes": "188A3000",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8511",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "101",
+    "series": {
+      "title": "101",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wrbemovs0tlchcmmvpnr.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1975/12",
+    "to": "1980/01",
+    "name": "ZASTAVA 101 1.1",
+    "engineCodes": "128 A.000",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8507",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "101",
+    "series": {
+      "title": "101",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wrbemovs0tlchcmmvpnr.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1973/06",
+    "to": "1990/01",
+    "name": "ZASTAVA 101 1.1",
+    "engineCodes": "128 A.000",
+    "kw": "40",
+    "hp": "55",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3066",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "101",
+    "series": {
+      "title": "101",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wrbemovs0tlchcmmvpnr.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1975/05",
+    "to": "1993/12",
+    "name": "ZASTAVA 101 1.1",
+    "engineCodes": "128 A.064",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8512",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "101",
+    "series": {
+      "title": "101",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wrbemovs0tlchcmmvpnr.png"
+        }
+      }
+    },
+    "model": "1.1 Super",
+    "from": "1979/07",
+    "to": "1981/09",
+    "name": "ZASTAVA 101 1.1 Super",
+    "engineCodes": "128 AC5.000",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14249",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "101",
+    "series": {
+      "title": "101",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wrbemovs0tlchcmmvpnr.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1981/10",
+    "to": "1993/12",
+    "name": "ZASTAVA 101 1.3",
+    "engineCodes": "128 AR.000",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1290",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6137",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "750",
+    "series": {
+      "title": "750",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yf3ej5rn8kfnknthwxnu.png"
+        }
+      }
+    },
+    "model": "850",
+    "from": "1980/03",
+    "to": "1985/11",
+    "name": "ZASTAVA 750 850",
+    "engineCodes": "126G100",
+    "kw": "26",
+    "hp": "35",
+    "ccm": "843",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_50852",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "KORAL",
+    "series": {
+      "title": "KORAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zzh7jsenq46wznu4bzcf.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2002/10",
+    "to": "2008/11",
+    "name": "ZASTAVA KORAL 1.1",
+    "engineCodes": "128 A.064",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_50850",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "KORAL",
+    "series": {
+      "title": "KORAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zzh7jsenq46wznu4bzcf.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2002/10",
+    "to": "2008/11",
+    "name": "ZASTAVA KORAL 1.1",
+    "engineCodes": "TU1JP",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1124",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125114",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Bus 2.5 D",
+    "engineCodes": "814061",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125116",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Bus 2.5 D",
+    "engineCodes": "814021",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125111",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Bus 2.5 D",
+    "engineCodes": "814067F",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125112",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Bus 2.5 D",
+    "engineCodes": "814067",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125110",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Bus 2.5 D",
+    "engineCodes": "814097",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125109",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jhpozzzmx8cndxdabffx.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Bus 2.8 D",
+    "engineCodes": "814023",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2798",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_125140",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.5 D",
+    "engineCodes": "814061",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125139",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.5 D",
+    "engineCodes": "814021",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125141",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.5 D",
+    "engineCodes": "814067F",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125137",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.5 D",
+    "engineCodes": "814067",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125138",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.5 D",
+    "engineCodes": "814097",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125136",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Platform/Chassis",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fygvr4uuc4trxupkbvvg.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Platform/Chassis 2.8 D",
+    "engineCodes": "814023",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2798",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125122",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Van 2.5 D",
+    "engineCodes": "814061",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125124",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1986/09",
+    "to": "1991/09",
+    "name": "ZASTAVA RIVAL Van 2.5 D",
+    "engineCodes": "814021",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125125",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Van 2.5 D",
+    "engineCodes": "814067F",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125121",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Van 2.5 D",
+    "engineCodes": "814067",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125123",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "ZASTAVA RIVAL Van 2.5 D",
+    "engineCodes": "814097",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125120",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "RIVAL",
+    "series": {
+      "title": "RIVAL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovkqhvlokfp40jdwekur.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1997/10",
+    "to": "2001/06",
+    "name": "ZASTAVA RIVAL Van 2.8 D",
+    "engineCodes": "814023",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "2798",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_125103",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "SKALA",
+    "series": {
+      "title": "SKALA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3gnsrvkxbzqlfqstmew.png"
+        }
+      }
+    },
+    "model": "1.1 (Z128A)",
+    "from": "1980/02",
+    "to": "2010/11",
+    "name": "ZASTAVA SKALA 1.1 (Z128A)",
+    "engineCodes": "128 A.064",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125104",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "SKALA",
+    "series": {
+      "title": "SKALA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3gnsrvkxbzqlfqstmew.png"
+        }
+      }
+    },
+    "model": "1.3 (Z128A)",
+    "from": "1980/07",
+    "to": "1984/09",
+    "name": "ZASTAVA SKALA 1.3 (Z128A)",
+    "engineCodes": "128A6064",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1301",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14248",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atq0zjcsmte2swbmhk7i.png"
+        }
+      }
+    },
+    "model": "0.9",
+    "from": "1980/04",
+    "to": "1992/06",
+    "name": "ZASTAVA YUGO 0.9",
+    "engineCodes": "9A",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3067",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atq0zjcsmte2swbmhk7i.png"
+        }
+      }
+    },
+    "model": "60 EFI (145 A)",
+    "from": "1991/08",
+    "to": "1995/06",
+    "name": "ZASTAVA YUGO 60 EFI (145 A)",
+    "engineCodes": "100 GL. 0.64, 11 E 1.064",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3068",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atq0zjcsmte2swbmhk7i.png"
+        }
+      }
+    },
+    "model": "65 EFI (145 A)",
+    "from": "1981/07",
+    "to": "1995/06",
+    "name": "ZASTAVA YUGO 65 EFI (145 A)",
+    "engineCodes": "13 E 1.064",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1302",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133334",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO FLORIDA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxc3mjr2ayzrxi40kidl.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2002/01",
+    "to": "2008/11",
+    "name": "ZASTAVA YUGO FLORIDA 1.3",
+    "engineCodes": "146 A5.000",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1302",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133439",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO TEMPO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yuldkyxbbtczhijls4rl.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "2000/04",
+    "to": "2004/09",
+    "name": "ZASTAVA YUGO TEMPO 1.1",
+    "engineCodes": "146 A9.000",
+    "kw": "40",
+    "hp": "55",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133443",
+    "manufacturer": {
+      "title": "ZASTAVA"
+    },
+    "family": "YUGO",
+    "series": {
+      "title": "YUGO TEMPO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yuldkyxbbtczhijls4rl.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2000/04",
+    "to": "2004/09",
+    "name": "ZASTAVA YUGO TEMPO 1.3",
+    "engineCodes": "146 A5.000",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1301",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

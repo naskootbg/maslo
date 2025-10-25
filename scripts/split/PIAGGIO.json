@@ -1,0 +1,142 @@
+[
+  {
+    "code": "CAR_114014",
+    "manufacturer": {
+      "title": "PIAGGIO"
+    },
+    "family": "APE",
+    "series": {
+      "title": "APE CALESSINO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "0.2",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "PIAGGIO APE CALESSINO Convertible 0.2",
+    "engineCodes": "LDA197",
+    "kw": "8",
+    "hp": "11",
+    "ccm": "197",
+    "liters": "0.2",
+    "cylinders": "1",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9525",
+    "manufacturer": {
+      "title": "PIAGGIO"
+    },
+    "family": "APE",
+    "series": {
+      "title": "APE CALESSINO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "0.4 D",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "PIAGGIO APE CALESSINO Convertible 0.4 D",
+    "engineCodes": "LDA422",
+    "kw": "8",
+    "hp": "11",
+    "ccm": "422",
+    "liters": "0.4",
+    "cylinders": "1",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_137874",
+    "manufacturer": {
+      "title": "PIAGGIO"
+    },
+    "family": "APE",
+    "series": {
+      "title": "APE CALESSINO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "200",
+    "from": "2019/10",
+    "to": "n/a",
+    "name": "PIAGGIO APE CALESSINO Convertible 200",
+    "engineCodes": "n/a",
+    "kw": "7",
+    "hp": "10",
+    "ccm": "197",
+    "liters": "0.2",
+    "cylinders": "1",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9526",
+    "manufacturer": {
+      "title": "PIAGGIO"
+    },
+    "family": "APE",
+    "series": {
+      "title": "APE CALESSINO Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "Elektro (T3)",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "PIAGGIO APE CALESSINO Convertible Elektro (T3)",
+    "engineCodes": "LIT",
+    "kw": "9",
+    "hp": "12",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18056",
+    "manufacturer": {
+      "title": "PIAGGIO"
+    },
+    "family": "M500",
+    "series": {
+      "title": "M500",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "0.5 D",
+    "from": "2004/01",
+    "to": "n/a",
+    "name": "PIAGGIO M500 0.5 D",
+    "engineCodes": "LDW502",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "505",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

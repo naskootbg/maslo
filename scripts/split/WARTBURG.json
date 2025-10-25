@@ -1,0 +1,254 @@
+[
+  {
+    "code": "CAR_4587",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlshchinfywduc130tzt.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1966/06",
+    "to": "1969/04",
+    "name": "WARTBURG 353 1.0",
+    "engineCodes": "353,18",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "992",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4594",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlshchinfywduc130tzt.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1969/04",
+    "to": "1975/02",
+    "name": "WARTBURG 353 1.0",
+    "engineCodes": "353,18",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "992",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4588",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlshchinfywduc130tzt.png"
+        }
+      }
+    },
+    "model": "1.0 (353 W 000)",
+    "from": "1975/02",
+    "to": "1988/08",
+    "name": "WARTBURG 353 1.0 (353 W 000)",
+    "engineCodes": "353,18",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4589",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlshchinfywduc130tzt.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1988/09",
+    "to": "1991/05",
+    "name": "WARTBURG 353 1.3",
+    "engineCodes": "4VO7,2/7,5GRF",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "1272",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_122555",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353 Tourist",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jisjgskffooftticiq5i.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1975/02",
+    "to": "1989/01",
+    "name": "WARTBURG 353 Tourist 1.0",
+    "engineCodes": "n/a",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "991",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Mixture",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4590",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353 Tourist",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jisjgskffooftticiq5i.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1967/10",
+    "to": "1969/04",
+    "name": "WARTBURG 353 Tourist 1.0",
+    "engineCodes": "1A",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "992",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4593",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353 Tourist",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jisjgskffooftticiq5i.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1969/04",
+    "to": "1975/02",
+    "name": "WARTBURG 353 Tourist 1.0",
+    "engineCodes": "353,18",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "992",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4591",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353 Tourist",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jisjgskffooftticiq5i.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1975/02",
+    "to": "1989/01",
+    "name": "WARTBURG 353 Tourist 1.0",
+    "engineCodes": "353,18",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4592",
+    "manufacturer": {
+      "title": "WARTBURG"
+    },
+    "family": "353",
+    "series": {
+      "title": "353 Tourist",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jisjgskffooftticiq5i.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1989/02",
+    "to": "1991/05",
+    "name": "WARTBURG 353 Tourist 1.3",
+    "engineCodes": "4VO7,2/7,5GRF",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "1272",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  }
+]

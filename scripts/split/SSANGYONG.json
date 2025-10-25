@@ -1,0 +1,4090 @@
+[
+  {
+    "code": "CAR_14644",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "200 Xdi 4WD",
+    "from": "2007/07",
+    "to": "2013/06",
+    "name": "SSANGYONG ACTYON I 200 Xdi 4WD",
+    "engineCodes": "D20DT",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19893",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "200 Xdi 4WD",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON I 200 Xdi 4WD",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_14629",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2007/07",
+    "to": "2013/06",
+    "name": "SSANGYONG ACTYON I 2.0 Xdi",
+    "engineCodes": "D20DT",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30143",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2005/11",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON I 2.0 Xdi",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30387",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2006/11",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON I 2.3",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700237",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2006/03",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON I 2.3",
+    "engineCodes": "n/a",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2300",
+    "liters": "2.3",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23742",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvtn9w5gscbhn3r4lduc.png"
+        }
+      }
+    },
+    "model": "2.3 4x4",
+    "from": "2006/11",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON I 2.3 4x4",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114379",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shl7dulqtu70ezel3b1e.png"
+        }
+      }
+    },
+    "model": "2.0 XDi",
+    "from": "2012/08",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON II 2.0 XDi",
+    "engineCodes": "D20DTR",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114380",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shl7dulqtu70ezel3b1e.png"
+        }
+      }
+    },
+    "model": "2.0 XDi 4x4",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON II 2.0 XDi 4x4",
+    "engineCodes": "D20DTF",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_59019",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.0 Xdi",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_55139",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.0 Xdi",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30692",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi 4WD",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.0 Xdi 4WD",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_17124",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi 4WD",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.0 Xdi 4WD",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_126866",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.3",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59892",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS I (QJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7toqte9yhx9st69qdyh.png"
+        }
+      }
+    },
+    "model": "2.3 4WD",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS I (QJ) 2.3 4WD",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_58684",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sewk9sf2sfezqrms7ire.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS II 2.0 Xdi",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_136835",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sewk9sf2sfezqrms7ire.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS II 2.3",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_136836",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sewk9sf2sfezqrms7ire.png"
+        }
+      }
+    },
+    "model": "2.3 4WD",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS II 2.3 4WD",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_133947",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "ACTYON",
+    "series": {
+      "title": "ACTYON SPORTS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sewk9sf2sfezqrms7ire.png"
+        }
+      }
+    },
+    "model": "Xdi",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "SSANGYONG ACTYON SPORTS II Xdi",
+    "engineCodes": "D20DTR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_146700",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (C300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gvb4kvnk6ftsywxxx6a2.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (C300) 1.5",
+    "engineCodes": "G15DTF",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147255",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (C300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gvb4kvnk6ftsywxxx6a2.png"
+        }
+      }
+    },
+    "model": "1.5 4WD",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (C300) 1.5 4WD",
+    "engineCodes": "G15DTF",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_153492",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (C300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gvb4kvnk6ftsywxxx6a2.png"
+        }
+      }
+    },
+    "model": "1.5 LPG",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (C300) 1.5 LPG",
+    "engineCodes": "G15DTF",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_153493",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (C300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gvb4kvnk6ftsywxxx6a2.png"
+        }
+      }
+    },
+    "model": "1.5 LPG 4WD",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (C300) 1.5 LPG 4WD",
+    "engineCodes": "G15DTF",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_148113",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (C300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gvb4kvnk6ftsywxxx6a2.png"
+        }
+      }
+    },
+    "model": "E-Motion",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (C300) E-Motion",
+    "engineCodes": "E140",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_57465",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2012/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_57467",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "2012/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 4WD",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_25402",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi",
+    "from": "2012/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 e-XDi",
+    "engineCodes": "D20DT, D20DTF",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_6346",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 e-XDi",
+    "engineCodes": "D20DTF",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_25403",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi 4WD",
+    "from": "2012/02",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 e-XDi 4WD",
+    "engineCodes": "D20DT, D20DTF",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_6347",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi 4WD",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 e-XDi 4WD",
+    "engineCodes": "D20DTF",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_122099",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 GPL",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 GPL",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_122100",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.0 GPL 4WD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.0 GPL 4WD",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117775",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.2 Xdi",
+    "engineCodes": "D22DTF",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117776",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (CK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c6llhlxodqgju4u01nam.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi 4WD",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO (CK) 2.2 Xdi 4WD",
+    "engineCodes": "D22DTF",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_8160",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (K5, K9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8dklss1hsfcufmwpavc.png"
+        }
+      }
+    },
+    "model": "2.2 D",
+    "from": "1988/12",
+    "to": "1996/12",
+    "name": "SSANGYONG KORANDO (K5, K9) 2.2 D",
+    "engineCodes": "DC23",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_8697",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1997/05",
+    "to": "2002/10",
+    "name": "SSANGYONG KORANDO (KJ) 2.0",
+    "engineCodes": "E20",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_8698",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1997/05",
+    "to": "2000/02",
+    "name": "SSANGYONG KORANDO (KJ) 2.3",
+    "engineCodes": "M 111.970",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18283",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/01",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO (KJ) 2.3",
+    "engineCodes": "E23M161",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_9798",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2002/01",
+    "to": "2006/06",
+    "name": "SSANGYONG KORANDO (KJ) 2.3",
+    "engineCodes": "M 161.970",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7911",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.3 D (KJ)",
+    "from": "1996/12",
+    "to": "1998/06",
+    "name": "SSANGYONG KORANDO (KJ) 2.3 D (KJ)",
+    "engineCodes": "OM 601.940",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "2299",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20521",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.3 TDiC 4x4",
+    "from": "1998/07",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO (KJ) 2.3 TDiC 4x4",
+    "engineCodes": "OM661LA",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2299",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7910",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.9 D (KJ)",
+    "from": "1996/12",
+    "to": "2000/10",
+    "name": "SSANGYONG KORANDO (KJ) 2.9 D (KJ)",
+    "engineCodes": "MB-OM 662",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_10168",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1998/04",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO (KJ) 2.9 TD",
+    "engineCodes": "MB-OM 662 LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18284",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1999/01",
+    "to": "2000/02",
+    "name": "SSANGYONG KORANDO (KJ) 3.2",
+    "engineCodes": "M 104.995",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17338",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1997/06",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO (KJ) 3.2",
+    "engineCodes": "M 104.992, M162E32",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7912",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwlhhczjlrixuvdna8tm.png"
+        }
+      }
+    },
+    "model": "3.2 (KJ)",
+    "from": "1996/12",
+    "to": "2002/11",
+    "name": "SSANGYONG KORANDO (KJ) 3.2 (KJ)",
+    "engineCodes": "M 104.995",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_9093",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1997/11",
+    "to": "2000/02",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 2.3",
+    "engineCodes": "E23M161",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18282",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1999/02",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 2.3",
+    "engineCodes": "E23M161",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_9799",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2002/01",
+    "to": "2006/06",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 2.3",
+    "engineCodes": "M 161.970",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_11286",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "2.9 D",
+    "from": "1997/11",
+    "to": "2000/10",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 2.9 D",
+    "engineCodes": "MB-OM 662",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17341",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1998/04",
+    "to": "2000/02",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 2.9 TD",
+    "engineCodes": "OM662LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18285",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1999/01",
+    "to": "2002/11",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 3.2",
+    "engineCodes": "M 104.995",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17339",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO Cabrio (KJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mj0rigq8abbg3lsw3twh.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1997/06",
+    "to": "2006/11",
+    "name": "SSANGYONG KORANDO Cabrio (KJ) 3.2",
+    "engineCodes": "M 104.992",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_142954",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.0 e-XDi",
+    "engineCodes": "D20DTF",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142955",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.0 e-XDi 4WD",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.0 e-XDi 4WD",
+    "engineCodes": "D20DTF",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142952",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.0 e-XGi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.0 e-XGi",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142953",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.0 e-XGi 4WD",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.0 e-XGi 4WD",
+    "engineCodes": "G20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142957",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.2 e-XDi",
+    "engineCodes": "D22DTF",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142959",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KORANDO",
+    "series": {
+      "title": "KORANDO VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdozszn7rz4a7pwkms6p.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi 4WD",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG KORANDO VAN 2.2 e-XDi 4WD",
+    "engineCodes": "D22DTF",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_14398",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2010/01",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.0 Xdi",
+    "engineCodes": "D20DT",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19184",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2005/05",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.0 Xdi",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_14421",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi 4x4",
+    "from": "2010/01",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.0 Xdi 4x4",
+    "engineCodes": "D20DT",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19183",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi 4x4",
+    "from": "2005/05",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.0 Xdi 4x4",
+    "engineCodes": "D20DT",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_14386",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2010/01",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.3",
+    "engineCodes": "M 161.970",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_3692",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi 4x4",
+    "from": "2006/03",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.7 Xdi 4x4",
+    "engineCodes": "D27DT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19894",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi 4x4",
+    "from": "2005/05",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 2.7 Xdi 4x4",
+    "engineCodes": "D27DT",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700240",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2006/03",
+    "to": "n/a",
+    "name": "SSANGYONG KYRON 3.2",
+    "engineCodes": "M162",
+    "kw": "161",
+    "hp": "220",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_33688",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "KYRON",
+    "series": {
+      "title": "KYRON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vlb5awmn8g742o3drtff.png"
+        }
+      }
+    },
+    "model": "3.2 M320 4x4",
+    "from": "2006/03",
+    "to": "2014/12",
+    "name": "SSANGYONG KYRON 3.2 M320 4x4",
+    "engineCodes": "G32D",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_7913",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1996/10",
+    "to": "2005/05",
+    "name": "SSANGYONG MUSSO (FJ) 2.0",
+    "engineCodes": "E20",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7914",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1996/10",
+    "to": "2002/11",
+    "name": "SSANGYONG MUSSO (FJ) 2.3",
+    "engineCodes": "M 111.970",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_18281",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "2003/04",
+    "to": "2006/08",
+    "name": "SSANGYONG MUSSO (FJ) 2.3",
+    "engineCodes": "E23M161",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7973",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.3 D",
+    "from": "1995/10",
+    "to": "1999/04",
+    "name": "SSANGYONG MUSSO (FJ) 2.3 D",
+    "engineCodes": "MB-OM 661, OM 601.940",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "2299",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5611",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.9 D",
+    "from": "1996/03",
+    "to": "1998/11",
+    "name": "SSANGYONG MUSSO (FJ) 2.9 D",
+    "engineCodes": "MB-OM 662",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17340",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1998/04",
+    "to": "2007/09",
+    "name": "SSANGYONG MUSSO (FJ) 2.9 TD",
+    "engineCodes": "OM662LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_54961",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "1998/04",
+    "to": "2005/12",
+    "name": "SSANGYONG MUSSO (FJ) 2.9 TD",
+    "engineCodes": "OM662LA",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5610",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (FJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c0foy56vmr05e2zq2rbo.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1996/06",
+    "to": "2004/09",
+    "name": "SSANGYONG MUSSO (FJ) 3.2",
+    "engineCodes": "M 104.992",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_130589",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (QK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b39vvodq3jgu97ir2ztm.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi",
+    "from": "2018/01",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO (QK) 2.2 e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_147240",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (QK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b39vvodq3jgu97ir2ztm.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO (QK) 2.2 e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_130590",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (QK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b39vvodq3jgu97ir2ztm.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi 4WD",
+    "from": "2018/01",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO (QK) 2.2 e-XDi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_147241",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO (QK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b39vvodq3jgu97ir2ztm.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi 4WD",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO (QK) 2.2 e-XDi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_147242",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO GRAND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slznnqabyge0ts9ivyif.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO GRAND 2.2 e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_147243",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO GRAND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/slznnqabyge0ts9ivyif.png"
+        }
+      }
+    },
+    "model": "2.2 e-XDi 4WD",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO GRAND 2.2 e-XDi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_5418",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO SPORTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f8r7xgxmlkljuisqi4zj.png"
+        }
+      }
+    },
+    "model": "2.9 D",
+    "from": "2004/08",
+    "to": "2007/09",
+    "name": "SSANGYONG MUSSO SPORTS 2.9 D",
+    "engineCodes": "OM662LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_19569",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "MUSSO",
+    "series": {
+      "title": "MUSSO SPORTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/f8r7xgxmlkljuisqi4zj.png"
+        }
+      }
+    },
+    "model": "2.9 D 4x4",
+    "from": "2004/08",
+    "to": "n/a",
+    "name": "SSANGYONG MUSSO SPORTS 2.9 D 4x4",
+    "engineCodes": "OM662LA",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_131966",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.0 All-wheel Drive (POX)",
+    "from": "2018/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.0 All-wheel Drive (POX)",
+    "engineCodes": "G20DTR",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_131965",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.0 (POX)",
+    "from": "2018/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.0 (POX)",
+    "engineCodes": "G20DTR",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155607",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi",
+    "from": "2021/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.2 Xdi",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147809",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi All-wheel Drive",
+    "from": "2021/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.2 Xdi All-wheel Drive",
+    "engineCodes": "D22DTR",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128946",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi All-wheel Drive (POE)",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.2 Xdi All-wheel Drive (POE)",
+    "engineCodes": "D22DTF, D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128860",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON (Y400, Y450)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m8cr7nm1kjnakgufklhj.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi (POE)",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON (Y400, Y450) 2.2 Xdi (POE)",
+    "engineCodes": "D22DTF, D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_20873",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.3 RX230 4x4",
+    "from": "2002/05",
+    "to": "2006/08",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.3 RX230 4x4",
+    "engineCodes": "G23D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2295",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_101163",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 CRDi 4x4",
+    "from": "2003/12",
+    "to": "2009/12",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 CRDi 4x4",
+    "engineCodes": "D27DT",
+    "kw": "130",
+    "hp": "176",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_27999",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 D 4x4",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 D 4x4",
+    "engineCodes": "D27DTP",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_18259",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi",
+    "from": "2004/08",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 Xdi",
+    "engineCodes": "D27DT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_28000",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi",
+    "from": "2005/03",
+    "to": "2006/08",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 Xdi",
+    "engineCodes": "D27DT",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11205",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi 4x4",
+    "from": "2011/03",
+    "to": "2013/04",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 Xdi 4x4",
+    "engineCodes": "D27DT",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_11206",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi Turbo 4x4",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.7 Xdi Turbo 4x4",
+    "engineCodes": "D27DTP",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_17336",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "2.9 TD",
+    "from": "2002/04",
+    "to": "2006/08",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 2.9 TD",
+    "engineCodes": "662925",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2874",
+    "liters": "2.9",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_17337",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqpmunfk21jdczfof1rd.png"
+        }
+      }
+    },
+    "model": "3.2 RX320 4x4",
+    "from": "2002/04",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON / REXTON II (GAB_) 3.2 RX320 4x4",
+    "engineCodes": "G32D",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142962",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hesy3spvymcfu7dgufov.png"
+        }
+      }
+    },
+    "model": "RX270 XDi 4x4",
+    "from": "2011/03",
+    "to": "2013/04",
+    "name": "SSANGYONG REXTON / REXTON II VAN RX270 XDi 4x4",
+    "engineCodes": "D27DT",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142963",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON / REXTON II VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hesy3spvymcfu7dgufov.png"
+        }
+      }
+    },
+    "model": "RX270 XDi 4x4",
+    "from": "2011/03",
+    "to": "2013/04",
+    "name": "SSANGYONG REXTON / REXTON II VAN RX270 XDi 4x4",
+    "engineCodes": "D27DTP",
+    "kw": "132",
+    "hp": "179",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142960",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON VAN (Y400)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvvnhrrssgmy89kgrfjc.png"
+        }
+      }
+    },
+    "model": "e-XDi",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON VAN (Y400) e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142961",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON VAN (Y400)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvvnhrrssgmy89kgrfjc.png"
+        }
+      }
+    },
+    "model": "e-XDi 4WD",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON VAN (Y400) e-XDi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_59300",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfmghkiyfd18hkhwadve.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2012/07",
+    "to": "2015/11",
+    "name": "SSANGYONG REXTON W / REXTON 2.0 Xdi",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_59301",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfmghkiyfd18hkhwadve.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi All-wheel Drive",
+    "from": "2012/07",
+    "to": "2015/11",
+    "name": "SSANGYONG REXTON W / REXTON 2.0 Xdi All-wheel Drive",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117772",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfmghkiyfd18hkhwadve.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi",
+    "from": "2015/07",
+    "to": "2017/06",
+    "name": "SSANGYONG REXTON W / REXTON 2.2 Xdi",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117773",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfmghkiyfd18hkhwadve.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi All-wheel Drive",
+    "from": "2015/07",
+    "to": "2017/06",
+    "name": "SSANGYONG REXTON W / REXTON 2.2 Xdi All-wheel Drive",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142964",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwa3musjpqog2wm8awf2.png"
+        }
+      }
+    },
+    "model": "e-XDi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON W / REXTON VAN e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142965",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "REXTON",
+    "series": {
+      "title": "REXTON W / REXTON VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lwa3musjpqog2wm8awf2.png"
+        }
+      }
+    },
+    "model": "e-XDi All-wheel Drive",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG REXTON W / REXTON VAN e-XDi All-wheel Drive",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_18683",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi",
+    "from": "2005/05",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 2.7 Xdi",
+    "engineCodes": "D27DT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14593",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi",
+    "from": "2005/05",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 2.7 Xdi",
+    "engineCodes": "D27DT",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_18684",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi 4WD",
+    "from": "2005/05",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 2.7 Xdi 4WD",
+    "engineCodes": "D27DT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14598",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "2.7 Xdi 4WD",
+    "from": "2005/05",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 2.7 Xdi 4WD",
+    "engineCodes": "D27DT",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2696",
+    "liters": "2.7",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14532",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2005/05",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 3.2",
+    "engineCodes": "G32D",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_700238",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2004/12",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 3.2",
+    "engineCodes": "n/a",
+    "kw": "161",
+    "hp": "220",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_14553",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdbguoav9p3xqhbvrmyp.png"
+        }
+      }
+    },
+    "model": "3.2 4WD",
+    "from": "2007/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS I 3.2 4WD",
+    "engineCodes": "G32D",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3199",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59732",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rk40a8qbsmblwad34ivo.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II 2.0 Xdi",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_134339",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rk40a8qbsmblwad34ivo.png"
+        }
+      }
+    },
+    "model": "2.0 XDi",
+    "from": "2013/06",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II 2.0 XDi",
+    "engineCodes": "D20DTR",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_59731",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rk40a8qbsmblwad34ivo.png"
+        }
+      }
+    },
+    "model": "2.0 Xdi 4WD",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II 2.0 Xdi 4WD",
+    "engineCodes": "D20DTR",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_117770",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rk40a8qbsmblwad34ivo.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II 2.2 Xdi",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_117771",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rk40a8qbsmblwad34ivo.png"
+        }
+      }
+    },
+    "model": "2.2 Xdi 4WD",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II 2.2 Xdi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_142966",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II VAN (CA1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mqvsvogfemyeqh8w9bgi.png"
+        }
+      }
+    },
+    "model": "e-XDi",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II VAN (CA1) e-XDi",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142967",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "RODIUS",
+    "series": {
+      "title": "RODIUS II VAN (CA1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mqvsvogfemyeqh8w9bgi.png"
+        }
+      }
+    },
+    "model": "e-XDi 4WD",
+    "from": "2015/07",
+    "to": "n/a",
+    "name": "SSANGYONG RODIUS II VAN (CA1) e-XDi 4WD",
+    "engineCodes": "D22DTR",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2157",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_113949",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "STAVIC",
+    "series": {
+      "title": "STAVIC",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j03wogjymq4qp43uzagj.png"
+        }
+      }
+    },
+    "model": "2.0 200 XDi",
+    "from": "2013/06",
+    "to": "n/a",
+    "name": "SSANGYONG STAVIC 2.0 200 XDi",
+    "engineCodes": "D20DTR",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_140540",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.2",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.2",
+    "engineCodes": "G12DTF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154530",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.2 T-GDi LPG",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.2 T-GDi LPG",
+    "engineCodes": "G12DTF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157419",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2021/12",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.5",
+    "engineCodes": "G15DTF",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_125910",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.6",
+    "engineCodes": "G16DF",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_112375",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.6",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115091",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.6 All-wheel Drive",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.6 All-wheel Drive",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115176",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.6 XDi 160",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.6 XDi 160",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115177",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pg71doxjv3gggzea6rf4.png"
+        }
+      }
+    },
+    "model": "1.6 XDi 160 All-wheel Drive",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI 1.6 XDi 160 All-wheel Drive",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145780",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI GRAND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyc2rcwz1ddg3adgyupr.png"
+        }
+      }
+    },
+    "model": "1.2 T-GDi",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI GRAND 1.2 T-GDi",
+    "engineCodes": "G12DTF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1197",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145779",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TIVOLI",
+    "series": {
+      "title": "TIVOLI GRAND",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyc2rcwz1ddg3adgyupr.png"
+        }
+      }
+    },
+    "model": "1.5 T-GDi",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "SSANGYONG TIVOLI GRAND 1.5 T-GDi",
+    "engineCodes": "G15DTF",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154934",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TORRES",
+    "series": {
+      "title": "TORRES (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhnpjevf5fypj3cs5ogo.png"
+        }
+      }
+    },
+    "model": "1.5 GDI",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "SSANGYONG TORRES (J100) 1.5 GDI",
+    "engineCodes": "G15DTF",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154935",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "TORRES",
+    "series": {
+      "title": "TORRES (J100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhnpjevf5fypj3cs5ogo.png"
+        }
+      }
+    },
+    "model": "1.5 GDI AWD",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "SSANGYONG TORRES (J100) 1.5 GDI AWD",
+    "engineCodes": "G15DTF",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_122071",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "1.6 GPL",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV 1.6 GPL",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_122073",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "1.6 GPL All-wheel Drive",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV 1.6 GPL All-wheel Drive",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120576",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "e-XDi 160",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV e-XDi 160",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120577",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "e-XDi 160 All-wheel Drive",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV e-XDi 160 All-wheel Drive",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120574",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "e-XGi 160",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV e-XGi 160",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120575",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x9jo3newxq9r5vwr4zsz.png"
+        }
+      }
+    },
+    "model": "e-XGi 160 All-wheel Drive",
+    "from": "2016/04",
+    "to": "n/a",
+    "name": "SSANGYONG XLV SUV e-XGi 160 All-wheel Drive",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142970",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyjxw7n8kyacgqsp4ode.png"
+        }
+      }
+    },
+    "model": "e-XDi",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "SSANGYONG XLV VAN e-XDi",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142971",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyjxw7n8kyacgqsp4ode.png"
+        }
+      }
+    },
+    "model": "e-XDi All-wheel Drive",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "SSANGYONG XLV VAN e-XDi All-wheel Drive",
+    "engineCodes": "D16DTF",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142968",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyjxw7n8kyacgqsp4ode.png"
+        }
+      }
+    },
+    "model": "e-XGi",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "SSANGYONG XLV VAN e-XGi",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  },
+  {
+    "code": "CAR_142969",
+    "manufacturer": {
+      "title": "SSANGYONG"
+    },
+    "family": "XLV",
+    "series": {
+      "title": "XLV VAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyjxw7n8kyacgqsp4ode.png"
+        }
+      }
+    },
+    "model": "e-XGi All-wheel Drive",
+    "from": "2016/12",
+    "to": "n/a",
+    "name": "SSANGYONG XLV VAN e-XGi All-wheel Drive",
+    "engineCodes": "G16DF",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV Van"
+  }
+]

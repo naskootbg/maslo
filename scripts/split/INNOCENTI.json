@@ -1,0 +1,338 @@
+[
+  {
+    "code": "CAR_16235",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "ELBA",
+    "series": {
+      "title": "ELBA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mjpifsckjpahcxvkphbs.png"
+        }
+      }
+    },
+    "model": "1.3 (146CW)",
+    "from": "1991/08",
+    "to": "1996/12",
+    "name": "INNOCENTI ELBA 1.3 (146CW)",
+    "engineCodes": "146 A5.000",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1301",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16237",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "ELBA",
+    "series": {
+      "title": "ELBA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mjpifsckjpahcxvkphbs.png"
+        }
+      }
+    },
+    "model": "1.4 i.e. (146EN, 146EQ)",
+    "from": "1994/09",
+    "to": "1996/12",
+    "name": "INNOCENTI ELBA 1.4 i.e. (146EN, 146EQ)",
+    "engineCodes": "146 C5.000, 146 D5.000",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1372",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16236",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "ELBA",
+    "series": {
+      "title": "ELBA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mjpifsckjpahcxvkphbs.png"
+        }
+      }
+    },
+    "model": "1.5 i.e. (146C9)",
+    "from": "1992/08",
+    "to": "1994/09",
+    "name": "INNOCENTI ELBA 1.5 i.e. (146C9)",
+    "engineCodes": "149 C1.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16238",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "ELBA",
+    "series": {
+      "title": "ELBA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mjpifsckjpahcxvkphbs.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (146EO, 146ER)",
+    "from": "1994/09",
+    "to": "1996/12",
+    "name": "INNOCENTI ELBA 1.6 i.e. (146EO, 146ER)",
+    "engineCodes": "146 C6.000, 146 D6.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1580",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16239",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "ELBA",
+    "series": {
+      "title": "ELBA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mjpifsckjpahcxvkphbs.png"
+        }
+      }
+    },
+    "model": "1.7 D (146DI, 146EI)",
+    "from": "1991/08",
+    "to": "1996/12",
+    "name": "INNOCENTI ELBA 1.7 D (146DI, 146EI)",
+    "engineCodes": "146 B2.000",
+    "kw": "42",
+    "hp": "57",
+    "ccm": "1697",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16240",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "KORAL",
+    "series": {
+      "title": "KORAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g4bpr6etrxza875fekf7.png"
+        }
+      }
+    },
+    "model": "45",
+    "from": "1990/01",
+    "to": "1992/12",
+    "name": "INNOCENTI KORAL 45",
+    "engineCodes": "100 GL 064",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16241",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "KORAL",
+    "series": {
+      "title": "KORAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g4bpr6etrxza875fekf7.png"
+        }
+      }
+    },
+    "model": "55",
+    "from": "1990/01",
+    "to": "1992/12",
+    "name": "INNOCENTI KORAL 55",
+    "engineCodes": "146 A6.000",
+    "kw": "40",
+    "hp": "55",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5079",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksqt8xzc8hwjz5lqtjuh.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1974/05",
+    "to": "1982/02",
+    "name": "INNOCENTI MINI 1.0",
+    "engineCodes": "99 H",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5084",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksqt8xzc8hwjz5lqtjuh.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1974/05",
+    "to": "1982/02",
+    "name": "INNOCENTI MINI 1.0",
+    "engineCodes": "99 H",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8554",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksqt8xzc8hwjz5lqtjuh.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1974/05",
+    "to": "1982/02",
+    "name": "INNOCENTI MINI 1.0",
+    "engineCodes": "99 H",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5080",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksqt8xzc8hwjz5lqtjuh.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1976/08",
+    "to": "1982/02",
+    "name": "INNOCENTI MINI 1.3",
+    "engineCodes": "12 H",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5082",
+    "manufacturer": {
+      "title": "INNOCENTI"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksqt8xzc8hwjz5lqtjuh.png"
+        }
+      }
+    },
+    "model": "1.3 De Tomaso",
+    "from": "1976/08",
+    "to": "1982/02",
+    "name": "INNOCENTI MINI 1.3 De Tomaso",
+    "engineCodes": "12 HH",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

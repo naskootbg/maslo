@@ -1,0 +1,954 @@
+[
+  {
+    "code": "CAR_16405",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "BREEZE",
+    "series": {
+      "title": "BREEZE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nraefwpszt0lbu03tkum.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "PLYMOUTH BREEZE 2.0 16V",
+    "engineCodes": "ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16404",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "BREEZE",
+    "series": {
+      "title": "BREEZE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nraefwpszt0lbu03tkum.png"
+        }
+      }
+    },
+    "model": "2.4 16V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "PLYMOUTH BREEZE 2.4 16V",
+    "engineCodes": "EDZ",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16406",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "BREEZE",
+    "series": {
+      "title": "BREEZE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nraefwpszt0lbu03tkum.png"
+        }
+      }
+    },
+    "model": "2.4 16V",
+    "from": "1995/12",
+    "to": "2001/04",
+    "name": "PLYMOUTH BREEZE 2.4 16V",
+    "engineCodes": "EDZ",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16395",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nayz2j4q12yo8a0jiav7.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/08",
+    "to": "n/a",
+    "name": "PLYMOUTH NEON II Saloon 2.0 16V",
+    "engineCodes": "ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16396",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON II Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nayz2j4q12yo8a0jiav7.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1999/09",
+    "to": "2005/09",
+    "name": "PLYMOUTH NEON II Saloon 2.0 16V",
+    "engineCodes": "ECH",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16390",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pvbtfuigken7gbfjrqvp.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1994/05",
+    "to": "1999/08",
+    "name": "PLYMOUTH NEON Saloon 2.0 16V",
+    "engineCodes": "ECB",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16391",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pvbtfuigken7gbfjrqvp.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1994/06",
+    "to": "1999/08",
+    "name": "PLYMOUTH NEON Saloon 2.0 16V",
+    "engineCodes": "ECC",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16392",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "NEON",
+    "series": {
+      "title": "NEON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pvbtfuigken7gbfjrqvp.png"
+        }
+      }
+    },
+    "model": "2.0 16V",
+    "from": "1996/04",
+    "to": "1999/08",
+    "name": "PLYMOUTH NEON Saloon 2.0 16V",
+    "engineCodes": "ECC",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24343",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.2",
+    "engineCodes": "EDF",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24344",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1986/03",
+    "to": "1989/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.2",
+    "engineCodes": "EDF",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24345",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.2 Turbo",
+    "from": "1986/03",
+    "to": "1989/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.2 Turbo",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24346",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.2 Turbo",
+    "from": "1989/10",
+    "to": "1991/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.2 Turbo",
+    "engineCodes": "EDR",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24347",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.5 Duster",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.5 Duster",
+    "engineCodes": "EDM",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24348",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "2.5 Turbo",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 2.5 Turbo",
+    "engineCodes": "EDI",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24349",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j6ftxgdw3p0ogfmlflyv.png"
+        }
+      }
+    },
+    "model": "3.0 Duster",
+    "from": "1991/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Coupe 3.0 Duster",
+    "engineCodes": "EFA",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24350",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.2",
+    "engineCodes": "EDF",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24351",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1986/03",
+    "to": "1989/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.2",
+    "engineCodes": "EDF",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24352",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.2 Turbo",
+    "from": "1986/03",
+    "to": "1989/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.2 Turbo",
+    "engineCodes": "EDR",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24353",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.2 Turbo",
+    "from": "1989/10",
+    "to": "1991/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.2 Turbo",
+    "engineCodes": "EDR",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2213",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24354",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.5 Duster",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.5 Duster",
+    "engineCodes": "EDM",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24355",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "2.5 Turbo",
+    "from": "1989/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 2.5 Turbo",
+    "engineCodes": "EDI",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2501",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24356",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "SUNDANCE",
+    "series": {
+      "title": "SUNDANCE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzach5agyb4zane3ufm.png"
+        }
+      }
+    },
+    "model": "3.0 Duster",
+    "from": "1991/10",
+    "to": "1994/09",
+    "name": "PLYMOUTH SUNDANCE Saloon 3.0 Duster",
+    "engineCodes": "EFA",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_47476",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xrhdzvfezdwpol4ndfyy.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1986/09",
+    "to": "1989/12",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.0",
+    "engineCodes": "EFA",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_24357",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xrhdzvfezdwpol4ndfyy.png"
+        }
+      }
+    },
+    "model": "3.3 LE",
+    "from": "1989/10",
+    "to": "1990/09",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.3 LE",
+    "engineCodes": "EGA",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16424",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 2.0 i",
+    "engineCodes": "ECH",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16425",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "2.4 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 2.4 i",
+    "engineCodes": "EDZ",
+    "kw": "111",
+    "hp": "151",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16432",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 2.5 TD",
+    "engineCodes": "ENC",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16426",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.0",
+    "engineCodes": "EFA",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2972",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_27594",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.3 Flex-Fuel",
+    "from": "1998/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.3 Flex-Fuel",
+    "engineCodes": "EGM",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16427",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.3 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.3 i",
+    "engineCodes": "EGM",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "3301",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16428",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.8 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.8 i",
+    "engineCodes": "EGH",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16430",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.8 i",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.8 i",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16429",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.8 i AWD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.8 i AWD",
+    "engineCodes": "EGH",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16431",
+    "manufacturer": {
+      "title": "PLYMOUTH"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER / GRAND VOYAGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c5zxnbadb6mnvi64kytw.png"
+        }
+      }
+    },
+    "model": "3.8 i AWD",
+    "from": "1995/01",
+    "to": "2001/03",
+    "name": "PLYMOUTH VOYAGER / GRAND VOYAGER 3.8 i AWD",
+    "engineCodes": "EGH",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "3778",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  }
+]

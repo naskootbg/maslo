@@ -1,0 +1,2802 @@
+[
+  {
+    "code": "CAR_136487",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/04",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "3D6",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_801182",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "n/a",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129453",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "3D1, 3D6",
+    "kw": "192",
+    "hp": "261",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_145757",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "3D5",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143475",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "3D1",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_801834",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/05",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "n/a",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143476",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/12",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV",
+    "engineCodes": "3D1",
+    "kw": "239",
+    "hp": "325",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_153369",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2022/03",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D3, 3D6",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_135951",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2018/06",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D3, 3D5, 3D7",
+    "kw": "258",
+    "hp": "351",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_157008",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "n/a",
+    "kw": "288",
+    "hp": "392",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_147387",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D1, 3D3",
+    "kw": "324",
+    "hp": "441",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_144477",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D3, 3D5",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143479",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D1, 3D3",
+    "kw": "355",
+    "hp": "482",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143477",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D1, 3D3",
+    "kw": "360",
+    "hp": "490",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143480",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/12",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D3, 3D5",
+    "kw": "361",
+    "hp": "491",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143474",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2020/12",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV AWD",
+    "engineCodes": "3D3, 3D5",
+    "kw": "366",
+    "hp": "498",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_154877",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV Perfomance AWD",
+    "from": "2022/02",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV Perfomance AWD",
+    "engineCodes": "3D3, 3D5",
+    "kw": "393",
+    "hp": "534",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143316",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV Performance AWD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV Performance AWD",
+    "engineCodes": "3D1, 3D3",
+    "kw": "339",
+    "hp": "461",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_135952",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV Performance AWD",
+    "from": "2018/06",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV Performance AWD",
+    "engineCodes": "3D1, 3D3, 3D6",
+    "kw": "340",
+    "hp": "462",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143478",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV Performance AWD",
+    "from": "2019/12",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV Performance AWD",
+    "engineCodes": "3D3, 3D5",
+    "kw": "377",
+    "hp": "513",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_158637",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL 3 (5YJ3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yntudtpnvq3ec3adf85a.png"
+        }
+      }
+    },
+    "model": "EV Performance AWD",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "TESLA MODEL 3 (5YJ3) EV Performance AWD",
+    "engineCodes": "3D3, 4D2",
+    "kw": "461",
+    "hp": "627",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129905",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "100D AWD",
+    "from": "2017/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 100D AWD",
+    "engineCodes": "L2S",
+    "kw": "310",
+    "hp": "422",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_131984",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "100D AWD",
+    "from": "2017/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 100D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106770",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60",
+    "from": "2013/11",
+    "to": "2014/09",
+    "name": "TESLA MODEL S (5YJS) 60",
+    "engineCodes": "L1S",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123897",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 60",
+    "engineCodes": "L1S",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_111108",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60",
+    "from": "2014/10",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 60",
+    "engineCodes": "L1S",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120800",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 60",
+    "engineCodes": "L1S",
+    "kw": "285",
+    "hp": "388",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123896",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60D AWD",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 60D AWD",
+    "engineCodes": "L2S",
+    "kw": "245",
+    "hp": "334",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_108502",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60D AWD",
+    "from": "2014/10",
+    "to": "2015/04",
+    "name": "TESLA MODEL S (5YJS) 60D AWD",
+    "engineCodes": "L2S",
+    "kw": "276",
+    "hp": "376",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120799",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "60D AWD",
+    "from": "2014/10",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 60D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118983",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "70",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 70",
+    "engineCodes": "L1S",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117530",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "70",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 70",
+    "engineCodes": "L1S",
+    "kw": "285",
+    "hp": "388",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_113073",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "70D AWD",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 70D AWD",
+    "engineCodes": "L2S",
+    "kw": "245",
+    "hp": "334",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117515",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "70D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 70D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123898",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "75",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 75",
+    "engineCodes": "L1S",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120531",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "75",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 75",
+    "engineCodes": "L1S",
+    "kw": "285",
+    "hp": "388",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_131973",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "75D AWD",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 75D AWD",
+    "engineCodes": "L2S",
+    "kw": "245",
+    "hp": "333",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120532",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "75D AWD",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 75D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58349",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85",
+    "from": "2012/09",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85",
+    "engineCodes": "L1S",
+    "kw": "270",
+    "hp": "367",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_111109",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85",
+    "from": "2015/02",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85",
+    "engineCodes": "L1S",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117529",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85",
+    "from": "2012/09",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85",
+    "engineCodes": "L1S",
+    "kw": "285",
+    "hp": "388",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_108501",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85D AWD",
+    "from": "2014/10",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85D AWD",
+    "engineCodes": "L2S",
+    "kw": "276",
+    "hp": "376",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_131998",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85D AWD",
+    "from": "2014/10",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85D AWD",
+    "engineCodes": "L2S",
+    "kw": "279",
+    "hp": "379",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_126198",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85D AWD",
+    "from": "2014/10",
+    "to": "2015/07",
+    "name": "TESLA MODEL S (5YJS) 85D AWD",
+    "engineCodes": "L2S",
+    "kw": "290",
+    "hp": "394",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_113081",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85D AWD",
+    "from": "2014/01",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85D AWD",
+    "engineCodes": "L2S",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117518",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "85D AWD",
+    "from": "2014/10",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 85D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_154660",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "90",
+    "from": "2012/09",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) 90",
+    "engineCodes": "L1S",
+    "kw": "270",
+    "hp": "367",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119786",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 90D AWD",
+    "engineCodes": "L2S",
+    "kw": "310",
+    "hp": "422",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_131983",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) 90D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143464",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) EV AWD",
+    "engineCodes": "3D1, L2S",
+    "kw": "413",
+    "hp": "562",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144729",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) EV AWD",
+    "engineCodes": "3D1, 3D8",
+    "kw": "493",
+    "hp": "670",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_154878",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) EV AWD",
+    "engineCodes": "L2S",
+    "kw": "504",
+    "hp": "685",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_151754",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) EV AWD",
+    "engineCodes": "n/a",
+    "kw": "760",
+    "hp": "1033",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132000",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P100D AWD",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P100D AWD",
+    "engineCodes": "L2S",
+    "kw": "450",
+    "hp": "612",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_122853",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P100D AWD",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P100D AWD",
+    "engineCodes": "L2S",
+    "kw": "568",
+    "hp": "772",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106768",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P85",
+    "from": "2013/11",
+    "to": "2014/12",
+    "name": "TESLA MODEL S (5YJS) P85",
+    "engineCodes": "L1S",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_126196",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P85",
+    "from": "2013/05",
+    "to": "2014/12",
+    "name": "TESLA MODEL S (5YJS) P85",
+    "engineCodes": "L1S",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_109006",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P85D AWD",
+    "from": "2014/10",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) P85D AWD",
+    "engineCodes": "L2S",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_126200",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P85D AWD",
+    "from": "2014/10",
+    "to": "2015/10",
+    "name": "TESLA MODEL S (5YJS) P85D AWD",
+    "engineCodes": "L2S",
+    "kw": "543",
+    "hp": "738",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117352",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P85D AWD",
+    "from": "2015/09",
+    "to": "2016/02",
+    "name": "TESLA MODEL S (5YJS) P85D AWD",
+    "engineCodes": "L2S",
+    "kw": "568",
+    "hp": "772",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_154688",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P90D AWD",
+    "engineCodes": "L2S",
+    "kw": "345",
+    "hp": "469",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119784",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P90D AWD",
+    "engineCodes": "L2S",
+    "kw": "346",
+    "hp": "471",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119785",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P90D AWD",
+    "engineCodes": "L2S",
+    "kw": "397",
+    "hp": "540",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132003",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "P90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) P90D AWD",
+    "engineCodes": "L2S",
+    "kw": "568",
+    "hp": "772",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144730",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL S (5YJS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sgnurbqxhmippr5chvu7.png"
+        }
+      }
+    },
+    "model": "Plaid AWD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "TESLA MODEL S (5YJS) Plaid AWD",
+    "engineCodes": "5D1, 5D2",
+    "kw": "750",
+    "hp": "1020",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_130950",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "100D AWD",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) 100D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_130598",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "60D AWD",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) 60D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120372",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "75D AWD",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) 75D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117531",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) 90D AWD",
+    "engineCodes": "L2S",
+    "kw": "386",
+    "hp": "525",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_153625",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D3, 3D6",
+    "kw": "312",
+    "hp": "424",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143423",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D1, L2S",
+    "kw": "413",
+    "hp": "562",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143399",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D1, L2S",
+    "kw": "421",
+    "hp": "573",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144731",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D1, 3D8",
+    "kw": "493",
+    "hp": "670",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143422",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D1, L1S",
+    "kw": "585",
+    "hp": "796",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143400",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "3D1, L1S",
+    "kw": "599",
+    "hp": "815",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_151771",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) EV AWD",
+    "engineCodes": "n/a",
+    "kw": "760",
+    "hp": "1033",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_122855",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "P100D AWD",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) P100D AWD",
+    "engineCodes": "L2S",
+    "kw": "568",
+    "hp": "772",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117532",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "P90D AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) P90D AWD",
+    "engineCodes": "L2S",
+    "kw": "568",
+    "hp": "772",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144732",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL X (5YJX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jky0vyeugw9mgew9k79h.png"
+        }
+      }
+    },
+    "model": "Plaid AWD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "TESLA MODEL X (5YJX) Plaid AWD",
+    "engineCodes": "5D1, 5D2",
+    "kw": "750",
+    "hp": "1020",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157997",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "n/a",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140979",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "3D1, 3D6",
+    "kw": "192",
+    "hp": "261",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147215",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "3D7",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144817",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/07",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "3D6, 3D7",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800779",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/05",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "3D6",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158468",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "n/a",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145782",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV",
+    "engineCodes": "3D6",
+    "kw": "255",
+    "hp": "347",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140980",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV All-wheel Drive",
+    "engineCodes": "3D3, 3D5, 3D7",
+    "kw": "258",
+    "hp": "351",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156980",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "274",
+    "hp": "373",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144818",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2021/07",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV All-wheel Drive",
+    "engineCodes": "3D3, 3D7",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157006",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV Performance All-wheel Drive",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV Performance All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "321",
+    "hp": "436",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140981",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV Performance All-wheel Drive",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV Performance All-wheel Drive",
+    "engineCodes": "3D1, 3D3, 3D6",
+    "kw": "340",
+    "hp": "462",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145788",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV Performance All-wheel Drive",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV Performance All-wheel Drive",
+    "engineCodes": "3D3, 3D6",
+    "kw": "393",
+    "hp": "534",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800822",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "EV Rear-Wheel Drive",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) EV Rear-Wheel Drive",
+    "engineCodes": "4D1",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800991",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "Long Range",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) Long Range",
+    "engineCodes": "4D1",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800829",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "Long Range All-wheel Drive",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) Long Range All-wheel Drive",
+    "engineCodes": "3D3, 4D3",
+    "kw": "378",
+    "hp": "514",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145787",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "Long Range All-wheel Drive",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) Long Range All-wheel Drive",
+    "engineCodes": "3D3, 4D1",
+    "kw": "378",
+    "hp": "514",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800823",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "Long Range Rear-Wheel Drive",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) Long Range Rear-Wheel Drive",
+    "engineCodes": "4D3",
+    "kw": "255",
+    "hp": "347",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800372",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "MODEL",
+    "series": {
+      "title": "MODEL Y (5YJY)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1bvasjl4nlf12dgjwhn.png"
+        }
+      }
+    },
+    "model": "Long Range Rear-Wheel Drive",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "TESLA MODEL Y (5YJY) Long Range Rear-Wheel Drive",
+    "engineCodes": "4D1, 4D3",
+    "kw": "258",
+    "hp": "351",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_32131",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "ROADSTER",
+    "series": {
+      "title": "ROADSTER (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/et600isprqo5uu7esimu.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "TESLA ROADSTER (DS) Electric",
+    "engineCodes": "DS185",
+    "kw": "185",
+    "hp": "252",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_51906",
+    "manufacturer": {
+      "title": "TESLA"
+    },
+    "family": "ROADSTER",
+    "series": {
+      "title": "ROADSTER (DS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/et600isprqo5uu7esimu.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2008/03",
+    "to": "2010/12",
+    "name": "TESLA ROADSTER (DS) Electric",
+    "engineCodes": "DS215",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "code": "CAR_801092",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "01",
+    "series": {
+      "title": "01",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvzvhhslcsslffb32y2g.png"
+        }
+      }
+    },
+    "model": "1.5 PHEV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "LYNK & CO 01 1.5 PHEV",
+    "engineCodes": "BHE15-DFZ",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700711",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "01",
+    "series": {
+      "title": "01",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvzvhhslcsslffb32y2g.png"
+        }
+      }
+    },
+    "model": "1.5 TD (JLH-3G15TD)",
+    "from": "2018/07",
+    "to": "2021/12",
+    "name": "LYNK & CO 01 1.5 TD (JLH-3G15TD)",
+    "engineCodes": "n/a",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700710",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "01",
+    "series": {
+      "title": "01",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvzvhhslcsslffb32y2g.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/01",
+    "to": "n/a",
+    "name": "LYNK & CO 01 EV",
+    "engineCodes": "n/a",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_138665",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "01",
+    "series": {
+      "title": "01",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvzvhhslcsslffb32y2g.png"
+        }
+      }
+    },
+    "model": "HEV",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "LYNK & CO 01 HEV",
+    "engineCodes": "JLH-3G15TB",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132297",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "01",
+    "series": {
+      "title": "01",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvzvhhslcsslffb32y2g.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2018/07",
+    "to": "n/a",
+    "name": "LYNK & CO 01 PHEV",
+    "engineCodes": "B2APHEV, JLH-3G15TD",
+    "kw": "192",
+    "hp": "261",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160293",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "02",
+    "series": {
+      "title": "02",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ol1s5ay2ubbvzddy21cw.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/12",
+    "to": "n/a",
+    "name": "LYNK & CO 02 EV",
+    "engineCodes": "TZ220XSA02, TZ220XYA01",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144045",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "05",
+    "series": {
+      "title": "05",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zv20gulo2jf6cslffx4h.png"
+        }
+      }
+    },
+    "model": "1.5 1.5 PHEV",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "LYNK & CO 05 1.5 1.5 PHEV",
+    "engineCodes": "JLH-3G15TD",
+    "kw": "193",
+    "hp": "262",
+    "ccm": "1477",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801804",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "08",
+    "series": {
+      "title": "08",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gu64ah1sbroa7semi5ig.png"
+        }
+      }
+    },
+    "model": "1.5 TD PHEV",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "LYNK & CO 08 1.5 TD PHEV",
+    "engineCodes": "BHE15-DFZ",
+    "kw": "257",
+    "hp": "349",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156150",
+    "manufacturer": {
+      "title": "LYNK & CO"
+    },
+    "family": "08",
+    "series": {
+      "title": "08",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gu64ah1sbroa7semi5ig.png"
+        }
+      }
+    },
+    "model": "PHEV Napęd na wszystkie koła",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "LYNK & CO 08 PHEV Napęd na wszystkie koła",
+    "engineCodes": "BHE15-BFZ, TZ184XY030, TZ220WY035",
+    "kw": "436",
+    "hp": "593",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

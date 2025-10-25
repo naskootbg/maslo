@@ -1,0 +1,730 @@
+[
+  {
+    "code": "CAR_119512",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "124",
+    "series": {
+      "title": "124 Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vmpwnd8ggle7yxbgzwo0.png"
+        }
+      }
+    },
+    "model": "1.4 (348)",
+    "from": "2016/03",
+    "to": "n/a",
+    "name": "ABARTH 124 Spider 1.4 (348)",
+    "engineCodes": "552 53 268",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_28251",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXD1A)",
+    "from": "2008/08",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXD1A)",
+    "engineCodes": "312 A1.000, 552 53 268",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_1052",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF11, 312.AXF1A)",
+    "from": "2008/08",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXF11, 312.AXF1A)",
+    "engineCodes": "312 A3.000, 312 B3.000",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33667",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF11, 312.AXF1A, 312.AXD1A)",
+    "from": "2008/07",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXF11, 312.AXF1A, 312.AXD1A)",
+    "engineCodes": "312 A1.000, 312 A3.000, 312 B4.000",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58731",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF1A, 312.AXD1A)",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXF1A, 312.AXD1A)",
+    "engineCodes": "312 A3.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_1053",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXT1A)",
+    "from": "2008/08",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXT1A)",
+    "engineCodes": "312 A1.000, 312 A9.000",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120080",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXY11, 312.AXY1A)",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXY11, 312.AXY1A)",
+    "engineCodes": "312 B4.000",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_120081",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXZ11)",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AXZ11)",
+    "engineCodes": "312 B3.000",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_121446",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 / 595 / 695",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iegw1k0v7u9pdsxwvaqh.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AYB11, 312.AYB1A)",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "ABARTH 500 / 595 / 695 1.4 (312.AYB11, 312.AYB1A)",
+    "engineCodes": "312 B6.000",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59698",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXD1A)",
+    "from": "2008/05",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXD1A)",
+    "engineCodes": "312 A1.000",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_59224",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF11, 312.AXF1A)",
+    "from": "2010/06",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXF11, 312.AXF1A)",
+    "engineCodes": "312 A3.000",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_20872",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF1A, 312.AXD1A)",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXF1A, 312.AXD1A)",
+    "engineCodes": "312 A1.000, 312 A3.000, 312 B4.000",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_1054",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXF1A, 312.AXF11, 312.AXD1A)",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXF1A, 312.AXF11, 312.AXD1A)",
+    "engineCodes": "312 A1.000, 312 A3.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_122082",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXY1A, 312.AXY11)",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXY1A, 312.AXY11)",
+    "engineCodes": "312 B4.000",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_121235",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500C",
+    "series": {
+      "title": "500C / 595C / 695C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hktewjy4owuxe9amt9ja.png"
+        }
+      }
+    },
+    "model": "1.4 (312.AXZ1A)",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "ABARTH 500C / 595C / 695C 1.4 (312.AXZ1A)",
+    "engineCodes": "312 B3.000",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_152403",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500E",
+    "series": {
+      "title": "500E Convertible (332_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjzltbfesarzkvjyes7o.png"
+        }
+      }
+    },
+    "model": "Scorpionissima",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "ABARTH 500E Convertible (332_) Scorpionissima",
+    "engineCodes": "n/a",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_152402",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "500E",
+    "series": {
+      "title": "500E Hatchback (332_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wh7qqudgtfqqq7kytrxl.png"
+        }
+      }
+    },
+    "model": "Scorpionissima",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "ABARTH 500E Hatchback (332_) Scorpionissima",
+    "engineCodes": "463 54 481",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_160058",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "600e",
+    "series": {
+      "title": "600e (365)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvlnesyi07pxyv67txm0.png"
+        }
+      }
+    },
+    "model": "SCORPIONISSIMA (365)",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "ABARTH 600e (365) SCORPIONISSIMA (365)",
+    "engineCodes": "n/a",
+    "kw": "207",
+    "hp": "282",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160053",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "600e",
+    "series": {
+      "title": "600e (365)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvlnesyi07pxyv67txm0.png"
+        }
+      }
+    },
+    "model": "TURISMO",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "ABARTH 600e (365) TURISMO",
+    "engineCodes": "n/a",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_23484",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "GRANDE",
+    "series": {
+      "title": "GRANDE PUNTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixonejugpiqwnsrlxg5b.png"
+        }
+      }
+    },
+    "model": "1.4 (199.AXN1B)",
+    "from": "2007/07",
+    "to": "2010/06",
+    "name": "ABARTH GRANDE PUNTO 1.4 (199.AXN1B)",
+    "engineCodes": "199 A8.000",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33668",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "GRANDE",
+    "series": {
+      "title": "GRANDE PUNTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ixonejugpiqwnsrlxg5b.png"
+        }
+      }
+    },
+    "model": "1.4 ESSEESSE / SUPERSPORT (199.AXX1B)",
+    "from": "2008/05",
+    "to": "2010/06",
+    "name": "ABARTH GRANDE PUNTO 1.4 ESSEESSE / SUPERSPORT (199.AXX1B)",
+    "engineCodes": "199 A8.000",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_1060",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "PUNTO",
+    "series": {
+      "title": "PUNTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p0jbzgb3kmp99zmvmoy2.png"
+        }
+      }
+    },
+    "model": "1.4 (199.AXX1B)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "ABARTH PUNTO 1.4 (199.AXX1B)",
+    "engineCodes": "955 A8.000",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_56931",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "PUNTO",
+    "series": {
+      "title": "PUNTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p0jbzgb3kmp99zmvmoy2.png"
+        }
+      }
+    },
+    "model": "1.4 SUPERSPORT (199.AXX1B)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "ABARTH PUNTO 1.4 SUPERSPORT (199.AXX1B)",
+    "engineCodes": "955 A8.000",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129101",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "PUNTO",
+    "series": {
+      "title": "PUNTO EVO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wchupggeqbbcqq6lgglv.png"
+        }
+      }
+    },
+    "model": "1.4 (199.AXX1B)",
+    "from": "2009/10",
+    "to": "2012/02",
+    "name": "ABARTH PUNTO EVO 1.4 (199.AXX1B)",
+    "engineCodes": "955 A8.000",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14518",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "RITMO",
+    "series": {
+      "title": "RITMO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vjv3dhbt8u10kunto91a.png"
+        }
+      }
+    },
+    "model": "125 TC 2.0 (138.A_)",
+    "from": "1981/11",
+    "to": "1987/12",
+    "name": "ABARTH RITMO 125 TC 2.0 (138.A_)",
+    "engineCodes": "138 AR1.000",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2589",
+    "manufacturer": {
+      "title": "ABARTH"
+    },
+    "family": "RITMO",
+    "series": {
+      "title": "RITMO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vjv3dhbt8u10kunto91a.png"
+        }
+      }
+    },
+    "model": "130 TC 2.0 (138.A_, 138.A)",
+    "from": "1983/04",
+    "to": "1987/12",
+    "name": "ABARTH RITMO 130 TC 2.0 (138.A_, 138.A)",
+    "engineCodes": "138 AR2.000",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

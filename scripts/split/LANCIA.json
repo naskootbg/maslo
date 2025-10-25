@@ -1,0 +1,7562 @@
+[
+  {
+    "code": "CAR_2646",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "A",
+    "series": {
+      "title": "A 112",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bwdzovetjogvslsvyuop.png"
+        }
+      }
+    },
+    "model": "0.9 Junior (A112B/2)",
+    "from": "1981/03",
+    "to": "1986/06",
+    "name": "LANCIA A 112 0.9 Junior (A112B/2)",
+    "engineCodes": "A112 A.000, A112 A5.000, A112 B2.000",
+    "kw": "29",
+    "hp": "40",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4709",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "A",
+    "series": {
+      "title": "A 112",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bwdzovetjogvslsvyuop.png"
+        }
+      }
+    },
+    "model": "1.0 Abarth (A112B2/5)",
+    "from": "1978/03",
+    "to": "1984/02",
+    "name": "LANCIA A 112 1.0 Abarth (A112B2/5)",
+    "engineCodes": "A112 A2.000",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1050",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2648",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "A",
+    "series": {
+      "title": "A 112",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bwdzovetjogvslsvyuop.png"
+        }
+      }
+    },
+    "model": "1.0 LX (A112)",
+    "from": "1984/03",
+    "to": "1986/12",
+    "name": "LANCIA A 112 1.0 LX (A112)",
+    "engineCodes": "A112 B1.000",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "965",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3213",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ARDEA",
+    "series": {
+      "title": "ARDEA Berlina",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/metj4ur0xsbe2zasbq1v.png"
+        }
+      }
+    },
+    "model": "0.9 (AR)",
+    "from": "1939/12",
+    "to": "1949/11",
+    "name": "LANCIA ARDEA Berlina 0.9 (AR)",
+    "engineCodes": "100, 100A",
+    "kw": "21",
+    "hp": "29",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3403",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ARDEA",
+    "series": {
+      "title": "ARDEA Berlina",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/metj4ur0xsbe2zasbq1v.png"
+        }
+      }
+    },
+    "model": "0.9 (AR)",
+    "from": "1949/11",
+    "to": "1952/12",
+    "name": "LANCIA ARDEA Berlina 0.9 (AR)",
+    "engineCodes": "100B",
+    "kw": "22",
+    "hp": "30",
+    "ccm": "903",
+    "liters": "0.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15141",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btybqtx24zypz1oap3kb.png"
+        }
+      }
+    },
+    "model": "1400 (828AB2)",
+    "from": "1973/08",
+    "to": "1976/07",
+    "name": "LANCIA BETA (828_) 1400 (828AB2)",
+    "engineCodes": "828 A2.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1438",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7622",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btybqtx24zypz1oap3kb.png"
+        }
+      }
+    },
+    "model": "1600 (828CB0, 828AB0)",
+    "from": "1973/08",
+    "to": "1982/07",
+    "name": "LANCIA BETA (828_) 1600 (828CB0, 828AB0)",
+    "engineCodes": "828 B.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15142",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btybqtx24zypz1oap3kb.png"
+        }
+      }
+    },
+    "model": "1800 (828AB1)",
+    "from": "1973/08",
+    "to": "1976/07",
+    "name": "LANCIA BETA (828_) 1800 (828AB1)",
+    "engineCodes": "828 A1.000",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15137",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btybqtx24zypz1oap3kb.png"
+        }
+      }
+    },
+    "model": "2000 (828CB1)",
+    "from": "1978/07",
+    "to": "1982/07",
+    "name": "LANCIA BETA (828_) 2000 (828CB1)",
+    "engineCodes": "828 B1.000",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_122248",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "1300 (828BC_)",
+    "from": "1977/07",
+    "to": "1981/01",
+    "name": "LANCIA BETA Coupe (828_) 1300 (828BC_)",
+    "engineCodes": "n/a",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7586",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "1300 (828BC3)",
+    "from": "1981/12",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 1300 (828BC3)",
+    "engineCodes": "828 D3.000",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1367",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7581",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "1600 (828BC0)",
+    "from": "1976/04",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 1600 (828BC0)",
+    "engineCodes": "828 B.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_116427",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "1800 (828AC1, 828BF)",
+    "from": "1974/09",
+    "to": "1976/12",
+    "name": "LANCIA BETA Coupe (828_) 1800 (828AC1, 828BF)",
+    "engineCodes": "828 A1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7592",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "2000 (828.BC)",
+    "from": "1976/04",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 2000 (828.BC)",
+    "engineCodes": "828 B1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7589",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "2000 (828BC_)",
+    "from": "1981/01",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 2000 (828BC_)",
+    "engineCodes": "828 B1.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1991",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7594",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (828.BC)",
+    "from": "1981/12",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 2000 i.e. (828.BC)",
+    "engineCodes": "828 B4.000",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7595",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Coupe (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ubbfojuswrrkqjhatqhp.png"
+        }
+      }
+    },
+    "model": "2000 VX (828.BC)",
+    "from": "1983/07",
+    "to": "1984/12",
+    "name": "LANCIA BETA Coupe (828_) 2000 VX (828.BC)",
+    "engineCodes": "828 B7.000",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_13283",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA H.P.E. (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqmri8wvb9aljwwmypn3.png"
+        }
+      }
+    },
+    "model": "1600 (828BF0)",
+    "from": "1980/08",
+    "to": "1984/09",
+    "name": "LANCIA BETA H.P.E. (828_) 1600 (828BF0)",
+    "engineCodes": "828 B.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7598",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA H.P.E. (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqmri8wvb9aljwwmypn3.png"
+        }
+      }
+    },
+    "model": "2000 (828.BF)",
+    "from": "1979/04",
+    "to": "1984/09",
+    "name": "LANCIA BETA H.P.E. (828_) 2000 (828.BF)",
+    "engineCodes": "828 B1.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7601",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA H.P.E. (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqmri8wvb9aljwwmypn3.png"
+        }
+      }
+    },
+    "model": "2000 (828.BF)",
+    "from": "1976/05",
+    "to": "1978/05",
+    "name": "LANCIA BETA H.P.E. (828_) 2000 (828.BF)",
+    "engineCodes": "828 B1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2660",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA H.P.E. (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqmri8wvb9aljwwmypn3.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (828BF)",
+    "from": "1981/05",
+    "to": "1984/09",
+    "name": "LANCIA BETA H.P.E. (828_) 2000 i.e. (828BF)",
+    "engineCodes": "828 B4.000",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7602",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA H.P.E. (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aqmri8wvb9aljwwmypn3.png"
+        }
+      }
+    },
+    "model": "2000 Volumex (828.BF)",
+    "from": "1983/07",
+    "to": "1984/09",
+    "name": "LANCIA BETA H.P.E. (828_) 2000 Volumex (828.BF)",
+    "engineCodes": "828 B7.000",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15139",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Saloon (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnykftitevtaricmxokq.png"
+        }
+      }
+    },
+    "model": "1300 (828CB3)",
+    "from": "1976/04",
+    "to": "1982/07",
+    "name": "LANCIA BETA Saloon (828_) 1300 (828CB3)",
+    "engineCodes": "n/a",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15138",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Saloon (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnykftitevtaricmxokq.png"
+        }
+      }
+    },
+    "model": "2000 (828CB1)",
+    "from": "1976/04",
+    "to": "1978/07",
+    "name": "LANCIA BETA Saloon (828_) 2000 (828CB1)",
+    "engineCodes": "828 B1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15136",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Spider (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/org4dewt9f9ciscy7s7a.png"
+        }
+      }
+    },
+    "model": "1600 (828BS0)",
+    "from": "1976/05",
+    "to": "1986/10",
+    "name": "LANCIA BETA Spider (828_) 1600 (828BS0)",
+    "engineCodes": "828 B.000",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_150986",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Spider (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/org4dewt9f9ciscy7s7a.png"
+        }
+      }
+    },
+    "model": "1.8 1800",
+    "from": "1975/05",
+    "to": "1976/12",
+    "name": "LANCIA BETA Spider (828_) 1.8 1800",
+    "engineCodes": "828 A1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_7611",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Spider (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/org4dewt9f9ciscy7s7a.png"
+        }
+      }
+    },
+    "model": "2000 (828BS1)",
+    "from": "1979/04",
+    "to": "1986/10",
+    "name": "LANCIA BETA Spider (828_) 2000 (828BS1)",
+    "engineCodes": "828 B1.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_7612",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "BETA",
+    "series": {
+      "title": "BETA Spider (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/org4dewt9f9ciscy7s7a.png"
+        }
+      }
+    },
+    "model": "2000 (828BS1)",
+    "from": "1976/05",
+    "to": "1979/11",
+    "name": "LANCIA BETA Spider (828_) 2000 (828BS1)",
+    "engineCodes": "828 B1.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Targa"
+  },
+  {
+    "code": "CAR_11288",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.6 16V (835EI)",
+    "from": "1996/01",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.6 16V (835EI)",
+    "engineCodes": "182 A4.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15042",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (835AA)",
+    "from": "1989/08",
+    "to": "1994/06",
+    "name": "LANCIA DEDRA (835_) 1.6 i.e. (835AA)",
+    "engineCodes": "835 A1.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2695",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (835AB)",
+    "from": "1989/08",
+    "to": "1993/03",
+    "name": "LANCIA DEDRA (835_) 1.6 i.e. (835AB)",
+    "engineCodes": "835 A1.046",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2693",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (835AN)",
+    "from": "1993/04",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.6 i.e. (835AN)",
+    "engineCodes": "835 C1.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3831",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.6 LE Cat (835EB)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.6 LE Cat (835EB)",
+    "engineCodes": "159 B9.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5563",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 16V LE (835FG)",
+    "from": "1996/03",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.8 16V LE (835FG)",
+    "engineCodes": "182 A2.000",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5564",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 GT 16V (835EH)",
+    "from": "1996/03",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.8 GT 16V (835EH)",
+    "engineCodes": "183 A1.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15041",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (835AC, 835BC)",
+    "from": "1989/09",
+    "to": "1994/06",
+    "name": "LANCIA DEDRA (835_) 1.8 i.e. (835AC, 835BC)",
+    "engineCodes": "835 A2.000",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3833",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (835AT)",
+    "from": "1993/08",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.8 i.e. (835AT)",
+    "engineCodes": "835 C5.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2696",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (835BD, 835AD)",
+    "from": "1989/09",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.8 i.e. (835BD, 835AD)",
+    "engineCodes": "835 A2.046",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3830",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (835FA)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.8 i.e. (835FA)",
+    "engineCodes": "836 A5.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2692",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "1.9 TDS (835EE, 835EF)",
+    "from": "1989/04",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 1.9 TDS (835EE, 835EF)",
+    "engineCodes": "160 D1.000, 835 A4.000, 835 A4.046",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1929",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3832",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 16V (835ED)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 2.0 16V (835ED)",
+    "engineCodes": "836 A3.000",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2699",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 HF Integrale (835AP)",
+    "from": "1990/11",
+    "to": "1994/07",
+    "name": "LANCIA DEDRA (835_) 2.0 HF Integrale (835AP)",
+    "engineCodes": "835 A7.046",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15040",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 i.e. (835AI)",
+    "from": "1989/09",
+    "to": "1992/07",
+    "name": "LANCIA DEDRA (835_) 2.0 i.e. (835AI)",
+    "engineCodes": "835 A5.000",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2697",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 i.e. (835AL)",
+    "from": "1989/09",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 2.0 i.e. (835AL)",
+    "engineCodes": "835 A5.046",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4707",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 i.e. Turbo (835AR)",
+    "from": "1991/04",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA (835_) 2.0 i.e. Turbo (835AR)",
+    "engineCodes": "835 A8.046",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15036",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 i.e. Turbo Integrale (835AO)",
+    "from": "1990/04",
+    "to": "1991/08",
+    "name": "LANCIA DEDRA (835_) 2.0 i.e. Turbo Integrale (835AO)",
+    "engineCodes": "835 A7.000",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15035",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hxbiudu64cwihsh2ahko.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo (835AQ)",
+    "from": "1990/11",
+    "to": "1994/06",
+    "name": "LANCIA DEDRA (835_) 2.0 Turbo (835AQ)",
+    "engineCodes": "835 A8.000",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11859",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.6 16V (835EI)",
+    "from": "1996/01",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.6 16V (835EI)",
+    "engineCodes": "182 A4.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4750",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.6 (835EB)",
+    "from": "1994/10",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.6 (835EB)",
+    "engineCodes": "159 B9.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_5565",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.8 16V LE (835FG)",
+    "from": "1996/03",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.8 16V LE (835FG)",
+    "engineCodes": "182 A2.000",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_5566",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.8 GT 16V (835EH)",
+    "from": "1996/03",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.8 GT 16V (835EH)",
+    "engineCodes": "183 A1.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3834",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (835FA)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.8 i.e. (835FA)",
+    "engineCodes": "836 A5.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3837",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "1.9 TDS (835EE, 835EF)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 1.9 TDS (835EE, 835EF)",
+    "engineCodes": "160 D1.000, 835 A4.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1929",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3835",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "2.0 16V (835ED)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 2.0 16V (835ED)",
+    "engineCodes": "836 A3.000",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3836",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DEDRA",
+    "series": {
+      "title": "DEDRA SW (835_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lchmkjmjrw9ikblpmkqb.png"
+        }
+      }
+    },
+    "model": "2.0 Integrale (835ED)",
+    "from": "1994/07",
+    "to": "1999/07",
+    "name": "LANCIA DEDRA SW (835_) 2.0 Integrale (835ED)",
+    "engineCodes": "836 A3.000",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15019",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.1 (831AB.015)",
+    "from": "1986/01",
+    "to": "1990/12",
+    "name": "LANCIA DELTA I (831_) 1.1 (831AB.015)",
+    "engineCodes": "831 B8.000",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "1116",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2668",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.3 (831AB.011)",
+    "from": "1979/09",
+    "to": "1992/08",
+    "name": "LANCIA DELTA I (831_) 1.3 (831AB.011)",
+    "engineCodes": "831 A2.000, 831 B.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1301",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2669",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.5 (831AB.025)",
+    "from": "1979/09",
+    "to": "1992/12",
+    "name": "LANCIA DELTA I (831_) 1.5 (831AB.025)",
+    "engineCodes": "831 A1.000, 831 B1.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2671",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 GT (831AB.06)",
+    "from": "1982/11",
+    "to": "1986/04",
+    "name": "LANCIA DELTA I (831_) 1.6 GT (831AB.06)",
+    "engineCodes": "831 A4.000",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2670",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 GT i.e. (831AB.010)",
+    "from": "1987/05",
+    "to": "1992/08",
+    "name": "LANCIA DELTA I (831_) 1.6 GT i.e. (831AB.010)",
+    "engineCodes": "149 C2.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7635",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 GT i.e. (831AB.016)",
+    "from": "1986/08",
+    "to": "1988/08",
+    "name": "LANCIA DELTA I (831_) 1.6 GT i.e. (831AB.016)",
+    "engineCodes": "831 B7.000",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8556",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 HF Turbo",
+    "from": "1986/08",
+    "to": "1993/05",
+    "name": "LANCIA DELTA I (831_) 1.6 HF Turbo",
+    "engineCodes": "n/a",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7613",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 HF Turbo (831AB.0)",
+    "from": "1983/10",
+    "to": "1986/12",
+    "name": "LANCIA DELTA I (831_) 1.6 HF Turbo (831AB.0)",
+    "engineCodes": "831 A7.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7636",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 HF Turbo (831AB.020)",
+    "from": "1986/08",
+    "to": "1988/08",
+    "name": "LANCIA DELTA I (831_) 1.6 HF Turbo (831AB.020)",
+    "engineCodes": "831 B3.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2672",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.6 HF Turbo (831AB.020S)",
+    "from": "1987/04",
+    "to": "1989/03",
+    "name": "LANCIA DELTA I (831_) 1.6 HF Turbo (831AB.020S)",
+    "engineCodes": "831 B7.046",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7637",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "1.9 Turbo DS (831AB.021)",
+    "from": "1986/10",
+    "to": "1989/12",
+    "name": "LANCIA DELTA I (831_) 1.9 Turbo DS (831AB.021)",
+    "engineCodes": "831 D1.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1929",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2676",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "2.0 16V HF Evo Integrale (831AB.027)",
+    "from": "1993/06",
+    "to": "1994/01",
+    "name": "LANCIA DELTA I (831_) 2.0 16V HF Evo Integrale (831AB.027)",
+    "engineCodes": "831 E5.000, 831 E5.046",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2674",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "2.0 16V HF Integrale (831AB.026)",
+    "from": "1989/03",
+    "to": "1991/09",
+    "name": "LANCIA DELTA I (831_) 2.0 16V HF Integrale (831AB.026)",
+    "engineCodes": "831 D5.000",
+    "kw": "144",
+    "hp": "196",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7638",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "2.0 HF Integrale (831AB.019)",
+    "from": "1986/11",
+    "to": "1988/08",
+    "name": "LANCIA DELTA I (831_) 2.0 HF Integrale (831AB.019)",
+    "engineCodes": "831 B5.000",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2673",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "2.0 HF Integrale (831AB.024)",
+    "from": "1987/10",
+    "to": "1991/12",
+    "name": "LANCIA DELTA I (831_) 2.0 HF Integrale (831AB.024)",
+    "engineCodes": "831 C5.000",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2675",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA I (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ggnkctwabvx7rwzlftho.png"
+        }
+      }
+    },
+    "model": "2.0 HF Integrale (831AB.024S, 831AB.028)",
+    "from": "1986/12",
+    "to": "1992/12",
+    "name": "LANCIA DELTA I (831_) 2.0 HF Integrale (831AB.024S, 831AB.028)",
+    "engineCodes": "831 C5.046",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3828",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.4 i.e. (836AF, 836AH)",
+    "from": "1994/10",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.4 i.e. (836AF, 836AH)",
+    "engineCodes": "160 A1.046, 836 A4.000",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1372",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5733",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. 16V (836AO)",
+    "from": "1996/01",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.6 i.e. 16V (836AO)",
+    "engineCodes": "182 A4.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2700",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (836AD)",
+    "from": "1993/06",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.6 i.e. (836AD)",
+    "engineCodes": "835 C1.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5560",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (836AP)",
+    "from": "1996/03",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.6 i.e. (836AP)",
+    "engineCodes": "182 A6.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5561",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. 16V (836AQ)",
+    "from": "1996/03",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.8 i.e. 16V (836AQ)",
+    "engineCodes": "182 A2.000",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5562",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. 16V GT (836AR)",
+    "from": "1996/03",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.8 i.e. 16V GT (836AR)",
+    "engineCodes": "183 A1.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2702",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (836AE)",
+    "from": "1993/06",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.8 i.e. (836AE)",
+    "engineCodes": "835 C2.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3829",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.8 i.e. (836AG, 836AL)",
+    "from": "1994/07",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.8 i.e. (836AG, 836AL)",
+    "engineCodes": "835 C4.000, 836 A6.000, 836 C4.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1756",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3827",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "1.9 TD (836AM, 836AN)",
+    "from": "1994/10",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 1.9 TD (836AM, 836AN)",
+    "engineCodes": "160 D1.000, 835 A4.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1929",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2703",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "2.0 16V (836AA, 836CA)",
+    "from": "1993/06",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 2.0 16V (836AA, 836CA)",
+    "engineCodes": "836 A3.000",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2706",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "2.0 16V Turbo (836AB)",
+    "from": "1993/06",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 2.0 16V Turbo (836AB)",
+    "engineCodes": "836 A2.000",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11846",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA II (836_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jkx6myrrimk1thsgisgc.png"
+        }
+      }
+    },
+    "model": "2.0 16V Turbo (836AS)",
+    "from": "1996/07",
+    "to": "1999/08",
+    "name": "LANCIA DELTA II (836_) 2.0 16V Turbo (836AS)",
+    "engineCodes": "175 A4.000",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33796",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.4 16V (844.AXL1A)",
+    "from": "2010/07",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.4 16V (844.AXL1A)",
+    "engineCodes": "198 A7.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28134",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.4 (844.AXA1A)",
+    "from": "2008/09",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.4 (844.AXA1A)",
+    "engineCodes": "198 A4.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28135",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.4 (844.AXB1A)",
+    "from": "2008/09",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.4 (844.AXB1A)",
+    "engineCodes": "198 A1.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13958",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.4 Bifuel (844.AXA1A)",
+    "from": "2011/07",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.4 Bifuel (844.AXA1A)",
+    "engineCodes": "198 A4.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28136",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.6 D Multijet (844.AXC11, 844.AXC1A)",
+    "from": "2008/09",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.6 D Multijet (844.AXC11, 844.AXC1A)",
+    "engineCodes": "198 A2.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9365",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.6 D Multijet (844.AXF11, 844.AXF1A)",
+    "from": "2008/08",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.6 D Multijet (844.AXF11, 844.AXF1A)",
+    "engineCodes": "955 A4.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9716",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.6 D Multijet (844.AXP1A)",
+    "from": "2011/04",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.6 D Multijet (844.AXP1A)",
+    "engineCodes": "844 A3.000",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28139",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.8 (844.AXH12)",
+    "from": "2009/01",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.8 (844.AXH12)",
+    "engineCodes": "939 B1.000",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1742",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28137",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "1.9 D Multijet (844.AXE1A)",
+    "from": "2009/01",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 1.9 D Multijet (844.AXE1A)",
+    "engineCodes": "844 A1.000",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28138",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "2.0 D Multijet (844.AXD1A, 844.AXM1A)",
+    "from": "2008/09",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 2.0 D Multijet (844.AXD1A, 844.AXM1A)",
+    "engineCodes": "198 A5.000, 198 A8.000",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10985",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA III (844_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krryfhfiyfr19c6vc8pk.png"
+        }
+      }
+    },
+    "model": "2.0 D Multijet (844.AXG1A, 844.AXN1A)",
+    "from": "2008/09",
+    "to": "2014/08",
+    "name": "LANCIA DELTA III (844_) 2.0 D Multijet (844.AXG1A, 844.AXN1A)",
+    "engineCodes": "844 A2.000",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_55250",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "FLAVIA",
+    "series": {
+      "title": "FLAVIA Convertible (JS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tpgzljmrwtryrmbpmmsw.png"
+        }
+      }
+    },
+    "model": "2.4 (JK, JS)",
+    "from": "2012/03",
+    "to": "2014/12",
+    "name": "LANCIA FLAVIA Convertible (JS_) 2.4 (JK, JS)",
+    "engineCodes": "EDG",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2360",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_7643",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "FULVIA",
+    "series": {
+      "title": "FULVIA Coupe (818_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rfbton4ou2anbyddzihu.png"
+        }
+      }
+    },
+    "model": "1.3 (818.630, 818.650)",
+    "from": "1968/09",
+    "to": "1975/07",
+    "name": "LANCIA FULVIA Coupe (818_) 1.3 (818.630, 818.650)",
+    "engineCodes": "138 B.100",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7641",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "GAMMA",
+    "series": {
+      "title": "GAMMA (830_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sr21qmapuszdtghsln0o.png"
+        }
+      }
+    },
+    "model": "2500 (830AB.0)",
+    "from": "1978/03",
+    "to": "1986/10",
+    "name": "LANCIA GAMMA (830_) 2500 (830AB.0)",
+    "engineCodes": "830 A.000, 830 A4.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2484",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7642",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "GAMMA",
+    "series": {
+      "title": "GAMMA Coupe (830_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p62yib8y7vahsxtgtqyx.png"
+        }
+      }
+    },
+    "model": "2500 (830AC_)",
+    "from": "1977/09",
+    "to": "1986/10",
+    "name": "LANCIA GAMMA Coupe (830_) 2500 (830AC_)",
+    "engineCodes": "830 A.000, 830 A4.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2484",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4761",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.0 16V Turbo (838AB1AA)",
+    "from": "1995/02",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.0 16V Turbo (838AB1AA)",
+    "engineCodes": "838 A4.000",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3838",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.0 20V (838AA1AA)",
+    "from": "1994/10",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.0 20V (838AA1AA)",
+    "engineCodes": "838 A1.000",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5735",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.0 20V (838AG1AA, 838AG11A)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.0 20V (838AG1AA, 838AG11A)",
+    "engineCodes": "838 A6.000",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9473",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.0 20V Turbo (838AM1AA)",
+    "from": "1998/06",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.0 20V Turbo (838AM1AA)",
+    "engineCodes": "175 A3.000",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3839",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.4 20V (838AC1AA, 838AC11A)",
+    "from": "1994/08",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.4 20V (838AC1AA, 838AC11A)",
+    "engineCodes": "838 A2.000, 838 A2.027",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9476",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (838AL1AA)",
+    "from": "1998/06",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.4 JTD (838AL1AA)",
+    "engineCodes": "838 A8.000",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3841",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "2.4 T.DS (838AE1AA, 838AH1AA)",
+    "from": "1994/08",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 2.4 T.DS (838AE1AA, 838AH1AA)",
+    "engineCodes": "838 A3.000, 838 A7.000",
+    "kw": "91",
+    "hp": "124",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3840",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oiwl5gbhmrndflef8avs.png"
+        }
+      }
+    },
+    "model": "3.0 24V (838AD1AA, 838AD11A, 838XD1AA, 838ZD1AA)",
+    "from": "1994/10",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA (838_) 3.0 24V (838AD1AA, 838AD11A, 838XD1AA, 838ZD1AA)",
+    "engineCodes": "838 B.000",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7802",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA Coupe (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uhgrtbvobhmpwudwfeuk.png"
+        }
+      }
+    },
+    "model": "2.0 16V Turbo (838CB)",
+    "from": "1996/11",
+    "to": "2001/03",
+    "name": "LANCIA KAPPA Coupe (838_) 2.0 16V Turbo (838CB)",
+    "engineCodes": "838 A4.000",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9474",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA Coupe (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uhgrtbvobhmpwudwfeuk.png"
+        }
+      }
+    },
+    "model": "2.0 20V Turbo (838CM)",
+    "from": "1998/06",
+    "to": "2001/03",
+    "name": "LANCIA KAPPA Coupe (838_) 2.0 20V Turbo (838CM)",
+    "engineCodes": "175 A3.000",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7803",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA Coupe (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uhgrtbvobhmpwudwfeuk.png"
+        }
+      }
+    },
+    "model": "2.4 20V (838CC)",
+    "from": "1996/11",
+    "to": "2001/03",
+    "name": "LANCIA KAPPA Coupe (838_) 2.4 20V (838CC)",
+    "engineCodes": "838 A2.000",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7804",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA Coupe (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uhgrtbvobhmpwudwfeuk.png"
+        }
+      }
+    },
+    "model": "3.0 24V (838CD, 838CD11A)",
+    "from": "1996/09",
+    "to": "2001/03",
+    "name": "LANCIA KAPPA Coupe (838_) 3.0 24V (838CD, 838CD11A)",
+    "engineCodes": "838 B.000",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7797",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.0 16V Turbo (838BB1AA)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.0 16V Turbo (838BB1AA)",
+    "engineCodes": "838 A4.000",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7800",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.0 20V (838BG1AA)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.0 20V (838BG1AA)",
+    "engineCodes": "838 A6.000",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9475",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.0 20V Turbo (838BM1AA)",
+    "from": "1998/06",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.0 20V Turbo (838BM1AA)",
+    "engineCodes": "175 A3.000",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7798",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.4 20V (838BC1AA, 838BC11A)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.4 20V (838BC1AA, 838BC11A)",
+    "engineCodes": "838 A2.000",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9477",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (838BL1AA)",
+    "from": "1998/06",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.4 JTD (838BL1AA)",
+    "engineCodes": "838 A8.000",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7801",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "2.4 T.DS (838BH1AA)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 2.4 T.DS (838BH1AA)",
+    "engineCodes": "838 A3.000, 838 A7.000",
+    "kw": "91",
+    "hp": "124",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7799",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "KAPPA",
+    "series": {
+      "title": "KAPPA SW (838_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oojlngdhcotvgfiwje5l.png"
+        }
+      }
+    },
+    "model": "3.0 24V (838BD11A)",
+    "from": "1996/07",
+    "to": "2001/10",
+    "name": "LANCIA KAPPA SW (838_) 3.0 24V (838BD11A)",
+    "engineCodes": "838 B.000",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_27898",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/10",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 1.6",
+    "engineCodes": "182 B6.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11768",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.6 16V (839AXA1A)",
+    "from": "1999/07",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 1.6 16V (839AXA1A)",
+    "engineCodes": "182 A4.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11769",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.8 16V (839AXB1A, 839AXG1A)",
+    "from": "1999/07",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 1.8 16V (839AXB1A, 839AXG1A)",
+    "engineCodes": "839 A4.000, 839 A7.000, 839 A9.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11771",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839AXD1A)",
+    "from": "1999/07",
+    "to": "2000/09",
+    "name": "LANCIA LYBRA (839_) 1.9 JTD (839AXD1A)",
+    "engineCodes": "AR 32302",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15682",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839AXI1A)",
+    "from": "2000/09",
+    "to": "2001/05",
+    "name": "LANCIA LYBRA (839_) 1.9 JTD (839AXI1A)",
+    "engineCodes": "AR 37101",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16587",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839.AXI1A, 839.AXN1A, 839.CXL1A)",
+    "from": "2001/05",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 1.9 JTD (839.AXI1A, 839.AXN1A, 839.CXL1A)",
+    "engineCodes": "937 A2.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11770",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.0 20V (839AXC11, 839AXC1A)",
+    "from": "1999/07",
+    "to": "2000/09",
+    "name": "LANCIA LYBRA (839_) 2.0 20V (839AXC11, 839AXC1A)",
+    "engineCodes": "182 B7.000",
+    "kw": "113",
+    "hp": "154",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15676",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.0 20V (839AXH1A)",
+    "from": "2000/09",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 2.0 20V (839AXH1A)",
+    "engineCodes": "185 A8.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28808",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.4 20V (839.CXM1A)",
+    "from": "2001/10",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 2.4 20V (839.CXM1A)",
+    "engineCodes": "192 A2.000",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16833",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839.AXE1A)",
+    "from": "2002/05",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA (839_) 2.4 JTD (839.AXE1A)",
+    "engineCodes": "841 C.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11772",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839AXE1A)",
+    "from": "1999/07",
+    "to": "2001/02",
+    "name": "LANCIA LYBRA (839_) 2.4 JTD (839AXE1A)",
+    "engineCodes": "839 A5.000, AR 32501",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15679",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfowncoxucfyukbktnet.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839AXL1A)",
+    "from": "2000/09",
+    "to": "2002/05",
+    "name": "LANCIA LYBRA (839_) 2.4 JTD (839AXL1A)",
+    "engineCodes": "839 A6.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11773",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.6 16V (839BXA1A)",
+    "from": "1999/07",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 1.6 16V (839BXA1A)",
+    "engineCodes": "182 A4.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1581",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_27899",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.6 (839.BXF1A)",
+    "from": "2000/10",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 1.6 (839.BXF1A)",
+    "engineCodes": "182 B6.000",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11774",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.8 16V (839BXB1A, 839BXG1A)",
+    "from": "1999/07",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 1.8 16V (839BXB1A, 839BXG1A)",
+    "engineCodes": "839 A4.000, 839 A7.000",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1747",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11776",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839BXD1A)",
+    "from": "1999/07",
+    "to": "2001/09",
+    "name": "LANCIA LYBRA SW (839_) 1.9 JTD (839BXD1A)",
+    "engineCodes": "AR 32302",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15683",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839BXI1A)",
+    "from": "2000/09",
+    "to": "2001/05",
+    "name": "LANCIA LYBRA SW (839_) 1.9 JTD (839BXI1A)",
+    "engineCodes": "AR 37101",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16588",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "1.9 JTD (839.BXI1A, 839.BXN1A, 839.CXL1A)",
+    "from": "2001/05",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 1.9 JTD (839.BXI1A, 839.BXN1A, 839.CXL1A)",
+    "engineCodes": "937 A2.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11775",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "2.0 20V (839BXC11, 839BXC1A)",
+    "from": "1999/07",
+    "to": "2000/09",
+    "name": "LANCIA LYBRA SW (839_) 2.0 20V (839BXC11, 839BXC1A)",
+    "engineCodes": "182 B7.000",
+    "kw": "113",
+    "hp": "154",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15678",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "2.0 20V (839BXH1A)",
+    "from": "2000/09",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 2.0 20V (839BXH1A)",
+    "engineCodes": "185 A8.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16834",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839.BXE1A)",
+    "from": "2002/05",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 2.4 JTD (839.BXE1A)",
+    "engineCodes": "841 C.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11777",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839BXE1A)",
+    "from": "1999/10",
+    "to": "2000/09",
+    "name": "LANCIA LYBRA SW (839_) 2.4 JTD (839BXE1A)",
+    "engineCodes": "839 A5.000, AR 32501",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15680",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "LYBRA",
+    "series": {
+      "title": "LYBRA SW (839_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ox2h30kvcfqlf4spt15t.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (839BXL1A)",
+    "from": "2000/09",
+    "to": "2005/10",
+    "name": "LANCIA LYBRA SW (839_) 2.4 JTD (839BXL1A)",
+    "engineCodes": "839 A6.000",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18251",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (350.AXB11, 350.AXB1A)",
+    "from": "2004/10",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.3 D Multijet (350.AXB11, 350.AXB1A)",
+    "engineCodes": "188 A9.000",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23357",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (350.AXG11, 350.AXG1A)",
+    "from": "2006/09",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.3 D Multijet (350.AXG11, 350.AXG1A)",
+    "engineCodes": "199 A3.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_33592",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (350.AXM11, 350.AXM1A, 350.AXI1A)",
+    "from": "2009/03",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.3 D Multijet (350.AXM11, 350.AXM1A, 350.AXI1A)",
+    "engineCodes": "199 B1.000",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_18326",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.4 (350.AXA11, 350.AXA1A)",
+    "from": "2004/10",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.4 (350.AXA11, 350.AXA1A)",
+    "engineCodes": "843 A 1.000",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_9366",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.4 (350.AXE1A)",
+    "from": "2007/10",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.4 (350.AXE1A)",
+    "engineCodes": "192 B2.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_18980",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.4 (350.AXF1A)",
+    "from": "2005/09",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.4 (350.AXF1A)",
+    "engineCodes": "350 A1.000",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_9260",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.4 LPG (350.AXF1A)",
+    "from": "2010/11",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.4 LPG (350.AXF1A)",
+    "engineCodes": "350 A1.000",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_28599",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.6 D Multijet (350.AXH1A)",
+    "from": "2008/07",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.6 D Multijet (350.AXH1A)",
+    "engineCodes": "350 A2.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_3252",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.6 D Multijet (350.AXL1A, 350.AXH1A)",
+    "from": "2008/07",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.6 D Multijet (350.AXL1A, 350.AXH1A)",
+    "engineCodes": "350 A2.000, 350 A3.000",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_18250",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "MUSA",
+    "series": {
+      "title": "MUSA (350_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mlo63h8r6jseg9kktrso.png"
+        }
+      }
+    },
+    "model": "1.9 D Multijet (350.AXC1A)",
+    "from": "2004/10",
+    "to": "2012/09",
+    "name": "LANCIA MUSA (350_) 1.9 D Multijet (350.AXC1A)",
+    "engineCodes": "188 B2.000",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16804",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.0 (179AXA11, 179AXA1A)",
+    "from": "2002/09",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.0 (179AXA11, 179AXA1A)",
+    "engineCodes": "RFN (EW10J4)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_23358",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.0 D Multijet (179.AXL1B, 179.BXL1B)",
+    "from": "2006/07",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.0 D Multijet (179.AXL1B, 179.BXL1B)",
+    "engineCodes": "RHR (DW10BTED4)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16806",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.0 JTD (179AXB1A)",
+    "from": "2002/09",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.0 JTD (179AXB1A)",
+    "engineCodes": "RHW (DW10ATED4)",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_17797",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.0 JTD (179.AXE1A)",
+    "from": "2003/07",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.0 JTD (179.AXE1A)",
+    "engineCodes": "RHM (DW10ATED4)",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_19526",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.0 JTD (179.AXH1B, 179.BXH1B)",
+    "from": "2006/06",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.0 JTD (179.AXH1B, 179.BXH1B)",
+    "engineCodes": "RHK (DW10UTED4)",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_33593",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.2 D Multijet (179.AXM1B, 179.AXP11, 179.BXM1B,...",
+    "from": "2008/03",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.2 D Multijet (179.AXM1B, 179.AXP11, 179.BXM1B,...",
+    "engineCodes": "4HS, 4HT",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2179",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16807",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.2 JTD (179AXC1A)",
+    "from": "2002/09",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.2 JTD (179AXC1A)",
+    "engineCodes": "4HW (DW12ATED4)",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2179",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5883",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "2.2 JTD (179.AXN1B, 179.AXQ11, 179.BXN1B, 179.BXQ11)",
+    "from": "2006/04",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 2.2 JTD (179.AXN1B, 179.AXQ11, 179.BXN1B, 179.BXQ11)",
+    "engineCodes": "4HP, 4HR",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2179",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16805",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PHEDRA",
+    "series": {
+      "title": "PHEDRA (179_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nafpx0zem95fqvl5yoqf.png"
+        }
+      }
+    },
+    "model": "3.0 V6 (179.BXD11)",
+    "from": "2002/09",
+    "to": "2010/11",
+    "name": "LANCIA PHEDRA (179_) 3.0 V6 (179.BXD11)",
+    "engineCodes": "ES9 J4S",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2946",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7632",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.5 (831AB)",
+    "from": "1985/09",
+    "to": "1992/02",
+    "name": "LANCIA PRISMA (831_) 1.5 (831AB)",
+    "engineCodes": "138 C2.048, 831 B1.048",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7634",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.5 (831AB)",
+    "from": "1986/05",
+    "to": "1989/07",
+    "name": "LANCIA PRISMA (831_) 1.5 (831AB)",
+    "engineCodes": "831 B1.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2662",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.5 (831AB)",
+    "from": "1983/01",
+    "to": "1986/04",
+    "name": "LANCIA PRISMA (831_) 1.5 (831AB)",
+    "engineCodes": "831 A1.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7633",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.6 (831AB)",
+    "from": "1986/08",
+    "to": "1992/02",
+    "name": "LANCIA PRISMA (831_) 1.6 (831AB)",
+    "engineCodes": "831 B6.000",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2665",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.6 (831AB)",
+    "from": "1983/01",
+    "to": "1986/04",
+    "name": "LANCIA PRISMA (831_) 1.6 (831AB)",
+    "engineCodes": "831 A4.000",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6110",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. (831AB)",
+    "from": "1986/05",
+    "to": "1989/12",
+    "name": "LANCIA PRISMA (831_) 1.6 i.e. (831AB)",
+    "engineCodes": "831 B7.000",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2664",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.6 i.e. Super (831AB)",
+    "from": "1987/05",
+    "to": "1989/12",
+    "name": "LANCIA PRISMA (831_) 1.6 i.e. Super (831AB)",
+    "engineCodes": "149 C2.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7675",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.9 Diesel (831AB)",
+    "from": "1983/01",
+    "to": "1992/02",
+    "name": "LANCIA PRISMA (831_) 1.9 Diesel (831AB)",
+    "engineCodes": "831 D.000",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1911",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2667",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "1.9 Turbo Diesel (831AB)",
+    "from": "1985/05",
+    "to": "1989/12",
+    "name": "LANCIA PRISMA (831_) 1.9 Turbo Diesel (831AB)",
+    "engineCodes": "831 D1.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1928",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2666",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "PRISMA",
+    "series": {
+      "title": "PRISMA (831_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kql8rgsu2p7e7nrtjatd.png"
+        }
+      }
+    },
+    "model": "2.0 i.e. All-wheel Drive (831AB)",
+    "from": "1986/04",
+    "to": "1989/12",
+    "name": "LANCIA PRISMA (831_) 2.0 i.e. All-wheel Drive (831AB)",
+    "engineCodes": "831 B4.000",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_150979",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 16V (834FA)",
+    "from": "1992/08",
+    "to": "1993/12",
+    "name": "LANCIA THEMA (834_) 2000 16V (834FA)",
+    "engineCodes": "834 F1.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7615",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 16V (834FA)",
+    "from": "1992/08",
+    "to": "1993/12",
+    "name": "LANCIA THEMA (834_) 2000 16V (834FA)",
+    "engineCodes": "834 F1.000",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7639",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 16V Turbo (834AC)",
+    "from": "1988/12",
+    "to": "1990/06",
+    "name": "LANCIA THEMA (834_) 2000 16V Turbo (834AC)",
+    "engineCodes": "834 C1.000",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7628",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 16V Turbo (834GC, 834FC)",
+    "from": "1992/10",
+    "to": "1994/07",
+    "name": "LANCIA THEMA (834_) 2000 16V Turbo (834GC, 834FC)",
+    "engineCodes": "834 F2.000",
+    "kw": "148",
+    "hp": "201",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15017",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V (834AA)",
+    "from": "1988/05",
+    "to": "1992/08",
+    "name": "LANCIA THEMA (834_) 2000 i.e. 16V (834AA)",
+    "engineCodes": "834 B2.000",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2685",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V (834AI)",
+    "from": "1989/02",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2000 i.e. 16V (834AI)",
+    "engineCodes": "834 B2.246",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2686",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V Turbo (834AL)",
+    "from": "1989/04",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2000 i.e. 16V Turbo (834AL)",
+    "engineCodes": "834 C1.246",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15013",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e (834AB)",
+    "from": "1988/09",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2000 i.e (834AB)",
+    "engineCodes": "834 B1.000",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2677",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (834AB)",
+    "from": "1986/03",
+    "to": "1988/09",
+    "name": "LANCIA THEMA (834_) 2000 i.e. (834AB)",
+    "engineCodes": "834 B.048",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6111",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (834B)",
+    "from": "1984/11",
+    "to": "1988/09",
+    "name": "LANCIA THEMA (834_) 2000 i.e. (834B)",
+    "engineCodes": "834 B.000",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2678",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (834BV)",
+    "from": "1987/09",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2000 i.e. (834BV)",
+    "engineCodes": "834 B.146",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5068",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e. Turbo (834C)",
+    "from": "1984/11",
+    "to": "1989/12",
+    "name": "LANCIA THEMA (834_) 2000 i.e. Turbo (834C)",
+    "engineCodes": "834 C.000",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2679",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2000 i.e.Turbo (834CV)",
+    "from": "1986/07",
+    "to": "1990/05",
+    "name": "LANCIA THEMA (834_) 2000 i.e.Turbo (834CV)",
+    "engineCodes": "834 C.146",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2682",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2500 Turbo D (834D)",
+    "from": "1984/11",
+    "to": "1988/09",
+    "name": "LANCIA THEMA (834_) 2500 Turbo D (834D)",
+    "engineCodes": "8144.91",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2445",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2683",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834AE)",
+    "from": "1988/06",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2500 Turbo DS (834AE)",
+    "engineCodes": "8144.97",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2684",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834AM)",
+    "from": "1988/05",
+    "to": "1992/07",
+    "name": "LANCIA THEMA (834_) 2500 Turbo DS (834AM)",
+    "engineCodes": "8144. 97S",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7623",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834FE, 834LE)",
+    "from": "1992/05",
+    "to": "1994/07",
+    "name": "LANCIA THEMA (834_) 2500 Turbo DS (834FE, 834LE)",
+    "engineCodes": "8144.97 Y",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2680",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2850 V6 i.e. (834AD, 834CD, 834BD)",
+    "from": "1988/06",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 2850 V6 i.e. (834AD, 834CD, 834BD)",
+    "engineCodes": "834 E.146",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2849",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2681",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "2850 V6 i.e. (834F)",
+    "from": "1984/11",
+    "to": "1988/09",
+    "name": "LANCIA THEMA (834_) 2850 V6 i.e. (834F)",
+    "engineCodes": "834 E.000, 834 E.146",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2849",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4708",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "3000 V6 (834GD, 834FD)",
+    "from": "1992/08",
+    "to": "1994/07",
+    "name": "LANCIA THEMA (834_) 3000 V6 (834GD, 834FD)",
+    "engineCodes": "834 F.000",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7676",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "8.32 (834F)",
+    "from": "1987/09",
+    "to": "1989/05",
+    "name": "LANCIA THEMA (834_) 8.32 (834F)",
+    "engineCodes": "F 105 L",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "2927",
+    "liters": "2.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7624",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jdkxttipxp50riqw2qb1.png"
+        }
+      }
+    },
+    "model": "8.32 (834FS)",
+    "from": "1987/10",
+    "to": "1992/05",
+    "name": "LANCIA THEMA (834_) 8.32 (834FS)",
+    "engineCodes": "F 105 L",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "2927",
+    "liters": "2.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11808",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (LX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pecgilpzahvqpvg2uzk8.png"
+        }
+      }
+    },
+    "model": "3.0 D (48, LX)",
+    "from": "2011/09",
+    "to": "2014/10",
+    "name": "LANCIA THEMA (LX_) 3.0 D (48, LX)",
+    "engineCodes": "EXF",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11807",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (LX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pecgilpzahvqpvg2uzk8.png"
+        }
+      }
+    },
+    "model": "3.0 D (LX, 48)",
+    "from": "2011/09",
+    "to": "2014/10",
+    "name": "LANCIA THEMA (LX_) 3.0 D (LX, 48)",
+    "engineCodes": "EXF",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11809",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (LX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pecgilpzahvqpvg2uzk8.png"
+        }
+      }
+    },
+    "model": "3.6 (48, LX)",
+    "from": "2011/09",
+    "to": "2014/10",
+    "name": "LANCIA THEMA (LX_) 3.6 (48, LX)",
+    "engineCodes": "ERB",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_108293",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA (LX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pecgilpzahvqpvg2uzk8.png"
+        }
+      }
+    },
+    "model": "3.6 4WD (LX, 48)",
+    "from": "2011/09",
+    "to": "2014/10",
+    "name": "LANCIA THEMA (LX_) 3.6 4WD (LX, 48)",
+    "engineCodes": "ERB",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2689",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 16V (834FA)",
+    "from": "1992/05",
+    "to": "1994/07",
+    "name": "LANCIA THEMA SW (834_) 2000 16V (834FA)",
+    "engineCodes": "834 F1.000",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15014",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V (834AA)",
+    "from": "1989/05",
+    "to": "1992/08",
+    "name": "LANCIA THEMA SW (834_) 2000 i.e. 16V (834AA)",
+    "engineCodes": "834 B2.000",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_2687",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V (834AI)",
+    "from": "1989/02",
+    "to": "1992/05",
+    "name": "LANCIA THEMA SW (834_) 2000 i.e. 16V (834AI)",
+    "engineCodes": "834 B2.246",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15015",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V Turbo (834AC)",
+    "from": "1988/12",
+    "to": "1990/06",
+    "name": "LANCIA THEMA SW (834_) 2000 i.e. 16V Turbo (834AC)",
+    "engineCodes": "834 C1.000",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_2690",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 i.e. 16V Turbo (834AL)",
+    "from": "1989/04",
+    "to": "1993/03",
+    "name": "LANCIA THEMA SW (834_) 2000 i.e. 16V Turbo (834AL)",
+    "engineCodes": "834 C1.246",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_125609",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 i.e. Turbo (834.05)",
+    "from": "1987/06",
+    "to": "1994/07",
+    "name": "LANCIA THEMA SW (834_) 2000 i.e. Turbo (834.05)",
+    "engineCodes": "834 C.000",
+    "kw": "122",
+    "hp": "166",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7630",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 Turbo 16V (834GC, 834FC)",
+    "from": "1992/11",
+    "to": "1994/07",
+    "name": "LANCIA THEMA SW (834_) 2000 Turbo 16V (834GC, 834FC)",
+    "engineCodes": "834 F2.000",
+    "kw": "148",
+    "hp": "201",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_2688",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2000 Turbo (834.FA, 834.BV, 834.CV)",
+    "from": "1988/12",
+    "to": "1992/03",
+    "name": "LANCIA THEMA SW (834_) 2000 Turbo (834.FA, 834.BV, 834.CV)",
+    "engineCodes": "834 C.146",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15016",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834AE)",
+    "from": "1988/06",
+    "to": "1992/05",
+    "name": "LANCIA THEMA SW (834_) 2500 Turbo DS (834AE)",
+    "engineCodes": "8144.97",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15018",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834AM)",
+    "from": "1988/05",
+    "to": "1992/07",
+    "name": "LANCIA THEMA SW (834_) 2500 Turbo DS (834AM)",
+    "engineCodes": "8144. 97S",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7629",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834D)",
+    "from": "1987/03",
+    "to": "1990/09",
+    "name": "LANCIA THEMA SW (834_) 2500 Turbo DS (834D)",
+    "engineCodes": "8144.91",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2445",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7640",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "2500 Turbo DS (834FE, 834LE)",
+    "from": "1992/09",
+    "to": "1994/07",
+    "name": "LANCIA THEMA SW (834_) 2500 Turbo DS (834FE, 834LE)",
+    "engineCodes": "8144.97 Y",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_2691",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THEMA",
+    "series": {
+      "title": "THEMA SW (834_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jq4s0j4fbi7nmdqdkl4h.png"
+        }
+      }
+    },
+    "model": "3000 V6 (834GD, 834FD)",
+    "from": "1992/09",
+    "to": "1994/07",
+    "name": "LANCIA THEMA SW (834_) 3000 V6 (834GD, 834FD)",
+    "engineCodes": "834 F.000",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16527",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo (841AXA1B03)",
+    "from": "2002/07",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.0 Turbo (841AXA1B03)",
+    "engineCodes": "841 E.000",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16528",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.4 (841AXB1B00)",
+    "from": "2002/07",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.4 (841AXB1B00)",
+    "engineCodes": "841 D.000",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2446",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19367",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.4 D Multijet (841.AXN111, 841.AXH110)",
+    "from": "2006/04",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.4 D Multijet (841.AXN111, 841.AXH110)",
+    "engineCodes": "841 P.000",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16529",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (841AXD1B02)",
+    "from": "2002/07",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.4 JTD (841AXD1B02)",
+    "engineCodes": "841 C.000",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58713",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (841.AXE1B0, 841.AXH110)",
+    "from": "2003/09",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.4 JTD (841.AXE1B0, 841.AXH110)",
+    "engineCodes": "841 M.000, 841 N.000",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17609",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "2.4 JTD (841.AXE1B0, 841.AXH110)",
+    "from": "2003/05",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 2.4 JTD (841.AXE1B0, 841.AXH110)",
+    "engineCodes": "841 G.000",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "5",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16505",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "3.0 V6 (841AXC1101)",
+    "from": "2002/07",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 3.0 V6 (841AXC1101)",
+    "engineCodes": "841 A.000",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17610",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "THESIS",
+    "series": {
+      "title": "THESIS (841_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wxslp48hah69rlpcld7l.png"
+        }
+      }
+    },
+    "model": "3.2 V6 (841.AXF110)",
+    "from": "2003/05",
+    "to": "2009/07",
+    "name": "LANCIA THESIS (841_) 3.2 V6 (841.AXF110)",
+    "engineCodes": "841 L.000",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "3179",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15140",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "TREVI",
+    "series": {
+      "title": "TREVI (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tvgngl221v9zd2f3lkcp.png"
+        }
+      }
+    },
+    "model": "1600 (828DB03)",
+    "from": "1980/05",
+    "to": "1987/01",
+    "name": "LANCIA TREVI (828_) 1600 (828DB03)",
+    "engineCodes": "828 B.000",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1585",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2659",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "TREVI",
+    "series": {
+      "title": "TREVI (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tvgngl221v9zd2f3lkcp.png"
+        }
+      }
+    },
+    "model": "2000 i.e. (828DB13)",
+    "from": "1980/05",
+    "to": "1987/01",
+    "name": "LANCIA TREVI (828_) 2000 i.e. (828DB13)",
+    "engineCodes": "828 B4.000",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7620",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "TREVI",
+    "series": {
+      "title": "TREVI (828_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tvgngl221v9zd2f3lkcp.png"
+        }
+      }
+    },
+    "model": "2000 Volumex (828DB17)",
+    "from": "1983/08",
+    "to": "1985/05",
+    "name": "LANCIA TREVI (828_) 2000 Volumex (828DB17)",
+    "engineCodes": "828 B7.000",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11812",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER MPV (404_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ga50zwo5uvorqyui3vgu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD (RT, 53)",
+    "from": "2011/09",
+    "to": "2014/12",
+    "name": "LANCIA VOYAGER MPV (404_) 2.8 CRD (RT, 53)",
+    "engineCodes": "ENS",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_52437",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER MPV (404_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ga50zwo5uvorqyui3vgu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD (RT, 53)",
+    "from": "2013/08",
+    "to": "2014/12",
+    "name": "LANCIA VOYAGER MPV (404_) 2.8 CRD (RT, 53)",
+    "engineCodes": "ENS",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_58714",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER MPV (404_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ga50zwo5uvorqyui3vgu.png"
+        }
+      }
+    },
+    "model": "2.8 CRD (RT, 53)",
+    "from": "2012/07",
+    "to": "2014/12",
+    "name": "LANCIA VOYAGER MPV (404_) 2.8 CRD (RT, 53)",
+    "engineCodes": "ENS",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "2776",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_133029",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER MPV (404_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ga50zwo5uvorqyui3vgu.png"
+        }
+      }
+    },
+    "model": "3.6 V6 LPG (53)",
+    "from": "2014/01",
+    "to": "2014/12",
+    "name": "LANCIA VOYAGER MPV (404_) 3.6 V6 LPG (53)",
+    "engineCodes": "ERB",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11810",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "VOYAGER",
+    "series": {
+      "title": "VOYAGER MPV (404_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ga50zwo5uvorqyui3vgu.png"
+        }
+      }
+    },
+    "model": "3.6 V6 (RT, 53)",
+    "from": "2011/09",
+    "to": "2014/12",
+    "name": "LANCIA VOYAGER MPV (404_) 3.6 V6 (RT, 53)",
+    "engineCodes": "ERB",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "3604",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_9066",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.1 (840AE)",
+    "from": "1995/11",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.1 (840AE)",
+    "engineCodes": "176 B2.000",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9067",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.2 16V (840AD)",
+    "from": "1997/04",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.2 16V (840AD)",
+    "engineCodes": "176 B9.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15606",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.2 16V (840AG1A)",
+    "from": "2000/10",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.2 16V (840AG1A)",
+    "engineCodes": "188 A5.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5397",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.2 (840AA, 840AF1A)",
+    "from": "1996/03",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.2 (840AA, 840AF1A)",
+    "engineCodes": "188 A4.000, 840 A3.000",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7808",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.4 12V (840AB)",
+    "from": "1996/10",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.4 12V (840AB)",
+    "engineCodes": "840 A2.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1370",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5398",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y",
+    "series": {
+      "title": "Y (840_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zldgeqjfuoib67eczlre.png"
+        }
+      }
+    },
+    "model": "1.4 12V (840AC)",
+    "from": "1996/03",
+    "to": "2003/09",
+    "name": "LANCIA Y (840_) 1.4 12V (840AC)",
+    "engineCodes": "840 A4.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1370",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13284",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 (156C)",
+    "from": "1985/03",
+    "to": "1989/07",
+    "name": "LANCIA Y10 (156_) 1.0 (156C)",
+    "engineCodes": "156 A.000",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "1049",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15045",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 Fire (156AA)",
+    "from": "1985/03",
+    "to": "1989/06",
+    "name": "LANCIA Y10 (156_) 1.0 Fire (156AA)",
+    "engineCodes": "156 A2.000, 156 A2.246",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2649",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 Fire (156B, 156AD)",
+    "from": "1985/06",
+    "to": "1991/06",
+    "name": "LANCIA Y10 (156_) 1.0 Fire (156B, 156AD)",
+    "engineCodes": "156 A2.100",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7631",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 Fire All-wheel Drive (156.AD)",
+    "from": "1986/12",
+    "to": "1989/02",
+    "name": "LANCIA Y10 (156_) 1.0 Fire All-wheel Drive (156.AD)",
+    "engineCodes": "156 A2.100",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2651",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 Fire Catalytic-Conv (156AE)",
+    "from": "1987/10",
+    "to": "1992/02",
+    "name": "LANCIA Y10 (156_) 1.0 Fire Catalytic-Conv (156AE)",
+    "engineCodes": "156 A2.246",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5069",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.0 Turbo (156D)",
+    "from": "1985/03",
+    "to": "1989/02",
+    "name": "LANCIA Y10 (156_) 1.0 Turbo (156D)",
+    "engineCodes": "156 A1.000",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1049",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4757",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 Fire (156AG)",
+    "from": "1995/01",
+    "to": "1995/12",
+    "name": "LANCIA Y10 (156_) 1.1 Fire (156AG)",
+    "engineCodes": "176 B2.000",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4758",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 Fire All-wheel Drive (156AG)",
+    "from": "1995/01",
+    "to": "1995/12",
+    "name": "LANCIA Y10 (156_) 1.1 Fire All-wheel Drive (156AG)",
+    "engineCodes": "176 B2.000",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15043",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 i.e Fire (156AC)",
+    "from": "1989/08",
+    "to": "1992/06",
+    "name": "LANCIA Y10 (156_) 1.1 i.e Fire (156AC)",
+    "engineCodes": "156 C.000",
+    "kw": "42",
+    "hp": "57",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2654",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 i.e. Fire (156AG)",
+    "from": "1989/07",
+    "to": "1995/09",
+    "name": "LANCIA Y10 (156_) 1.1 i.e. Fire (156AG)",
+    "engineCodes": "156 C.046",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15044",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 i.e Fire All-wheel Drive (156AC)",
+    "from": "1989/08",
+    "to": "1992/06",
+    "name": "LANCIA Y10 (156_) 1.1 i.e Fire All-wheel Drive (156AC)",
+    "engineCodes": "156 C.000",
+    "kw": "42",
+    "hp": "57",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2656",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.1 i.e. Fire All-wheel Drive (156AG)",
+    "from": "1992/09",
+    "to": "1995/12",
+    "name": "LANCIA Y10 (156_) 1.1 i.e. Fire All-wheel Drive (156AG)",
+    "engineCodes": "156 C.046",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2652",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "Y10",
+    "series": {
+      "title": "Y10 (156_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wkpnjmk9hslt2yl4d7og.png"
+        }
+      }
+    },
+    "model": "1.3 i.e. (156AF)",
+    "from": "1989/02",
+    "to": "1995/12",
+    "name": "LANCIA Y10 (156_) 1.3 i.e. (156AF)",
+    "engineCodes": "146 A 5.046, 156 B.000",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59317",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "0.9 CNG (312.YXG1A)",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (312_) 0.9 CNG (312.YXG1A)",
+    "engineCodes": "312 A2.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "875",
+    "liters": "0.9",
+    "cylinders": "2",
+    "fuel": "Petrol/Compressed Natural Gas (CNG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129634",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "0.9 CNG (312.YXN1A)",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (312_) 0.9 CNG (312.YXN1A)",
+    "engineCodes": "312 A5.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "875",
+    "liters": "0.9",
+    "cylinders": "2",
+    "fuel": "Petrol/Compressed Natural Gas (CNG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10212",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "0.9 TwinAir (312.PXG11, 312.PXG1A, 312.YXG11, 312.YXG1A)",
+    "from": "2011/05",
+    "to": "2018/12",
+    "name": "LANCIA YPSILON (312_) 0.9 TwinAir (312.PXG11, 312.PXG1A, 312.YXG11, 312.YXG1A)",
+    "engineCodes": "312 A2.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "875",
+    "liters": "0.9",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100769",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "0.9 TwinAir (312.YXN11, 312.YXN1A)",
+    "from": "2013/12",
+    "to": "2018/12",
+    "name": "LANCIA YPSILON (312_) 0.9 TwinAir (312.YXN11, 312.YXN1A)",
+    "engineCodes": "312 A2.000, 312 A5.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "875",
+    "liters": "0.9",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_139657",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "1.0 Mild Hybrid (312)",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (312_) 1.0 Mild Hybrid (312)",
+    "engineCodes": "463 41 162",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10276",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "1.2 (312.PXA1A, 312.YXA1A)",
+    "from": "2011/05",
+    "to": "2021/12",
+    "name": "LANCIA YPSILON (312_) 1.2 (312.PXA1A, 312.YXA1A)",
+    "engineCodes": "169 A4.000",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10283",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "1.2 Bi-fuel (312.YXA1A)",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (312_) 1.2 Bi-fuel (312.YXA1A)",
+    "engineCodes": "169 A4.000",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_114586",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "1.2 Bi-fuel (312.YXA1A)",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (312_) 1.2 Bi-fuel (312.YXA1A)",
+    "engineCodes": "169 A4.000",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10271",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (312_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vebfdwwawa5warl2xzgn.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (312.YXE1A, 312.YXU1A)",
+    "from": "2011/05",
+    "to": "2018/08",
+    "name": "LANCIA YPSILON (312_) 1.3 D Multijet (312.YXE1A, 312.YXU1A)",
+    "engineCodes": "199 B1.000, 312 B1.000",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17449",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.2 (843.AXA1A)",
+    "from": "2003/10",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.2 (843.AXA1A)",
+    "engineCodes": "188 A4.000",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17450",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.2 (843.AXB1A)",
+    "from": "2003/10",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.2 (843.AXB1A)",
+    "engineCodes": "188 A5.000",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2169",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.2 (843.AXL1A)",
+    "from": "2010/08",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.2 (843.AXL1A)",
+    "engineCodes": "169 A4.000",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1242",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20034",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (843.AXE11, 843.AXE1A)",
+    "from": "2006/09",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.3 D Multijet (843.AXE11, 843.AXE1A)",
+    "engineCodes": "199 A3.000",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20033",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (843.AXF11, 843.AXF1A, 843.AXM11,...",
+    "from": "2006/09",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.3 D Multijet (843.AXF11, 843.AXF1A, 843.AXM11,...",
+    "engineCodes": "199 A2.000, 199 A9.000",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26638",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.3 D Multijet (843.AXH1A, 843.AXE1A)",
+    "from": "2007/05",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.3 D Multijet (843.AXH1A, 843.AXE1A)",
+    "engineCodes": "199 A3.000",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17452",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.3 JTD (843.AXD11, 843.AXD1A)",
+    "from": "2003/10",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.3 JTD (843.AXD11, 843.AXD1A)",
+    "engineCodes": "188 A9.000",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "1248",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17451",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.4 16V (843.AXC11, 843.AXC1B, 843.AXC1A)",
+    "from": "2003/10",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.4 16V (843.AXC11, 843.AXC1B, 843.AXC1A)",
+    "engineCodes": "843 A 1.000",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20032",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.4 (843.AXG1A)",
+    "from": "2006/02",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.4 (843.AXG1A)",
+    "engineCodes": "350 A1.000",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9258",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (843_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zofyolyy6k3a0r5hun6p.png"
+        }
+      }
+    },
+    "model": "1.4 LPG (843.AXG1A)",
+    "from": "2010/11",
+    "to": "2011/12",
+    "name": "LANCIA YPSILON (843_) 1.4 LPG (843.AXG1A)",
+    "engineCodes": "350 A1.000",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1368",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157785",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (L21)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvucwfx1o7eaiaypsiho.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (L21) EV",
+    "engineCodes": "ZKW (ZK02)",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158402",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "YPSILON",
+    "series": {
+      "title": "YPSILON (L21)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvucwfx1o7eaiaypsiho.png"
+        }
+      }
+    },
+    "model": "Mild Hybrid",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "LANCIA YPSILON (L21) Mild Hybrid",
+    "engineCodes": "EB2LTEDH2",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11371",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.0 16V (220AL5)",
+    "from": "1998/05",
+    "to": "2000/07",
+    "name": "LANCIA ZETA (22_) 2.0 16V (220AL5)",
+    "engineCodes": "RFV (XU10J4R)",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_15065",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.0 16V (220AQ5, 220AQ4)",
+    "from": "2000/07",
+    "to": "2002/09",
+    "name": "LANCIA ZETA (22_) 2.0 16V (220AQ5, 220AQ4)",
+    "engineCodes": "RFN",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_133025",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.0 JTD 16V (220.AR5OOL)",
+    "from": "2001/04",
+    "to": "2003/10",
+    "name": "LANCIA ZETA (22_) 2.0 JTD 16V (220.AR5OOL)",
+    "engineCodes": "RHW (DW10ATED4)",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_25512",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.0 JTD (220.AR5, 220.AN5)",
+    "from": "1999/09",
+    "to": "2002/09",
+    "name": "LANCIA ZETA (22_) 2.0 JTD (220.AR5, 220.AN5)",
+    "engineCodes": "RHZ (DW10ATED)",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5171",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo (220AD5, 220CD5)",
+    "from": "1995/05",
+    "to": "2002/09",
+    "name": "LANCIA ZETA (22_) 2.0 Turbo (220AD5, 220CD5)",
+    "engineCodes": "RGX (XU10J2TE)",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_5734",
+    "manufacturer": {
+      "title": "LANCIA"
+    },
+    "family": "ZETA",
+    "series": {
+      "title": "ZETA (22_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmialettovv90ih4pzgx.png"
+        }
+      }
+    },
+    "model": "2.1 TD (220AJ5)",
+    "from": "1996/05",
+    "to": "1999/09",
+    "name": "LANCIA ZETA (22_) 2.1 TD (220AJ5)",
+    "engineCodes": "P 8 C",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "2088",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "code": "CAR_117680",
+    "manufacturer": {
+      "title": "ANDORIA"
+    },
+    "family": "HONKER",
+    "series": {
+      "title": "HONKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lglevfrd6yx1uwhkjpcn.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2001/01",
+    "to": "2003/12",
+    "name": "ANDORIA HONKER 2.4 4x4",
+    "engineCodes": "4CT90-1MEA",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2417",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_117682",
+    "manufacturer": {
+      "title": "ANDORIA"
+    },
+    "family": "HONKER",
+    "series": {
+      "title": "HONKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lglevfrd6yx1uwhkjpcn.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2001/01",
+    "to": "2003/12",
+    "name": "ANDORIA HONKER 2.4 4x4",
+    "engineCodes": "4CTi90-1BE",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "2417",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_138313",
+    "manufacturer": {
+      "title": "ANDORIA"
+    },
+    "family": "HONKER",
+    "series": {
+      "title": "HONKER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lglevfrd6yx1uwhkjpcn.png"
+        }
+      }
+    },
+    "model": "2.6 TD",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "ANDORIA HONKER 2.6 TD",
+    "engineCodes": "ADCR",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2637",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  }
+]

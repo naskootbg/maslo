@@ -1,0 +1,394 @@
+[
+  {
+    "code": "CAR_140883",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 1 (232)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uophgylwal1tssofmi2y.png"
+        }
+      }
+    },
+    "model": "PHEV AWD",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 1 (232) PHEV AWD",
+    "engineCodes": "B 4204 T22, B 4204 T25, ERAD2.2 L/R",
+    "kw": "448",
+    "hp": "609",
+    "ccm": "1969",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_130635",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 1 (232)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uophgylwal1tssofmi2y.png"
+        }
+      }
+    },
+    "model": "PHEV AWD",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 1 (232) PHEV AWD",
+    "engineCodes": "B 4204 T22, B 4204 T25, ERAD2.2 L/R",
+    "kw": "448",
+    "hp": "609",
+    "ccm": "1969",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_144835",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/04",
+    "to": "2022/12",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V2, E400V5",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143879",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V6",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152752",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V20, E400V25",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152753",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V20",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_139223",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/04",
+    "to": "2023/12",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V6",
+    "kw": "300",
+    "hp": "408",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152754",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V26",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152005",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 2 (534)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrs7fhuz19cnxyw7nqrf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 2 (534) EV",
+    "engineCodes": "E400V35, E400V36, EAD31P",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158768",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mgloimjijfsxcnipdvgg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 3 EV",
+    "engineCodes": "n/a",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150670",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mgloimjijfsxcnipdvgg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 3 EV",
+    "engineCodes": "E400V30, E400V7",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150671",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mgloimjijfsxcnipdvgg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 3 EV",
+    "engineCodes": "E400V30, E400V7",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154015",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nht1ocnc7kj1iggdqypf.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 4 EV",
+    "engineCodes": "E400P02, TZ220XSA02",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154016",
+    "manufacturer": {
+      "title": "POLESTAR"
+    },
+    "family": "POLESTAR",
+    "series": {
+      "title": "POLESTAR 4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nht1ocnc7kj1iggdqypf.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "POLESTAR POLESTAR 4 EV All-wheel Drive",
+    "engineCodes": "E400P01, TZ220XSA01, TZ220XSA02",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "code": "CAR_4584",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "1.1",
+    "series": {
+      "title": "1.1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/px4pemaiykbtiuynsbvx.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1990/05",
+    "to": "1991/12",
+    "name": "TRABANT 1.1 1.1",
+    "engineCodes": "4VO5,9 / 7,5GRF",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "1043",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4586",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "1.1",
+    "series": {
+      "title": "1.1 Tramp",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ymfmykxapc66xcgnujdf.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1990/05",
+    "to": "1991/12",
+    "name": "TRABANT 1.1 Tramp 1.1",
+    "engineCodes": "4VO5,9 / 7,5GRF",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "1043",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4585",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "1.1",
+    "series": {
+      "title": "1.1 Universal",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/stieizvcjbnnybcge85o.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1990/12",
+    "to": "1991/12",
+    "name": "TRABANT 1.1 Universal 1.1",
+    "engineCodes": "4VO5,9 / 7,5GRF",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "1043",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4581",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "P",
+    "series": {
+      "title": "P 601",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lvhes0nbflyiqof8z72k.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1970/03",
+    "to": "1990/04",
+    "name": "TRABANT P 601 0.6",
+    "engineCodes": "P63/64",
+    "kw": "19",
+    "hp": "26",
+    "ccm": "594",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4583",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "P",
+    "series": {
+      "title": "P 601 Tramp",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gia0fvdr8hqacdouxtkz.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1966/10",
+    "to": "1990/04",
+    "name": "TRABANT P 601 Tramp 0.6",
+    "engineCodes": "P63/64, P65/66",
+    "kw": "19",
+    "hp": "26",
+    "ccm": "594",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4582",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "P",
+    "series": {
+      "title": "P 601 Universal",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imuuys3zukqsnrwz4mlp.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1966/01",
+    "to": "1990/04",
+    "name": "TRABANT P 601 Universal 0.6",
+    "engineCodes": "P63/64, P65/66",
+    "kw": "19",
+    "hp": "26",
+    "ccm": "594",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_6801",
+    "manufacturer": {
+      "title": "TRABANT"
+    },
+    "family": "P",
+    "series": {
+      "title": "P 601 Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lsx2iffwnbctmejnvf2k.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "1966/07",
+    "to": "1990/04",
+    "name": "TRABANT P 601 Van 0.6",
+    "engineCodes": "P63/64, P65/66",
+    "kw": "19",
+    "hp": "26",
+    "ccm": "594",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  }
+]

@@ -1,0 +1,590 @@
+[
+  {
+    "code": "CAR_146412",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "F7",
+    "series": {
+      "title": "F7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 GDIT",
+    "from": "2021/12",
+    "to": "n/a",
+    "name": "HAVAL F7 1.5 GDIT",
+    "engineCodes": "GW4B15, GW4B15A",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146413",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "F7",
+    "series": {
+      "title": "F7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 GDIT 4WD",
+    "from": "2021/12",
+    "to": "n/a",
+    "name": "HAVAL F7 1.5 GDIT 4WD",
+    "engineCodes": "GW4B15, GW4B15A",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133923",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "F7",
+    "series": {
+      "title": "F7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2018/11",
+    "to": "n/a",
+    "name": "HAVAL F7 2.0",
+    "engineCodes": "GW4C20",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133924",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "F7",
+    "series": {
+      "title": "F7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 All-wheel Drive",
+    "from": "2018/11",
+    "to": "n/a",
+    "name": "HAVAL F7 2.0 All-wheel Drive",
+    "engineCodes": "GW4C20",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_138189",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H2",
+    "series": {
+      "title": "H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "HAVAL H2 1.5",
+    "engineCodes": "GW4G15B",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154839",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H2",
+    "series": {
+      "title": "H2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 LPG (CC7150)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "HAVAL H2 1.5 LPG (CC7150)",
+    "engineCodes": "GW4G15B",
+    "kw": "106",
+    "hp": "144",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "LPG",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147711",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H5",
+    "series": {
+      "title": "H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 All-wheel Drive",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "HAVAL H5 2.0 All-wheel Drive",
+    "engineCodes": "4G63-S4T",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100110",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H5",
+    "series": {
+      "title": "H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "2014/10",
+    "to": "2017/12",
+    "name": "HAVAL H5 2.0 D",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100111",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H5",
+    "series": {
+      "title": "H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 D All-wheel Drive",
+    "from": "2014/10",
+    "to": "n/a",
+    "name": "HAVAL H5 2.0 D All-wheel Drive",
+    "engineCodes": "GW4D20, GW4D20D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100099",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "HAVAL H6 2.0 D",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100105",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 D All-wheel Drive",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "HAVAL H6 2.0 D All-wheel Drive",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155081",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2018/10",
+    "to": "2021/06",
+    "name": "HAVAL H6 2.0 T",
+    "engineCodes": "GW4C20, GW4C20NT",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "Automatic Transmission",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144211",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "HAVAL H6 2.0",
+    "engineCodes": "GW4N20",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144212",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 All-wheel Drive",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "HAVAL H6 2.0 All-wheel Drive",
+    "engineCodes": "GW4N20",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151052",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H6",
+    "series": {
+      "title": "H6 COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 VVT",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "HAVAL H6 COUPE 2.0 VVT",
+    "engineCodes": "GW4C20",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100534",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H8",
+    "series": {
+      "title": "H8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "HAVAL H8 2.0",
+    "engineCodes": "GW4C20",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100535",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H8",
+    "series": {
+      "title": "H8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2013/11",
+    "to": "n/a",
+    "name": "HAVAL H8 2.0 AWD",
+    "engineCodes": "GW4C20",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127653",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H9",
+    "series": {
+      "title": "H9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2017/05",
+    "to": "n/a",
+    "name": "HAVAL H9 2.0 D AWD",
+    "engineCodes": "GW4D20T",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130899",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "H9",
+    "series": {
+      "title": "H9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 VVT AWD",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "HAVAL H9 2.0 VVT AWD",
+    "engineCodes": "GW4C20A",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1967",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146802",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "JOLION",
+    "series": {
+      "title": "JOLION SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5T",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "HAVAL JOLION SUV 1.5T",
+    "engineCodes": "GW4G15K",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146804",
+    "manufacturer": {
+      "title": "HAVAL"
+    },
+    "family": "JOLION",
+    "series": {
+      "title": "JOLION SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5T 4WD",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "HAVAL JOLION SUV 1.5T 4WD",
+    "engineCodes": "GW4B15D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "code": "CAR_117546",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/couinaa1zafwji2my2dw.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1995/06",
+    "to": "1998/12",
+    "name": "GAZ VOLGA 2.0",
+    "engineCodes": "20T4",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131210",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/couinaa1zafwji2my2dw.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1992/07",
+    "to": "2003/12",
+    "name": "GAZ VOLGA 2.3",
+    "engineCodes": "ZMZ-4062.10",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2287",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117549",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/couinaa1zafwji2my2dw.png"
+        }
+      }
+    },
+    "model": "2.4 Siber",
+    "from": "1993/02",
+    "to": "2010/12",
+    "name": "GAZ VOLGA 2.4 Siber",
+    "engineCodes": "EDZ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19688",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r433njqblzh4uyuvg5zt.png"
+        }
+      }
+    },
+    "model": "2.1 D",
+    "from": "1972/02",
+    "to": "1985/09",
+    "name": "GAZ VOLGA (3102) 2.1 D",
+    "engineCodes": "ZMDD99P",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2112",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19690",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r433njqblzh4uyuvg5zt.png"
+        }
+      }
+    },
+    "model": "2.3 D",
+    "from": "1985/10",
+    "to": "1993/01",
+    "name": "GAZ VOLGA (3102) 2.3 D",
+    "engineCodes": "ZMDD89P",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2304",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19686",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r433njqblzh4uyuvg5zt.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1972/02",
+    "to": "1993/01",
+    "name": "GAZ VOLGA (3102) 2.5",
+    "engineCodes": "ZMZ-4021.17",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19684",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r433njqblzh4uyuvg5zt.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1972/02",
+    "to": "1993/01",
+    "name": "GAZ VOLGA (3102) 2.5",
+    "engineCodes": "ZMZ-4021.19",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117550",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gogmy0ygveq4k2weveo8.png"
+        }
+      }
+    },
+    "model": "2.4 Siber",
+    "from": "1993/02",
+    "to": "2010/12",
+    "name": "GAZ VOLGA Estate 2.4 Siber",
+    "engineCodes": "EDZ",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19689",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA Estate (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxkdtsfx4o10ovvzyc2i.png"
+        }
+      }
+    },
+    "model": "2.1 D",
+    "from": "1972/02",
+    "to": "1985/09",
+    "name": "GAZ VOLGA Estate (3102) 2.1 D",
+    "engineCodes": "ZMDD99P",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2112",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19691",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA Estate (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxkdtsfx4o10ovvzyc2i.png"
+        }
+      }
+    },
+    "model": "2.3 D",
+    "from": "1985/10",
+    "to": "1993/01",
+    "name": "GAZ VOLGA Estate (3102) 2.3 D",
+    "engineCodes": "ZMDD89P",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2304",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19687",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA Estate (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxkdtsfx4o10ovvzyc2i.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1972/02",
+    "to": "1993/01",
+    "name": "GAZ VOLGA Estate (3102) 2.5",
+    "engineCodes": "ZMZ-4021.17",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19685",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA Estate (3102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxkdtsfx4o10ovvzyc2i.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1972/02",
+    "to": "1993/01",
+    "name": "GAZ VOLGA Estate (3102) 2.5",
+    "engineCodes": "ZMZ-4021.19",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2445",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_117537",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA SIBER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bnxp2hrowofz6du8p0nk.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2008/03",
+    "to": "2010/05",
+    "name": "GAZ VOLGA SIBER 2.4",
+    "engineCodes": "EDV",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2429",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117538",
+    "manufacturer": {
+      "title": "GAZ"
+    },
+    "family": "VOLGA",
+    "series": {
+      "title": "VOLGA SIBER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bnxp2hrowofz6du8p0nk.png"
+        }
+      }
+    },
+    "model": "2.7",
+    "from": "2008/03",
+    "to": "2010/05",
+    "name": "GAZ VOLGA SIBER 2.7",
+    "engineCodes": "EES",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2736",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

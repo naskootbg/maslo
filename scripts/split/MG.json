@@ -1,0 +1,2494 @@
+[
+  {
+    "code": "CAR_159950",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "CYBERSTER",
+    "series": {
+      "title": "CYBERSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lybqbhxz6df0ouxd32u7.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG CYBERSTER EV",
+    "engineCodes": "n/a",
+    "kw": "231",
+    "hp": "314",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_159377",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "CYBERSTER",
+    "series": {
+      "title": "CYBERSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lybqbhxz6df0ouxd32u7.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG CYBERSTER EV",
+    "engineCodes": "TZ230XY1301",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_159376",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "CYBERSTER",
+    "series": {
+      "title": "CYBERSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lybqbhxz6df0ouxd32u7.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG CYBERSTER EV",
+    "engineCodes": "n/a",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_159951",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "CYBERSTER",
+    "series": {
+      "title": "CYBERSTER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lybqbhxz6df0ouxd32u7.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG CYBERSTER EV",
+    "engineCodes": "n/a",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_13871",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amifsrhm1kletotds05c.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1983/03",
+    "to": "1984/09",
+    "name": "MG MAESTRO 1600",
+    "engineCodes": "16 H",
+    "kw": "76",
+    "hp": "104",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13870",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amifsrhm1kletotds05c.png"
+        }
+      }
+    },
+    "model": "2.0 EFi",
+    "from": "1984/10",
+    "to": "1990/09",
+    "name": "MG MAESTRO 2.0 EFi",
+    "engineCodes": "20HE",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13869",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/amifsrhm1kletotds05c.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1988/10",
+    "to": "1990/09",
+    "name": "MG MAESTRO 2.0 Turbo",
+    "engineCodes": "20HC",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58370",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MAGNETTE",
+    "series": {
+      "title": "MAGNETTE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/knozpxae0ezygr51t1yx.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1953/01",
+    "to": "1956/05",
+    "name": "MG MAGNETTE 1.5",
+    "engineCodes": "15GB",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1489",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_145775",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MARVEL",
+    "series": {
+      "title": "MARVEL R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4zts6aldozovnddrdq0.png"
+        }
+      }
+    },
+    "model": "EV (EP21)",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "MG MARVEL R EV (EP21)",
+    "engineCodes": "n/a",
+    "kw": "132",
+    "hp": "179",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145776",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MARVEL",
+    "series": {
+      "title": "MARVEL R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d4zts6aldozovnddrdq0.png"
+        }
+      }
+    },
+    "model": "EV (EP21)",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "MG MARVEL R EV (EP21)",
+    "engineCodes": "n/a",
+    "kw": "212",
+    "hp": "288",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_13866",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqflcirbqk6hrxccskn5.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1982/05",
+    "to": "1990/09",
+    "name": "MG METRO 1300",
+    "engineCodes": "12 H",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13867",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqflcirbqk6hrxccskn5.png"
+        }
+      }
+    },
+    "model": "Turbo",
+    "from": "1982/10",
+    "to": "1990/09",
+    "name": "MG METRO Turbo",
+    "engineCodes": "12 HC",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128050",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q6yc46gmaujaegtn7215.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2016/07",
+    "to": "n/a",
+    "name": "MG MG 3 1.5",
+    "engineCodes": "15S4G, 15S4U, G15D",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801471",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 3 (ZP2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o7jy2nvxod79a2adfao8.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "MG MG 3 (ZP2_) 1.5",
+    "engineCodes": "n/a",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158226",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 3 (ZP2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o7jy2nvxod79a2adfao8.png"
+        }
+      }
+    },
+    "model": "1.5 Hybrid+",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "MG MG 3 (ZP2_) 1.5 Hybrid+",
+    "engineCodes": "15FHC",
+    "kw": "143",
+    "hp": "194",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133150",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 350 (AP11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clawokywrargxft0srbq.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "MG MG 350 (AP11) 1.5",
+    "engineCodes": "15S4U, G15D",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_149899",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 4 (EH32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "MG MG 4 (EH32) EV",
+    "engineCodes": "TZ180XS0951",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_149900",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 4 (EH32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "MG MG 4 (EH32) EV",
+    "engineCodes": "TZ180XS0951",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_155318",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 4 (EH32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "MG MG 4 (EH32) EV",
+    "engineCodes": "TZ204XS1351",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_155261",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 4 (EH32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV XPOWER All-wheel Drive",
+    "from": "2023/07",
+    "to": "n/a",
+    "name": "MG MG 4 (EH32) EV XPOWER All-wheel Drive",
+    "engineCodes": "TZ180XS0951, TZ204XS1351",
+    "kw": "320",
+    "hp": "435",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145148",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 5 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u38hkr8zyfvmttgej3fi.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "MG MG 5 Estate EV",
+    "engineCodes": "TZ204XS1152",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_145777",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 5 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u38hkr8zyfvmttgej3fi.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "MG MG 5 Estate EV",
+    "engineCodes": "TZ204XS1152",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_138205",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 5 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "MG MG 5 Hatchback 1.5",
+    "engineCodes": "15S4U, G15D",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9828",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 6 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.8 T",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "MG MG 6 Hatchback 1.8 T",
+    "engineCodes": "18 K4G, G18DT",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11951",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG 6 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmfsx0cx2nnkwcdmtjjh.png"
+        }
+      }
+    },
+    "model": "1.8 T",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "MG MG 6 Saloon 1.8 T",
+    "engineCodes": "18 K4G, G18DT",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143339",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS23)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrmdl89rpgbzcmmb647x.png"
+        }
+      }
+    },
+    "model": "1.5 EHS Hybrid (CSA6463)",
+    "from": "2020/12",
+    "to": "n/a",
+    "name": "MG MG HS (AS23) 1.5 EHS Hybrid (CSA6463)",
+    "engineCodes": "15E4E",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_139504",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS23)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrmdl89rpgbzcmmb647x.png"
+        }
+      }
+    },
+    "model": "1.5 T (SAS23)",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "MG MG HS (AS23) 1.5 T (SAS23)",
+    "engineCodes": "15E4E",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154840",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS23)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrmdl89rpgbzcmmb647x.png"
+        }
+      }
+    },
+    "model": "EHS 1,5T GDI Hybrid",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "MG MG HS (AS23) EHS 1,5T GDI Hybrid",
+    "engineCodes": "15E4E",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801880",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS33)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 142 HS/400",
+    "from": "2025/04",
+    "to": "n/a",
+    "name": "MG MG HS (AS33) 1.5 142 HS/400",
+    "engineCodes": "15E4E",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800759",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS33)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "MG MG HS (AS33) 1.5 T",
+    "engineCodes": "15FDE, GS61",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801234",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS33)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T PHEV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG MG HS (AS33) 1.5 T PHEV",
+    "engineCodes": "GS61H",
+    "kw": "226",
+    "hp": "307",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800857",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG HS (AS33)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T PHEV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG MG HS (AS33) 1.5 T PHEV",
+    "engineCodes": "GS61",
+    "kw": "249",
+    "hp": "339",
+    "ccm": "1496",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16623",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG TF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gsdjaq2do91icwfmuiye.png"
+        }
+      }
+    },
+    "model": "115",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "MG MG TF 115",
+    "engineCodes": "16 K4F",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16622",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG TF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gsdjaq2do91icwfmuiye.png"
+        }
+      }
+    },
+    "model": "120",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "MG MG TF 120",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16621",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG TF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gsdjaq2do91icwfmuiye.png"
+        }
+      }
+    },
+    "model": "135",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "MG MG TF 135",
+    "engineCodes": "18 K4F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16997",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG TF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gsdjaq2do91icwfmuiye.png"
+        }
+      }
+    },
+    "model": "160",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "MG MG TF 160",
+    "engineCodes": "18 K4K",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18434",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG X-POWER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jgxa1v5r5eaqgc3illuw.png"
+        }
+      }
+    },
+    "model": "4.6 SV",
+    "from": "2003/01",
+    "to": "2008/04",
+    "name": "MG MG X-POWER 4.6 SV",
+    "engineCodes": "46K4F",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "4601",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18435",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG X-POWER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jgxa1v5r5eaqgc3illuw.png"
+        }
+      }
+    },
+    "model": "5.0 SV-R",
+    "from": "2005/01",
+    "to": "2008/04",
+    "name": "MG MG X-POWER 5.0 SV-R",
+    "engineCodes": "50K5F",
+    "kw": "294",
+    "hp": "400",
+    "ccm": "4996",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16604",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/plzzu196taenlivuo91x.png"
+        }
+      }
+    },
+    "model": "105",
+    "from": "2001/06",
+    "to": "2005/04",
+    "name": "MG MG ZR 105",
+    "engineCodes": "14 K4F",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1396",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16605",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/plzzu196taenlivuo91x.png"
+        }
+      }
+    },
+    "model": "120",
+    "from": "2001/06",
+    "to": "2005/04",
+    "name": "MG MG ZR 120",
+    "engineCodes": "18 K4F",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15941",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/plzzu196taenlivuo91x.png"
+        }
+      }
+    },
+    "model": "160",
+    "from": "2001/06",
+    "to": "2005/04",
+    "name": "MG MG ZR 160",
+    "engineCodes": "18 K4K",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16606",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/plzzu196taenlivuo91x.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2001/06",
+    "to": "2005/04",
+    "name": "MG MG ZR 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_29914",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/plzzu196taenlivuo91x.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2002/12",
+    "to": "2005/04",
+    "name": "MG MG ZR 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16608",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yt8wjko5oze4tmngiwww.png"
+        }
+      }
+    },
+    "model": "120",
+    "from": "2001/07",
+    "to": "2005/04",
+    "name": "MG MG ZS 120",
+    "engineCodes": "18 K4F",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15942",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yt8wjko5oze4tmngiwww.png"
+        }
+      }
+    },
+    "model": "180",
+    "from": "2001/07",
+    "to": "2005/04",
+    "name": "MG MG ZS 180",
+    "engineCodes": "25 K4F",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18740",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yt8wjko5oze4tmngiwww.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2004/01",
+    "to": "2005/04",
+    "name": "MG MG ZS 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18741",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yt8wjko5oze4tmngiwww.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2004/01",
+    "to": "2005/04",
+    "name": "MG MG ZS 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16609",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "120",
+    "from": "2001/07",
+    "to": "2005/10",
+    "name": "MG MG ZS Hatchback 120",
+    "engineCodes": "18 K4F",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28008",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2001/11",
+    "to": "2005/10",
+    "name": "MG MG ZS Hatchback 1.6",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_126359",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "1.6 (RT)",
+    "from": "2003/07",
+    "to": "2005/04",
+    "name": "MG MG ZS Hatchback 1.6 (RT)",
+    "engineCodes": "16 K4F",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15946",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "180",
+    "from": "2001/07",
+    "to": "2005/10",
+    "name": "MG MG ZS Hatchback 180",
+    "engineCodes": "25 K4F",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18748",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2004/01",
+    "to": "2005/10",
+    "name": "MG MG ZS Hatchback 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18749",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehj5sjlx786qdw1s9ye3.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2004/01",
+    "to": "2005/10",
+    "name": "MG MG ZS Hatchback 2.0 TD",
+    "engineCodes": "20 T2N",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_130805",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (AZS1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fsu3w6k4atlpiehglipp.png"
+        }
+      }
+    },
+    "model": "1.0 T-GDi",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (AZS1) 1.0 T-GDi",
+    "engineCodes": "10E4E, G10DT",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "999",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130806",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (AZS1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fsu3w6k4atlpiehglipp.png"
+        }
+      }
+    },
+    "model": "1.5 VTi",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (AZS1) 1.5 VTi",
+    "engineCodes": "15S4C, G15D",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147006",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (AZS1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fsu3w6k4atlpiehglipp.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (AZS1) EV",
+    "engineCodes": "EDU, TZ204XS1152",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147559",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (AZS1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fsu3w6k4atlpiehglipp.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (AZS1) EV",
+    "engineCodes": "EDU, TZ204XS105K02, TZ204XS1152",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_139640",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (AZS1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fsu3w6k4atlpiehglipp.png"
+        }
+      }
+    },
+    "model": "EV (CSA7001)",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (AZS1) EV (CSA7001)",
+    "engineCodes": "TZ204XS105K02, TZ204XS1481",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800528",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (ZS32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 Hybrid+",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (ZS32) 1.5 Hybrid+",
+    "engineCodes": "15FHC, G15D",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801826",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZS SUV (ZS32)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 VVTi",
+    "from": "2025/03",
+    "to": "n/a",
+    "name": "MG MG ZS SUV (ZS32) 1.5 VVTi",
+    "engineCodes": "15FCD",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_15947",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "160",
+    "from": "2001/06",
+    "to": "2005/07",
+    "name": "MG MG ZT 160",
+    "engineCodes": "25 K4F",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18744",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "180",
+    "from": "2002/02",
+    "to": "2005/10",
+    "name": "MG MG ZT 180",
+    "engineCodes": "25 K4F",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18742",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2003/01",
+    "to": "2005/07",
+    "name": "MG MG ZT 1.8 16V",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1795",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18743",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "1.8 T 16V",
+    "from": "2003/01",
+    "to": "2005/07",
+    "name": "MG MG ZT 1.8 T 16V",
+    "engineCodes": "18 K4G",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15943",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "190",
+    "from": "2001/06",
+    "to": "2005/07",
+    "name": "MG MG ZT 190",
+    "engineCodes": "25 K4F",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18836",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2002/06",
+    "to": "2003/09",
+    "name": "MG MG ZT 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18621",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2002/11",
+    "to": "2005/07",
+    "name": "MG MG ZT 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18354",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgifr6cokamq8jiujbxi.png"
+        }
+      }
+    },
+    "model": "260",
+    "from": "2003/10",
+    "to": "2005/07",
+    "name": "MG MG ZT 260",
+    "engineCodes": "99W",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "4601",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16344",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "160",
+    "from": "2001/10",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 160",
+    "engineCodes": "25 K4F",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18747",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "180",
+    "from": "2002/02",
+    "to": "2005/10",
+    "name": "MG MG ZT- T 180",
+    "engineCodes": "25 K4F",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18745",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2003/01",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 1.8 16V",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1795",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18746",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "1.8 T 16V",
+    "from": "2003/01",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 1.8 T 16V",
+    "engineCodes": "18 K4G",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16345",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "190",
+    "from": "2001/10",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 190",
+    "engineCodes": "25 K4F",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2497",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18837",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2002/06",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18622",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "2.0 CDTi",
+    "from": "2002/11",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 2.0 CDTi",
+    "engineCodes": "204D2",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1951",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18355",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MG",
+    "series": {
+      "title": "MG ZT- T",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hnmb5lbcfg080xl4ttsv.png"
+        }
+      }
+    },
+    "model": "260",
+    "from": "2003/10",
+    "to": "2005/07",
+    "name": "MG MG ZT- T 260",
+    "engineCodes": "46F2F, 99W",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "4601",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_29880",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGB",
+    "series": {
+      "title": "MGB GT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c06w17cpnuoezp5ucozv.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1975/06",
+    "to": "1980/01",
+    "name": "MG MGB GT 1.8",
+    "engineCodes": "18GB",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18227",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGF",
+    "series": {
+      "title": "MGF (RD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcheo0j0un2ifb1wgjoq.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/02",
+    "to": "2002/03",
+    "name": "MG MGF (RD) 1.6",
+    "engineCodes": "16 K4F",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_13901",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGF",
+    "series": {
+      "title": "MGF (RD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcheo0j0un2ifb1wgjoq.png"
+        }
+      }
+    },
+    "model": "1.8 i 16V",
+    "from": "1995/03",
+    "to": "2002/03",
+    "name": "MG MGF (RD) 1.8 i 16V",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17006",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGF",
+    "series": {
+      "title": "MGF (RD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcheo0j0un2ifb1wgjoq.png"
+        }
+      }
+    },
+    "model": "1,8 i VVC",
+    "from": "2001/10",
+    "to": "2002/03",
+    "name": "MG MGF (RD) 1,8 i VVC",
+    "engineCodes": "18 K4K",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_13902",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGF",
+    "series": {
+      "title": "MGF (RD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcheo0j0un2ifb1wgjoq.png"
+        }
+      }
+    },
+    "model": "1.8 i VVC",
+    "from": "1995/03",
+    "to": "2002/03",
+    "name": "MG MGF (RD) 1.8 i VVC",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4899",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGR",
+    "series": {
+      "title": "MGR V8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yrni3acfsknn9ssgh8yi.png"
+        }
+      }
+    },
+    "model": "3.9",
+    "from": "1992/09",
+    "to": "1995/12",
+    "name": "MG MGR V8 3.9",
+    "engineCodes": "V8RE",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "3947",
+    "liters": "3.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_161173",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGS5",
+    "series": {
+      "title": "MGS5 (ES34)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/03",
+    "to": "n/a",
+    "name": "MG MGS5 (ES34) EV",
+    "engineCodes": "TZ180XS0951",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_161175",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGS5",
+    "series": {
+      "title": "MGS5 (ES34)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/03",
+    "to": "n/a",
+    "name": "MG MGS5 (ES34) EV",
+    "engineCodes": "TZ204XS1351",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_58384",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGY",
+    "series": {
+      "title": "MGY Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o8oqrdft0wtdjmle4v0s.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1950/01",
+    "to": "1951/12",
+    "name": "MG MGY Convertible 1.3",
+    "engineCodes": "XPAG",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1250",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_58382",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MGY",
+    "series": {
+      "title": "MGY Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njcehqvh1hlaswk12kfj.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1950/01",
+    "to": "1953/09",
+    "name": "MG MGY Hatchback 1.3",
+    "engineCodes": "XPAG",
+    "kw": "34",
+    "hp": "46",
+    "ccm": "1250",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13873",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdqwpbgkpodh2m65pua7.png"
+        }
+      }
+    },
+    "model": "2.0 EFi",
+    "from": "1984/04",
+    "to": "1990/09",
+    "name": "MG MONTEGO 2.0 EFi",
+    "engineCodes": "20HI",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13875",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fdqwpbgkpodh2m65pua7.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1984/10",
+    "to": "1990/09",
+    "name": "MG MONTEGO 2.0 Turbo",
+    "engineCodes": "20 HT",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_45982",
+    "manufacturer": {
+      "title": "MG"
+    },
+    "family": "TC",
+    "series": {
+      "title": "TC Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/drsu43rq8kkdktb35dbl.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1944/09",
+    "to": "1949/12",
+    "name": "MG TC Saloon 1.3",
+    "engineCodes": "n/a",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1250",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

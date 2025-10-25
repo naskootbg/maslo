@@ -1,0 +1,1934 @@
+[
+  {
+    "code": "CAR_108043",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "C30",
+    "series": {
+      "title": "C30",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i1m4g3yulwcrmmf47uqt.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2012/12",
+    "to": "n/a",
+    "name": "GREAT WALL C30 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6975",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "C50",
+    "series": {
+      "title": "C50",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wzrk55mbvafvofnjeywt.png"
+        }
+      }
+    },
+    "model": "1.5 Turbo",
+    "from": "2011/11",
+    "to": "n/a",
+    "name": "GREAT WALL C50 1.5 Turbo",
+    "engineCodes": "GW4G15T",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32600",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "COOLBEAR",
+    "series": {
+      "title": "COOLBEAR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gatmnhniygmp5peuq806.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2009/03",
+    "to": "2013/12",
+    "name": "GREAT WALL COOLBEAR 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_29835",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "COWRY",
+    "series": {
+      "title": "COWRY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dz96iomxxl7yhurjogvw.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2007/11",
+    "to": "2010/08",
+    "name": "GREAT WALL COWRY 2.0",
+    "engineCodes": "4G63-S4N",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_12628",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "DEER",
+    "series": {
+      "title": "DEER Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vu1ztvyzcls42wej8phc.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "2005/01",
+    "to": "2013/12",
+    "name": "GREAT WALL DEER Pickup 2.8 TD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_139718",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "DEER",
+    "series": {
+      "title": "DEER Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vu1ztvyzcls42wej8phc.png"
+        }
+      }
+    },
+    "model": "2.8 TDI",
+    "from": "2005/02",
+    "to": "2012/03",
+    "name": "GREAT WALL DEER Pickup 2.8 TDI",
+    "engineCodes": "GW2.8TDI",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_12630",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "2010/11",
+    "to": "n/a",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.2",
+    "engineCodes": "GW491Q-E, GW491Q-ME",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_117563",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.2 4x4",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.2 4x4",
+    "engineCodes": "n/a",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_114092",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.2 4x4",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.2 4x4",
+    "engineCodes": "GW491Q-E",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_12633",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.5 TDI",
+    "from": "2011/04",
+    "to": "n/a",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.5 TDI",
+    "engineCodes": "GW25TCI",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_12635",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "2009/10",
+    "to": "2015/12",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.8 TD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_12636",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FENGJUN",
+    "series": {
+      "title": "FENGJUN 5 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rz9kggxgkhzd09jcbspo.png"
+        }
+      }
+    },
+    "model": "2.8 TD 4x4",
+    "from": "2009/10",
+    "to": "2015/12",
+    "name": "GREAT WALL FENGJUN 5 Pickup 2.8 TD 4x4",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_31238",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FLORID",
+    "series": {
+      "title": "FLORID",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s0dhhyxm4it4ye4yyagt.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2008/09",
+    "to": "2010/12",
+    "name": "GREAT WALL FLORID 1.3",
+    "engineCodes": "GW413EF",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12637",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "FLORID",
+    "series": {
+      "title": "FLORID",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s0dhhyxm4it4ye4yyagt.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2009/05",
+    "to": "2012/12",
+    "name": "GREAT WALL FLORID 1.3",
+    "engineCodes": "n/a",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_134184",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yibv91s55gulloywnek5.png"
+        }
+      }
+    },
+    "model": "2.4 LPG",
+    "from": "2007/11",
+    "to": "2010/12",
+    "name": "GREAT WALL HOVER 2.4 LPG",
+    "engineCodes": "4G64-S4M",
+    "kw": "93",
+    "hp": "125",
+    "ccm": "2350",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22072",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yibv91s55gulloywnek5.png"
+        }
+      }
+    },
+    "model": "2.8 TCi 4WD",
+    "from": "2006/10",
+    "to": "2010/12",
+    "name": "GREAT WALL HOVER 2.8 TCi 4WD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_32598",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mvohvmzjjpamaeltcdk8.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2009/05",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H3 2.0",
+    "engineCodes": "4G63-S4M",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114057",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mvohvmzjjpamaeltcdk8.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H3 2.0 4WD",
+    "engineCodes": "4G63-S4M",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_113199",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mvohvmzjjpamaeltcdk8.png"
+        }
+      }
+    },
+    "model": "2.0 All-wheel Drive",
+    "from": "2013/12",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H3 2.0 All-wheel Drive",
+    "engineCodes": "4G63-S4M",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12696",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mvohvmzjjpamaeltcdk8.png"
+        }
+      }
+    },
+    "model": "2.4 All-wheel Drive",
+    "from": "2010/07",
+    "to": "2013/12",
+    "name": "GREAT WALL HOVER H3 2.4 All-wheel Drive",
+    "engineCodes": "4G69-S4N",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114041",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mvohvmzjjpamaeltcdk8.png"
+        }
+      }
+    },
+    "model": "2.8 TD 4WD",
+    "from": "2008/10",
+    "to": "2010/12",
+    "name": "GREAT WALL HOVER H3 2.8 TD 4WD",
+    "engineCodes": "GW2.8TCI",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128583",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2011/07",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H5 2.0",
+    "engineCodes": "GW4D20B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12711",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2010/10",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H5 2.0 TD",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_121310",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.0 TD 4WD",
+    "from": "2011/07",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H5 2.0 TD 4WD",
+    "engineCodes": "GW4D20B",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12712",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.0 TD 4WD",
+    "from": "2010/10",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H5 2.0 TD 4WD",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_28407",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H5 2.4",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_28408",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.4 4WD",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H5 2.4 4WD",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134164",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG",
+    "from": "2010/06",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H5 2.4 EcoDual LPG",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134166",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG 4WD",
+    "from": "2010/06",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H5 2.4 EcoDual LPG 4WD",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12714",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.5 TCI",
+    "from": "2010/06",
+    "to": "2013/12",
+    "name": "GREAT WALL HOVER H5 2.5 TCI",
+    "engineCodes": "GW25TCI",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12715",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ieyudp6rsnsgphbigb2n.png"
+        }
+      }
+    },
+    "model": "2.5 TCI All-wheel Drive",
+    "from": "2010/06",
+    "to": "2011/12",
+    "name": "GREAT WALL HOVER H5 2.5 TCI All-wheel Drive",
+    "engineCodes": "GW25TCI",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_31343",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/watw2ck6vzbxblka0xr7.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H6 2.0 4WD",
+    "engineCodes": "GW4D20",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114060",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/watw2ck6vzbxblka0xr7.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2011/08",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H6 2.0 TD",
+    "engineCodes": "GW4D20",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12720",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/watw2ck6vzbxblka0xr7.png"
+        }
+      }
+    },
+    "model": "2.0 TD",
+    "from": "2011/08",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H6 2.0 TD",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_114059",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/watw2ck6vzbxblka0xr7.png"
+        }
+      }
+    },
+    "model": "2.0 TD 4WD",
+    "from": "2011/08",
+    "to": "n/a",
+    "name": "GREAT WALL HOVER H6 2.0 TD 4WD",
+    "engineCodes": "GW4D20",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_121311",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "HOVER",
+    "series": {
+      "title": "HOVER H6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/watw2ck6vzbxblka0xr7.png"
+        }
+      }
+    },
+    "model": "2.0 TD All-wheel Drive",
+    "from": "2011/01",
+    "to": "2014/12",
+    "name": "GREAT WALL HOVER H6 2.0 TD All-wheel Drive",
+    "engineCodes": "GW4D20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157902",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "ORA",
+    "series": {
+      "title": "ORA 03 (ES11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmeef2v3dmon3vgwptw5.png"
+        }
+      }
+    },
+    "model": "300/300 Pro",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "GREAT WALL ORA 03 (ES11) 300/300 Pro",
+    "engineCodes": "TZ153XS001",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157903",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "ORA",
+    "series": {
+      "title": "ORA 03 (ES11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmeef2v3dmon3vgwptw5.png"
+        }
+      }
+    },
+    "model": "400Pro/400 Pro+",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "GREAT WALL ORA 03 (ES11) 400Pro/400 Pro+",
+    "engineCodes": "TZ153XS001",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157904",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "ORA",
+    "series": {
+      "title": "ORA 03 (ES11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmeef2v3dmon3vgwptw5.png"
+        }
+      }
+    },
+    "model": "GT",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "GREAT WALL ORA 03 (ES11) GT",
+    "engineCodes": "TZ153XS001",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22199",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "PEGASUS",
+    "series": {
+      "title": "PEGASUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhditcxml9gmiz1cbibz.png"
+        }
+      }
+    },
+    "model": "2.2 RHG Royale",
+    "from": "2004/02",
+    "to": "2008/12",
+    "name": "GREAT WALL PEGASUS 2.2 RHG Royale",
+    "engineCodes": "491Q-E",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22200",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "PEGASUS",
+    "series": {
+      "title": "PEGASUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhditcxml9gmiz1cbibz.png"
+        }
+      }
+    },
+    "model": "2.2 RHN Royale All-wheel Drive",
+    "from": "2004/02",
+    "to": "2008/12",
+    "name": "GREAT WALL PEGASUS 2.2 RHN Royale All-wheel Drive",
+    "engineCodes": "491Q-E",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12658",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "PERI",
+    "series": {
+      "title": "PERI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g1pm3kzlju4ooqmkdwk2.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2008/03",
+    "to": "2010/01",
+    "name": "GREAT WALL PERI 1.3",
+    "engineCodes": "GW413EF",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1342",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_111343",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "SOCOOL",
+    "series": {
+      "title": "SOCOOL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/es8p50yvih7cflitph7o.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "2004/11",
+    "to": "n/a",
+    "name": "GREAT WALL SOCOOL 2.2",
+    "engineCodes": "GW491Q-E",
+    "kw": "78",
+    "hp": "105",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134160",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clyyqvpqyhvd9b2syqst.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 2.4 EcoDual LPG",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134161",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clyyqvpqyhvd9b2syqst.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG 4WD",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 2.4 EcoDual LPG 4WD",
+    "engineCodes": "4G69-S4N",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_31491",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clyyqvpqyhvd9b2syqst.png"
+        }
+      }
+    },
+    "model": "2.8 TCI",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 2.8 TCI",
+    "engineCodes": "GW2.8TCI",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_31492",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/clyyqvpqyhvd9b2syqst.png"
+        }
+      }
+    },
+    "model": "2.8 TCI 4WD",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 2.8 TCI 4WD",
+    "engineCodes": "GW2.8TCI",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30776",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lgbbiegcovpi5dxol5qw.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 5 2.4",
+    "engineCodes": "4G69-S4N",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30778",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lgbbiegcovpi5dxol5qw.png"
+        }
+      }
+    },
+    "model": "2.4 4x4",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 5 2.4 4x4",
+    "engineCodes": "4G69-S4N",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134137",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lgbbiegcovpi5dxol5qw.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 5 2.4 EcoDual LPG",
+    "engineCodes": "4G69-S4N",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134138",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "STEED",
+    "series": {
+      "title": "STEED 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lgbbiegcovpi5dxol5qw.png"
+        }
+      }
+    },
+    "model": "2.4 EcoDual LPG 4x4",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL STEED 5 2.4 EcoDual LPG 4x4",
+    "engineCodes": "4G69-S4N",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_8482",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "TENGYI",
+    "series": {
+      "title": "TENGYI V80",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gla73gjsxkoebxmwdexb.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2010/09",
+    "to": "2014/12",
+    "name": "GREAT WALL TENGYI V80 2.0",
+    "engineCodes": "4G63-S4N",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_32524",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mljs7pr71d2nhznwyotr.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C10 1.3",
+    "engineCodes": "GW4G13",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31515",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mljs7pr71d2nhznwyotr.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C10 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_109222",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C10",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mljs7pr71d2nhznwyotr.png"
+        }
+      }
+    },
+    "model": "1.5 VVT",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C10 1.5 VVT",
+    "engineCodes": "GW4G15",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28422",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C20R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r6dsscaceuvo5rtdiqlc.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C20R 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12737",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C20R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r6dsscaceuvo5rtdiqlc.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C20R 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_134139",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C20R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r6dsscaceuvo5rtdiqlc.png"
+        }
+      }
+    },
+    "model": "1.5 EcoDual LPG",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C20R 1.5 EcoDual LPG",
+    "engineCodes": "GW4G15",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31466",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "VOLEEX",
+    "series": {
+      "title": "VOLEEX C30",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/chvkwwd2qbsbixekpf3n.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2010/05",
+    "to": "n/a",
+    "name": "GREAT WALL VOLEEX C30 1.5",
+    "engineCodes": "GW4G15",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_158534",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WEY",
+    "series": {
+      "title": "WEY 03",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvagpkgu5j1s4qxpqlav.png"
+        }
+      }
+    },
+    "model": "2.0 PHEV",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "GREAT WALL WEY 03 2.0 PHEV",
+    "engineCodes": "E20N",
+    "kw": "270",
+    "hp": "367",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158587",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WEY",
+    "series": {
+      "title": "WEY 03",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvagpkgu5j1s4qxpqlav.png"
+        }
+      }
+    },
+    "model": "2.0 PHEV AWD",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "GREAT WALL WEY 03 2.0 PHEV AWD",
+    "engineCodes": "E20N",
+    "kw": "325",
+    "hp": "442",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158588",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WEY",
+    "series": {
+      "title": "WEY 05",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2svw0osycckoneuzsu2.png"
+        }
+      }
+    },
+    "model": "2.0 PHEV AWD",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "GREAT WALL WEY 05 2.0 PHEV AWD",
+    "engineCodes": "E20N",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_111340",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ps5gqzybglcgiqep0lc2.png"
+        }
+      }
+    },
+    "model": "2.2 4WD",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 2.2 4WD",
+    "engineCodes": "GW491Q-E",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_114126",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ps5gqzybglcgiqep0lc2.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 2.8 TD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_114125",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ps5gqzybglcgiqep0lc2.png"
+        }
+      }
+    },
+    "model": "2.8 TD 4WD",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 2.8 TD 4WD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_114113",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d6elbbiyzix4hhidufn4.png"
+        }
+      }
+    },
+    "model": "2.2 4WD",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 3 2.2 4WD",
+    "engineCodes": "GW491Q-E",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_114122",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d6elbbiyzix4hhidufn4.png"
+        }
+      }
+    },
+    "model": "2.8 TD 4WD",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 3 2.8 TD 4WD",
+    "engineCodes": "GW28TC2",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_134388",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE 6 (CC1031)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n5ttpe2nb0vkijjjunga.png"
+        }
+      }
+    },
+    "model": "2.4 LPG 4x4",
+    "from": "2016/12",
+    "to": "2021/12",
+    "name": "GREAT WALL WINGLE 6 (CC1031) 2.4 LPG 4x4",
+    "engineCodes": "4G69-S4N",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_151790",
+    "manufacturer": {
+      "title": "GREAT WALL"
+    },
+    "family": "WINGLE",
+    "series": {
+      "title": "WINGLE 6 (CC1031)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n5ttpe2nb0vkijjjunga.png"
+        }
+      }
+    },
+    "model": "2.4 LPG 4x4",
+    "from": "2022/01",
+    "to": "n/a",
+    "name": "GREAT WALL WINGLE 6 (CC1031) 2.4 LPG 4x4",
+    "engineCodes": "4K22D4M",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  }
+]

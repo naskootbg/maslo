@@ -1,0 +1,4790 @@
+[
+  {
+    "code": "CAR_21641",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ALLANTE",
+    "series": {
+      "title": "ALLANTE Convertible (V)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h6xssscbb1wofjkrz9jc.png"
+        }
+      }
+    },
+    "model": "4.5",
+    "from": "1988/10",
+    "to": "1992/09",
+    "name": "CADILLAC ALLANTE Convertible (V) 4.5",
+    "engineCodes": "LQ6",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "4467",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_21642",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ALLANTE",
+    "series": {
+      "title": "ALLANTE Convertible (V)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h6xssscbb1wofjkrz9jc.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1992/10",
+    "to": "1993/09",
+    "name": "CADILLAC ALLANTE Convertible (V) 4.6",
+    "engineCodes": "L37",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_21643",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ALLANTE",
+    "series": {
+      "title": "ALLANTE Coupe (V)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odsq9yvzhgnk8hkmqxyy.png"
+        }
+      }
+    },
+    "model": "4.5",
+    "from": "1991/01",
+    "to": "1992/09",
+    "name": "CADILLAC ALLANTE Coupe (V) 4.5",
+    "engineCodes": "LQ6",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "4467",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21644",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ALLANTE",
+    "series": {
+      "title": "ALLANTE Coupe (V)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/odsq9yvzhgnk8hkmqxyy.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1992/10",
+    "to": "1993/09",
+    "name": "CADILLAC ALLANTE Coupe (V) 4.6",
+    "engineCodes": "L37",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_58810",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/thqsfkldlzeiaibr0ftz.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "CADILLAC ATS 2.0",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58811",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/thqsfkldlzeiaibr0ftz.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "CADILLAC ATS 2.0 AWD",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_113776",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/thqsfkldlzeiaibr0ftz.png"
+        }
+      }
+    },
+    "model": "3.6 V",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "CADILLAC ATS 3.6 V",
+    "engineCodes": "LF4(218CUV6)",
+    "kw": "339",
+    "hp": "461",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_118123",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/thqsfkldlzeiaibr0ftz.png"
+        }
+      }
+    },
+    "model": "3.6 V",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "CADILLAC ATS 3.6 V",
+    "engineCodes": "LF4(218CUV6)",
+    "kw": "346",
+    "hp": "471",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_107102",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jw3xvaytqx5ptkf4kw2k.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "CADILLAC ATS Coupe 2.0",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107103",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jw3xvaytqx5ptkf4kw2k.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2013/02",
+    "to": "n/a",
+    "name": "CADILLAC ATS Coupe 2.0 AWD",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_134703",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jw3xvaytqx5ptkf4kw2k.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "CADILLAC ATS Coupe 3.6",
+    "engineCodes": "LFX",
+    "kw": "236",
+    "hp": "321",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_112184",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jw3xvaytqx5ptkf4kw2k.png"
+        }
+      }
+    },
+    "model": "3.6 V",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "CADILLAC ATS Coupe 3.6 V",
+    "engineCodes": "LF4(218CUV6)",
+    "kw": "339",
+    "hp": "461",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_118122",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ATS",
+    "series": {
+      "title": "ATS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jw3xvaytqx5ptkf4kw2k.png"
+        }
+      }
+    },
+    "model": "3.6 V",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "CADILLAC ATS Coupe 3.6 V",
+    "engineCodes": "LF4(218CUV6)",
+    "kw": "346",
+    "hp": "471",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_23193",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "2006/04",
+    "to": "n/a",
+    "name": "CADILLAC BLS 1.9 D",
+    "engineCodes": "Z19DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24480",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS 1.9 D",
+    "engineCodes": "Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23190",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2006/04",
+    "to": "2010/12",
+    "name": "CADILLAC BLS 2.0 T",
+    "engineCodes": "B207L, LK9(122CUL4), Z 20 NET",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23191",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2006/04",
+    "to": "n/a",
+    "name": "CADILLAC BLS 2.0 T",
+    "engineCodes": "B207R, LK9(122CUL4)",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7721",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.0 T AWD",
+    "from": "2006/04",
+    "to": "2010/12",
+    "name": "CADILLAC BLS 2.0 T AWD",
+    "engineCodes": "B207R, LK9(122CUL4)",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24479",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.0 T Flexpower",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS 2.0 T Flexpower",
+    "engineCodes": "Z 20 LER",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23192",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.8 T",
+    "from": "2006/04",
+    "to": "n/a",
+    "name": "CADILLAC BLS 2.8 T",
+    "engineCodes": "B284L",
+    "kw": "188",
+    "hp": "255",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8491",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbvwabcrajeyfkannuse.png"
+        }
+      }
+    },
+    "model": "2.8 T AWD",
+    "from": "2008/10",
+    "to": "n/a",
+    "name": "CADILLAC BLS 2.8 T AWD",
+    "engineCodes": "Z 28 NET",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24485",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 1.9 D",
+    "engineCodes": "Z19DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24486",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "1.9 D",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 1.9 D",
+    "engineCodes": "Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24481",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2007/12",
+    "to": "2010/12",
+    "name": "CADILLAC BLS Wagon 2.0 T",
+    "engineCodes": "Z 20 NET",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24483",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 2.0 T",
+    "engineCodes": "Z 20 NER",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33665",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.0 T AWD",
+    "from": "2007/12",
+    "to": "2010/12",
+    "name": "CADILLAC BLS Wagon 2.0 T AWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24482",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.0 T Flexpower",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 2.0 T Flexpower",
+    "engineCodes": "Z 20 LER",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24484",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.8 T",
+    "from": "2007/12",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 2.8 T",
+    "engineCodes": "Z 28 NET",
+    "kw": "188",
+    "hp": "255",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_8488",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.8 T",
+    "from": "2010/08",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 2.8 T",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_8489",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BLS",
+    "series": {
+      "title": "BLS Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/twljjjlydvbdregvxs1g.png"
+        }
+      }
+    },
+    "model": "2.8 T AWD",
+    "from": "2008/10",
+    "to": "n/a",
+    "name": "CADILLAC BLS Wagon 2.8 T AWD",
+    "engineCodes": "Z 28 NET",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_36198",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "BROUGHAM",
+    "series": {
+      "title": "BROUGHAM Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsa7s6i4jljkov7dtnlu.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1986/09",
+    "to": "1990/12",
+    "name": "CADILLAC BROUGHAM Saloon 5.0",
+    "engineCodes": "LV2",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "5038",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_116157",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CIMARRON",
+    "series": {
+      "title": "CIMARRON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zbkc9q7woz0iqqbfpqxv.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/10",
+    "to": "1988/07",
+    "name": "CADILLAC CIMARRON Saloon 2.0",
+    "engineCodes": "LQ5(122CUL4)",
+    "kw": "63",
+    "hp": "87",
+    "ccm": "1991",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36210",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CIMARRON",
+    "series": {
+      "title": "CIMARRON Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zbkc9q7woz0iqqbfpqxv.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/09",
+    "to": "1985/12",
+    "name": "CADILLAC CIMARRON Saloon 2.0",
+    "engineCodes": "LQ5(122CUL4)",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1991",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700660",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT4",
+    "series": {
+      "title": "CT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imrfhduuyiz9ilbuenym.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "CADILLAC CT4 2.0 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700661",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT4",
+    "series": {
+      "title": "CT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imrfhduuyiz9ilbuenym.png"
+        }
+      }
+    },
+    "model": "2.7T",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "CADILLAC CT4 2.7T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2700",
+    "liters": "2.7",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700662",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT5",
+    "series": {
+      "title": "CT5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gpkbz4hcbgzv1jgmiqln.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CADILLAC CT5 2.0 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700663",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT5",
+    "series": {
+      "title": "CT5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gpkbz4hcbgzv1jgmiqln.png"
+        }
+      }
+    },
+    "model": "3.0 T",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CADILLAC CT5 3.0 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_121201",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT6",
+    "series": {
+      "title": "CT6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/er7jpjj3uij335nfat2f.png"
+        }
+      }
+    },
+    "model": "3.0 Turbo AWD",
+    "from": "2016/01",
+    "to": "2019/12",
+    "name": "CADILLAC CT6 3.0 Turbo AWD",
+    "engineCodes": "LGW",
+    "kw": "307",
+    "hp": "418",
+    "ccm": "2990",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700515",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CT6",
+    "series": {
+      "title": "CT6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/er7jpjj3uij335nfat2f.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2016/01",
+    "to": "n/a",
+    "name": "CADILLAC CT6 4.2",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4200",
+    "liters": "4.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_17673",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "2.6",
+    "from": "2003/04",
+    "to": "2007/09",
+    "name": "CADILLAC CTS 2.6",
+    "engineCodes": "LY9",
+    "kw": "133",
+    "hp": "181",
+    "ccm": "2597",
+    "liters": "2.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18596",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "2005/03",
+    "to": "2007/09",
+    "name": "CADILLAC CTS 2.8",
+    "engineCodes": "LP1",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16413",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "2002/03",
+    "to": "2007/09",
+    "name": "CADILLAC CTS 3.2",
+    "engineCodes": "LA3",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "3175",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18597",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2005/03",
+    "to": "2007/09",
+    "name": "CADILLAC CTS 3.6",
+    "engineCodes": "LY7",
+    "kw": "189",
+    "hp": "257",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18598",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "5.7 V8",
+    "from": "2005/03",
+    "to": "2007/09",
+    "name": "CADILLAC CTS 5.7 V8",
+    "engineCodes": "LS6(346CUV8)",
+    "kw": "294",
+    "hp": "400",
+    "ccm": "5665",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700344",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/orgttdz6emm1l26cuy0b.png"
+        }
+      }
+    },
+    "model": "6.0 V8 vinU 364CID OHV",
+    "from": "2004/07",
+    "to": "n/a",
+    "name": "CADILLAC CTS 6.0 V8 vinU 364CID OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24487",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "2008/01",
+    "to": "2009/12",
+    "name": "CADILLAC CTS 2.8",
+    "engineCodes": "LP1",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_1104",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS 3.0",
+    "engineCodes": "LF1",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_1105",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "CADILLAC CTS 3.0 AWD",
+    "engineCodes": "LF1",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24488",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2008/01",
+    "to": "2013/09",
+    "name": "CADILLAC CTS 3.6",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12023",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "2013/09",
+    "name": "CADILLAC CTS 3.6",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10057",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2010/01",
+    "to": "2013/09",
+    "name": "CADILLAC CTS 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "199",
+    "hp": "271",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24489",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2008/01",
+    "to": "2013/09",
+    "name": "CADILLAC CTS 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12024",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2011/09",
+    "to": "2013/09",
+    "name": "CADILLAC CTS 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_54530",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS 3.6 Flexfuel",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_54526",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel AWD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS 3.6 Flexfuel AWD",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31381",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "3.6 VVTi",
+    "from": "2008/03",
+    "to": "2012/12",
+    "name": "CADILLAC CTS 3.6 VVTi",
+    "engineCodes": "LLT",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31958",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqqgcmkt403xce9od49o.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS 6.2",
+    "engineCodes": "LSA",
+    "kw": "415",
+    "hp": "564",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_100504",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bthp0lqbvpra2lwlks6v.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS 2.0 Turbo",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_100505",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bthp0lqbvpra2lwlks6v.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo AWD",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS 2.0 Turbo AWD",
+    "engineCodes": "LTG",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_116319",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bthp0lqbvpra2lwlks6v.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS 3.6 AWD",
+    "engineCodes": "LGX",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "3649",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10489",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2010/01",
+    "to": "2013/12",
+    "name": "CADILLAC CTS Coupe 3.0",
+    "engineCodes": "LF1",
+    "kw": "201",
+    "hp": "273",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_10490",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2010/01",
+    "to": "2013/12",
+    "name": "CADILLAC CTS Coupe 3.0 AWD",
+    "engineCodes": "LF1",
+    "kw": "201",
+    "hp": "273",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_1072",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS Coupe 3.6",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12021",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Coupe 3.6",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_1076",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2008/01",
+    "to": "2012/12",
+    "name": "CADILLAC CTS Coupe 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12022",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2011/09",
+    "to": "2014/07",
+    "name": "CADILLAC CTS Coupe 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_54531",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Coupe 3.6 Flexfuel",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_54533",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel AWD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Coupe 3.6 Flexfuel AWD",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_1171",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cyhy4b2wf8kjb813h9ku.png"
+        }
+      }
+    },
+    "model": "6.2 V",
+    "from": "2008/01",
+    "to": "2014/07",
+    "name": "CADILLAC CTS Coupe 6.2 V",
+    "engineCodes": "LSA",
+    "kw": "415",
+    "hp": "564",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_1202",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS Sport Wagon 3.0",
+    "engineCodes": "LF1",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_10485",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CADILLAC CTS Sport Wagon 3.0 AWD",
+    "engineCodes": "LF1",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_1320",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2008/01",
+    "to": "2011/12",
+    "name": "CADILLAC CTS Sport Wagon 3.6",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_12014",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "2014/07",
+    "name": "CADILLAC CTS Sport Wagon 3.6",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_1326",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2008/01",
+    "to": "2011/12",
+    "name": "CADILLAC CTS Sport Wagon 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_12015",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2011/09",
+    "to": "2014/07",
+    "name": "CADILLAC CTS Sport Wagon 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_52270",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6 FLEX",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Sport Wagon 3.6 FLEX",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_54537",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "3.6 FLEX AWD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Sport Wagon 3.6 FLEX AWD",
+    "engineCodes": "LFX",
+    "kw": "237",
+    "hp": "322",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_12016",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "CTS",
+    "series": {
+      "title": "CTS Sport Wagon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eqa6laxmse5scapjojmk.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CADILLAC CTS Sport Wagon 6.2",
+    "engineCodes": "LSA",
+    "kw": "415",
+    "hp": "564",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21968",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwrxlaaa02q7s9erkgbv.png"
+        }
+      }
+    },
+    "model": "4.9 Touring",
+    "from": "1990/10",
+    "to": "1993/09",
+    "name": "CADILLAC DEVILLE 4.9 Touring",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21970",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w4yhybgmedaplqcwl7ee.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1993/10",
+    "to": "1999/09",
+    "name": "CADILLAC DEVILLE 4.6",
+    "engineCodes": "L37",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21969",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w4yhybgmedaplqcwl7ee.png"
+        }
+      }
+    },
+    "model": "4.6 Concours",
+    "from": "1993/10",
+    "to": "1999/09",
+    "name": "CADILLAC DEVILLE 4.6 Concours",
+    "engineCodes": "LD8",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21971",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w4yhybgmedaplqcwl7ee.png"
+        }
+      }
+    },
+    "model": "4.9",
+    "from": "1993/10",
+    "to": "1995/09",
+    "name": "CADILLAC DEVILLE 4.9",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21972",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xystn80hrwlpedrkkmb4.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1999/10",
+    "to": "2005/12",
+    "name": "CADILLAC DEVILLE 4.6",
+    "engineCodes": "LD8",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21973",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xystn80hrwlpedrkkmb4.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1999/10",
+    "to": "2004/09",
+    "name": "CADILLAC DEVILLE 4.6",
+    "engineCodes": "L37",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36254",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DEVILLE",
+    "series": {
+      "title": "DEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vboxby4x37w02x26eijr.png"
+        }
+      }
+    },
+    "model": "4.1",
+    "from": "1979/09",
+    "to": "1982/12",
+    "name": "CADILLAC DEVILLE Saloon 4.1",
+    "engineCodes": "LC4",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "4128",
+    "liters": "4.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26693",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "DTS",
+    "series": {
+      "title": "DTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lapv2k9mq9gxqxcrbvyl.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2005/06",
+    "to": "2011/12",
+    "name": "CADILLAC DTS 4.6",
+    "engineCodes": "LD8",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36284",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ELDORADO",
+    "series": {
+      "title": "ELDORADO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b54ywi4lj3wogqytnrhi.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "1980/09",
+    "to": "1981/12",
+    "name": "CADILLAC ELDORADO Coupe 6.0",
+    "engineCodes": "L62(368CUV8)",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "6036",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_14608",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ELDORADO",
+    "series": {
+      "title": "ELDORADO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wp3h1s4lu6nk5j3svykp.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1991/09",
+    "to": "1994/09",
+    "name": "CADILLAC ELDORADO Coupe 4.6",
+    "engineCodes": "L37",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_14609",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ELDORADO",
+    "series": {
+      "title": "ELDORADO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wp3h1s4lu6nk5j3svykp.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1994/09",
+    "to": "2002/09",
+    "name": "CADILLAC ELDORADO Coupe 4.6",
+    "engineCodes": "L37, LD8",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21986",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ELDORADO",
+    "series": {
+      "title": "ELDORADO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjcnwowzi9j5qwwv2yg8.png"
+        }
+      }
+    },
+    "model": "4.5",
+    "from": "1987/10",
+    "to": "1989/09",
+    "name": "CADILLAC ELDORADO Coupe 4.5",
+    "engineCodes": "LR6",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "4467",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21987",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ELDORADO",
+    "series": {
+      "title": "ELDORADO Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjcnwowzi9j5qwwv2yg8.png"
+        }
+      }
+    },
+    "model": "4.9",
+    "from": "1990/10",
+    "to": "1991/09",
+    "name": "CADILLAC ELDORADO Coupe 4.9",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_700418",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p4nw9nmqywxhqao4g5pm.png"
+        }
+      }
+    },
+    "model": "5.3 V8 OHV",
+    "from": "2003/01",
+    "to": "2005/12",
+    "name": "CADILLAC ESCALADE 5.3 V8 OHV",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5326",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700419",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p4nw9nmqywxhqao4g5pm.png"
+        }
+      }
+    },
+    "model": "6.0 V8",
+    "from": "2003/01",
+    "to": "2006/12",
+    "name": "CADILLAC ESCALADE 6.0 V8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700384",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "4.8",
+    "from": "2000/01",
+    "to": "2000/12",
+    "name": "CADILLAC ESCALADE 4.8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4765",
+    "liters": "4.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700385",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2000/01",
+    "to": "2000/12",
+    "name": "CADILLAC ESCALADE 5.3",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5326",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_113779",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "2003/09",
+    "to": "2005/12",
+    "name": "CADILLAC ESCALADE 5.3",
+    "engineCodes": "LM7",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_113780",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "5.3 AWD",
+    "from": "2003/09",
+    "to": "2005/12",
+    "name": "CADILLAC ESCALADE 5.3 AWD",
+    "engineCodes": "LM7",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700355",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "5.3 V8 327CID 2WD",
+    "from": "2004/01",
+    "to": "2005/12",
+    "name": "CADILLAC ESCALADE 5.3 V8 327CID 2WD",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5326",
+    "liters": "5.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_10051",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "5.7 AWD",
+    "from": "1998/10",
+    "to": "2006/10",
+    "name": "CADILLAC ESCALADE 5.7 AWD",
+    "engineCodes": "L31",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_26785",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lp0g8iirs7hyr1bz3hpo.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2001/06",
+    "to": "2006/09",
+    "name": "CADILLAC ESCALADE 6.0",
+    "engineCodes": "LQ9(364CUV8)",
+    "kw": "257",
+    "hp": "349",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_113785",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 HYBRID",
+    "from": "2010/09",
+    "to": "2013/12",
+    "name": "CADILLAC ESCALADE 6.0 HYBRID",
+    "engineCodes": "LZ1",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10493",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 HYBRID",
+    "from": "2010/11",
+    "to": "2013/12",
+    "name": "CADILLAC ESCALADE 6.0 HYBRID",
+    "engineCodes": "LZ1",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_8486",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 HYBRID AWD",
+    "from": "2010/11",
+    "to": "2013/12",
+    "name": "CADILLAC ESCALADE 6.0 HYBRID AWD",
+    "engineCodes": "LZ1",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_113787",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 HYBRID AWD",
+    "from": "2010/09",
+    "to": "2013/12",
+    "name": "CADILLAC ESCALADE 6.0 HYBRID AWD",
+    "engineCodes": "LZ1",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700357",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 V8 364CID",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE 6.0 V8 364CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700409",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.0 V8 Hybrid",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE 6.0 V8 Hybrid",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "5967",
+    "liters": "6.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_26695",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2006/10",
+    "to": "2014/12",
+    "name": "CADILLAC ESCALADE 6.2",
+    "engineCodes": "L92, L94",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_26696",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2 AWD",
+    "from": "2006/10",
+    "to": "2014/12",
+    "name": "CADILLAC ESCALADE 6.2 AWD",
+    "engineCodes": "L92, L94, L9H",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10505",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2 FLEXFUEL",
+    "from": "2006/10",
+    "to": "2014/12",
+    "name": "CADILLAC ESCALADE 6.2 FLEXFUEL",
+    "engineCodes": "L92, L94",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10506",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2 FLEXFUEL AWD",
+    "from": "2006/10",
+    "to": "2014/12",
+    "name": "CADILLAC ESCALADE 6.2 FLEXFUEL AWD",
+    "engineCodes": "L92, L94",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700407",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2 V8 ",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE 6.2 V8 ",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6199",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700408",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ovzbpnxqlhz2nmvfzgrs.png"
+        }
+      }
+    },
+    "model": "6.2 V8 Platinum",
+    "from": "2009/01",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE 6.2 V8 Platinum",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "6199",
+    "liters": "6.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_107648",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mtbdawkyw3rgyjw01vyo.png"
+        }
+      }
+    },
+    "model": "6.2 AWD",
+    "from": "2014/09",
+    "to": "2020/12",
+    "name": "CADILLAC ESCALADE 6.2 AWD",
+    "engineCodes": "L86",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_141244",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE (GMT1XL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxm2sklxsoereeeug8kx.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE (GMT1XL) 3.0 D",
+    "engineCodes": "LM2",
+    "kw": "207",
+    "hp": "281",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_141245",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE (GMT1XL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxm2sklxsoereeeug8kx.png"
+        }
+      }
+    },
+    "model": "3.0 D 4WD",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE (GMT1XL) 3.0 D 4WD",
+    "engineCodes": "LM2",
+    "kw": "207",
+    "hp": "281",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_141242",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE (GMT1XL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxm2sklxsoereeeug8kx.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE (GMT1XL) 6.2",
+    "engineCodes": "L87(376CUV8)",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_141243",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE (GMT1XL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxm2sklxsoereeeug8kx.png"
+        }
+      }
+    },
+    "model": "6.2 4WD",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE (GMT1XL) 6.2 4WD",
+    "engineCodes": "L87(376CUV8)",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_148323",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE (GMT1XL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qxm2sklxsoereeeug8kx.png"
+        }
+      }
+    },
+    "model": "V 6.2 4WD",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "CADILLAC ESCALADE (GMT1XL) V 6.2 4WD",
+    "engineCodes": "L87(376CUV8)",
+    "kw": "509",
+    "hp": "692",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134696",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "ESCALADE",
+    "series": {
+      "title": "ESCALADE Crew Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kpi1uigyhjq2nadinqqk.png"
+        }
+      }
+    },
+    "model": "6.2 LPG AWD",
+    "from": "2007/01",
+    "to": "2010/12",
+    "name": "CADILLAC ESCALADE Crew Cab Pickup 6.2 LPG AWD",
+    "engineCodes": "L92, L94",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "6162",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_22594",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ktt2nfpbu1ezlukafxko.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1985/10",
+    "to": "1986/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.0",
+    "engineCodes": "LV2",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "5038",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22017",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ktt2nfpbu1ezlukafxko.png"
+        }
+      }
+    },
+    "model": "5.7 D",
+    "from": "1984/10",
+    "to": "1986/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.7 D",
+    "engineCodes": "LF9",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "5736",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22013",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krttp7skuap4jlhokphk.png"
+        }
+      }
+    },
+    "model": "4.9",
+    "from": "1990/10",
+    "to": "1993/09",
+    "name": "CADILLAC FLEETWOOD Saloon 4.9",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22595",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krttp7skuap4jlhokphk.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1988/09",
+    "to": "1990/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.0",
+    "engineCodes": "n/a",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22014",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krttp7skuap4jlhokphk.png"
+        }
+      }
+    },
+    "model": "5.7 Brougham",
+    "from": "1989/10",
+    "to": "1993/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.7 Brougham",
+    "engineCodes": "LO5",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22019",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t4yzamasiqftipkpgrwy.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1992/09",
+    "to": "1994/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.7",
+    "engineCodes": "LO5",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22020",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "FLEETWOOD",
+    "series": {
+      "title": "FLEETWOOD Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t4yzamasiqftipkpgrwy.png"
+        }
+      }
+    },
+    "model": "5.7",
+    "from": "1994/10",
+    "to": "1997/09",
+    "name": "CADILLAC FLEETWOOD Saloon 5.7",
+    "engineCodes": "LT1(350CUV8)",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "5733",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_157094",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "LYRIQ",
+    "series": {
+      "title": "LYRIQ (6M_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jjleouz1s9hwqjzjme6u.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "CADILLAC LYRIQ (6M_) EV AWD",
+    "engineCodes": "P77, S76",
+    "kw": "388",
+    "hp": "528",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_20761",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nn0xlboztm9adh5w5el1.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2000/10",
+    "to": "2004/09",
+    "name": "CADILLAC SEVILLE 4.6",
+    "engineCodes": "L37",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14478",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nn0xlboztm9adh5w5el1.png"
+        }
+      }
+    },
+    "model": "4.6 SLS V8",
+    "from": "1997/09",
+    "to": "2004/09",
+    "name": "CADILLAC SEVILLE 4.6 SLS V8",
+    "engineCodes": "LH2",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14480",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nn0xlboztm9adh5w5el1.png"
+        }
+      }
+    },
+    "model": "4.6 STS V8",
+    "from": "1997/09",
+    "to": "2004/09",
+    "name": "CADILLAC SEVILLE 4.6 STS V8",
+    "engineCodes": "LH2",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25235",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE (6K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gt3also7fwrdag9fhjlb.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1992/06",
+    "to": "1993/09",
+    "name": "CADILLAC SEVILLE (6K_) 4.6",
+    "engineCodes": "LD8",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25236",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE (6K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gt3also7fwrdag9fhjlb.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1993/10",
+    "to": "1997/09",
+    "name": "CADILLAC SEVILLE (6K_) 4.6",
+    "engineCodes": "LD8",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25237",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE (6K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gt3also7fwrdag9fhjlb.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1992/06",
+    "to": "1997/09",
+    "name": "CADILLAC SEVILLE (6K_) 4.6",
+    "engineCodes": "L37",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28494",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE (6K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gt3also7fwrdag9fhjlb.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "1993/10",
+    "to": "1997/09",
+    "name": "CADILLAC SEVILLE (6K_) 4.6",
+    "engineCodes": "L37",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36399",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE (6K_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gt3also7fwrdag9fhjlb.png"
+        }
+      }
+    },
+    "model": "4.9",
+    "from": "1992/06",
+    "to": "1993/12",
+    "name": "CADILLAC SEVILLE (6K_) 4.9",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21453",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE II (K)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rniqblfrpfjvv98s39qd.png"
+        }
+      }
+    },
+    "model": "4.5",
+    "from": "1987/10",
+    "to": "1989/09",
+    "name": "CADILLAC SEVILLE II (K) 4.5",
+    "engineCodes": "LR6",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "4467",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9107",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE II (K)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rniqblfrpfjvv98s39qd.png"
+        }
+      }
+    },
+    "model": "4.5 V8",
+    "from": "1987/09",
+    "to": "1990/09",
+    "name": "CADILLAC SEVILLE II (K) 4.5 V8",
+    "engineCodes": "LW2(273CUV8)",
+    "kw": "134",
+    "hp": "182",
+    "ccm": "4467",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21454",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE II (K)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rniqblfrpfjvv98s39qd.png"
+        }
+      }
+    },
+    "model": "4.9",
+    "from": "1990/10",
+    "to": "1991/12",
+    "name": "CADILLAC SEVILLE II (K) 4.9",
+    "engineCodes": "L26(299CUV8)",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "4893",
+    "liters": "4.9",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36396",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtiwicmmwiqvblqoojwe.png"
+        }
+      }
+    },
+    "model": "4.1",
+    "from": "1980/09",
+    "to": "1982/12",
+    "name": "CADILLAC SEVILLE Saloon 4.1",
+    "engineCodes": "LC4",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "4128",
+    "liters": "4.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8414",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SEVILLE",
+    "series": {
+      "title": "SEVILLE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vtiwicmmwiqvblqoojwe.png"
+        }
+      }
+    },
+    "model": "5.7 D",
+    "from": "1979/08",
+    "to": "1985/12",
+    "name": "CADILLAC SEVILLE Saloon 5.7 D",
+    "engineCodes": "LF9",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "5736",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28013",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmnjjkwsixwcxervggam.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2004/01",
+    "to": "2008/12",
+    "name": "CADILLAC SRX 3.6",
+    "engineCodes": "LY7",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_18240",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmnjjkwsixwcxervggam.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2004/07",
+    "to": "2008/12",
+    "name": "CADILLAC SRX 3.6 AWD",
+    "engineCodes": "LY7",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_18241",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gmnjjkwsixwcxervggam.png"
+        }
+      }
+    },
+    "model": "4.6 AWD",
+    "from": "2003/09",
+    "to": "2009/12",
+    "name": "CADILLAC SRX 4.6 AWD",
+    "engineCodes": "LH2",
+    "kw": "239",
+    "hp": "325",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10497",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "2.8 AWD",
+    "from": "2009/01",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 2.8 AWD",
+    "engineCodes": "LAU",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134705",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2014/01",
+    "to": "2016/04",
+    "name": "CADILLAC SRX 3.0",
+    "engineCodes": "LF1",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9536",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2009/01",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 3.0",
+    "engineCodes": "LF1",
+    "kw": "198",
+    "hp": "269",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134707",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2014/01",
+    "to": "2016/04",
+    "name": "CADILLAC SRX 3.0 AWD",
+    "engineCodes": "LF1",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9537",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2009/01",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 3.0 AWD",
+    "engineCodes": "LF1",
+    "kw": "198",
+    "hp": "269",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12025",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.0 AWD",
+    "from": "2009/01",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 3.0 AWD",
+    "engineCodes": "LF1, LFW",
+    "kw": "199",
+    "hp": "270",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_57400",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2012/10",
+    "to": "2016/04",
+    "name": "CADILLAC SRX 3.6 AWD",
+    "engineCodes": "LFX",
+    "kw": "234",
+    "hp": "318",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_54547",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel",
+    "from": "2011/09",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 3.6 Flexfuel",
+    "engineCodes": "LFX",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_54548",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "SRX",
+    "series": {
+      "title": "SRX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9waji1iodfv1gvrwu3q.png"
+        }
+      }
+    },
+    "model": "3.6 Flexfuel AWD",
+    "from": "2011/09",
+    "to": "2016/12",
+    "name": "CADILLAC SRX 3.6 Flexfuel AWD",
+    "engineCodes": "LFX",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19160",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgruvhwhlpvzu7f7hezu.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2005/05",
+    "to": "2007/12",
+    "name": "CADILLAC STS 3.6",
+    "engineCodes": "LY7",
+    "kw": "189",
+    "hp": "257",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19162",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgruvhwhlpvzu7f7hezu.png"
+        }
+      }
+    },
+    "model": "4.4 Kompressor",
+    "from": "2005/09",
+    "to": "2007/12",
+    "name": "CADILLAC STS 4.4 Kompressor",
+    "engineCodes": "LC3(267CUV8)",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "4371",
+    "liters": "4.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10507",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgruvhwhlpvzu7f7hezu.png"
+        }
+      }
+    },
+    "model": "4.4 Kompressor AWD",
+    "from": "2005/09",
+    "to": "2007/12",
+    "name": "CADILLAC STS 4.4 Kompressor AWD",
+    "engineCodes": "LC3(267CUV8)",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "4371",
+    "liters": "4.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19161",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgruvhwhlpvzu7f7hezu.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2005/05",
+    "to": "2007/12",
+    "name": "CADILLAC STS 4.6",
+    "engineCodes": "LH2",
+    "kw": "239",
+    "hp": "325",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9713",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgruvhwhlpvzu7f7hezu.png"
+        }
+      }
+    },
+    "model": "4.6 AWD",
+    "from": "2004/09",
+    "to": "2005/12",
+    "name": "CADILLAC STS 4.6 AWD",
+    "engineCodes": "LH2",
+    "kw": "239",
+    "hp": "325",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8490",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "STS",
+    "series": {
+      "title": "STS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fkzzvmw3fh7it4wa37ej.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2009/10",
+    "to": "2012/12",
+    "name": "CADILLAC STS 3.6",
+    "engineCodes": "LLT",
+    "kw": "229",
+    "hp": "311",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7723",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XLR",
+    "series": {
+      "title": "XLR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aejhulghlijuj0ryb7ot.png"
+        }
+      }
+    },
+    "model": "4.4",
+    "from": "2004/03",
+    "to": "2009/09",
+    "name": "CADILLAC XLR 4.4",
+    "engineCodes": "LC3(267CUV8)",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "4371",
+    "liters": "4.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_700315",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XLR",
+    "series": {
+      "title": "XLR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aejhulghlijuj0ryb7ot.png"
+        }
+      }
+    },
+    "model": "4.4 V8 vinD 267CID DOHC",
+    "from": "2006/01",
+    "to": "2009/12",
+    "name": "CADILLAC XLR 4.4 V8 vinD 267CID DOHC",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4371",
+    "liters": "4.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_17981",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XLR",
+    "series": {
+      "title": "XLR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aejhulghlijuj0ryb7ot.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2004/03",
+    "to": "2009/09",
+    "name": "CADILLAC XLR 4.6",
+    "engineCodes": "LH2",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "4565",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_130859",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT4",
+    "series": {
+      "title": "XT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ewwvlnc25ekmzesoouey.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "CADILLAC XT4 2.0",
+    "engineCodes": "LSY",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145425",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT4",
+    "series": {
+      "title": "XT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ewwvlnc25ekmzesoouey.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CADILLAC XT4 2.0 AWD",
+    "engineCodes": "LSY",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145426",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT4",
+    "series": {
+      "title": "XT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ewwvlnc25ekmzesoouey.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CADILLAC XT4 2.0 D",
+    "engineCodes": "LSQ",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145427",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT4",
+    "series": {
+      "title": "XT4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ewwvlnc25ekmzesoouey.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CADILLAC XT4 2.0 D AWD",
+    "engineCodes": "LSQ",
+    "kw": "128",
+    "hp": "174",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146426",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT5",
+    "series": {
+      "title": "XT5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pfj11qvlgatifrso1cga.png"
+        }
+      }
+    },
+    "model": "2.0 T AWD",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "CADILLAC XT5 2.0 T AWD",
+    "engineCodes": "LSY",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119844",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT5",
+    "series": {
+      "title": "XT5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pfj11qvlgatifrso1cga.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "CADILLAC XT5 3.6",
+    "engineCodes": "LGX",
+    "kw": "231",
+    "hp": "314",
+    "ccm": "3649",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119845",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XT5",
+    "series": {
+      "title": "XT5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pfj11qvlgatifrso1cga.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "CADILLAC XT5 3.6 AWD",
+    "engineCodes": "LGX",
+    "kw": "231",
+    "hp": "314",
+    "ccm": "3649",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_56312",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XTS",
+    "series": {
+      "title": "XTS (1P5)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ltyv6npixbhxp8lzrfep.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "CADILLAC XTS (1P5) 3.6",
+    "engineCodes": "LFX",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_56316",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XTS",
+    "series": {
+      "title": "XTS (1P5)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ltyv6npixbhxp8lzrfep.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2012/04",
+    "to": "n/a",
+    "name": "CADILLAC XTS (1P5) 3.6 AWD",
+    "engineCodes": "LFX",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_107096",
+    "manufacturer": {
+      "title": "CADILLAC"
+    },
+    "family": "XTS",
+    "series": {
+      "title": "XTS (1P5)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ltyv6npixbhxp8lzrfep.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "CADILLAC XTS (1P5) 3.6 AWD",
+    "engineCodes": "LF3(218CUV6)",
+    "kw": "306",
+    "hp": "416",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

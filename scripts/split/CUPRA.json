@@ -1,0 +1,1682 @@
+[
+  {
+    "code": "CAR_154768",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "ATECA",
+    "series": {
+      "title": "ATECA (KH7, KHP, KBP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ifp4cm4xjl0jnuytchwy.png"
+        }
+      }
+    },
+    "model": "1.5 TSI",
+    "from": "2023/07",
+    "to": "n/a",
+    "name": "CUPRA ATECA (KH7, KHP, KBP) 1.5 TSI",
+    "engineCodes": "DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154767",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "ATECA",
+    "series": {
+      "title": "ATECA (KH7, KHP, KBP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ifp4cm4xjl0jnuytchwy.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "CUPRA ATECA (KH7, KHP, KBP) 2.0 TSI 4Drive",
+    "engineCodes": "DNNA",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133290",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "ATECA",
+    "series": {
+      "title": "ATECA (KH7, KHP, KBP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ifp4cm4xjl0jnuytchwy.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2018/09",
+    "to": "n/a",
+    "name": "CUPRA ATECA (KH7, KHP, KBP) 2.0 TSI 4Drive",
+    "engineCodes": "DNFC, DNUE",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145055",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "45",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 45",
+    "engineCodes": "EBJD",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145053",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "58",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 58",
+    "engineCodes": "EBJC",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145056",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "58 e-boost",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 58 e-boost",
+    "engineCodes": "ECWB",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145057",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "77 e-boost",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 77 e-boost",
+    "engineCodes": "ECWA",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801320",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "82",
+    "from": "2024/06",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 82",
+    "engineCodes": "EDCA",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801915",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "84",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 84",
+    "engineCodes": "EDCA",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801917",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "84",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 84",
+    "engineCodes": "n/a",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801914",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "84",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) 84",
+    "engineCodes": "EDCA",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_800078",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "BORN",
+    "series": {
+      "title": "BORN (K11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmvtm54j6bkywud2zhpi.png"
+        }
+      }
+    },
+    "model": "VZ",
+    "from": "2024/06",
+    "to": "n/a",
+    "name": "CUPRA BORN (K11) VZ",
+    "engineCodes": "EEWA",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143541",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.4 e-Hybrid",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.4 e-Hybrid",
+    "engineCodes": "DGEA, EANA",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143543",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.4 e-Hybrid VZ",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.4 e-Hybrid VZ",
+    "engineCodes": "DGEA, EANA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800408",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.5 e-HYBRID",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.5 e-HYBRID",
+    "engineCodes": "DUCB",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159163",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.5 e-HYBRID VZ",
+    "from": "2024/06",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.5 e-HYBRID VZ",
+    "engineCodes": "DUCA, EANB",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159005",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.5 eTSI",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.5 eTSI",
+    "engineCodes": "DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142458",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "1.5 TSI",
+    "from": "2020/11",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 1.5 TSI",
+    "engineCodes": "DPCA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143537",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TDI",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TDI",
+    "engineCodes": "DTTA, DTTC",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143539",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TDI 4Drive",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TDI 4Drive",
+    "engineCodes": "DTTA, DTTC",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146317",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TSI",
+    "engineCodes": "CZPB",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143542",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TSI",
+    "engineCodes": "DNPA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143544",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TSI 4Drive",
+    "engineCodes": "DNNA",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801873",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2025/04",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TSI 4Drive",
+    "engineCodes": "DNNE",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142277",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 TSI 4Drive",
+    "engineCodes": "DNFB",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800955",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 VZ",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 VZ",
+    "engineCodes": "DNPD",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159106",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.0 VZ 4Drive",
+    "from": "2024/08",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.0 VZ 4Drive",
+    "engineCodes": "DNFF",
+    "kw": "245",
+    "hp": "333",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145688",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "FORMENTOR",
+    "series": {
+      "title": "FORMENTOR (KM7, KMP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mw7zhthzfy90hxsqsbgd.png"
+        }
+      }
+    },
+    "model": "2.5 VZ5 4Drive",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "CUPRA FORMENTOR (KM7, KMP) 2.5 VZ5 4Drive",
+    "engineCodes": "DNWB",
+    "kw": "287",
+    "hp": "390",
+    "ccm": "2480",
+    "liters": "2.5",
+    "cylinders": "5",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145598",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.4 e-HYBRID",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.4 e-HYBRID",
+    "engineCodes": "DGEA, EANA",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_142280",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.4 e-HYBRID",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.4 e-HYBRID",
+    "engineCodes": "DGEA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_800303",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.5 e-HYBRID",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.5 e-HYBRID",
+    "engineCodes": "DUCB, EANB",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_149225",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.5 eTSI",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.5 eTSI",
+    "engineCodes": "DFYA",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_150589",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.5 TSI",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.5 TSI",
+    "engineCodes": "DPCA, DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_159266",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "1.5 VZ e-HYBRID",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 1.5 VZ e-HYBRID",
+    "engineCodes": "DUCA, EANB",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_152943",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "2.0 TDI",
+    "from": "2022/11",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 2.0 TDI",
+    "engineCodes": "DTTA, DTTC, DXRB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_150590",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 2.0 TSI",
+    "engineCodes": "DNNA",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145008",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 2.0 TSI",
+    "engineCodes": "DNPA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145009",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON (KL1, KU1, KUG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ytgkpxrhynud2jkavq6w.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "CUPRA LEON (KL1, KU1, KUG) 2.0 TSI",
+    "engineCodes": "DNFC",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145599",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "1.4 e-HYBRID",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 1.4 e-HYBRID",
+    "engineCodes": "DGEA, EANA",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_150583",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "1.5 eTSI",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 1.5 eTSI",
+    "engineCodes": "DFYA, DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_150588",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "1.5 TSI",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 1.5 TSI",
+    "engineCodes": "DPCA, DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_152945",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TDI",
+    "from": "2022/11",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TDI",
+    "engineCodes": "DTTA, DTTC, DXRB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_152948",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TDI 4Drive",
+    "from": "2022/11",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TDI 4Drive",
+    "engineCodes": "DTTC",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1968",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_150587",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TSI",
+    "engineCodes": "DNNA",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_145010",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TSI",
+    "engineCodes": "DNPA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_145011",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TSI",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TSI",
+    "engineCodes": "DNFC",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_801874",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2025/04",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TSI 4Drive",
+    "engineCodes": "DNNE",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_145012",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 TSI 4Drive",
+    "engineCodes": "DNFB",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_800299",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "2.0 VZ 4Drive",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) 2.0 VZ 4Drive",
+    "engineCodes": "DNFF",
+    "kw": "245",
+    "hp": "333",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142281",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "e-HYBRID",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) e-HYBRID",
+    "engineCodes": "DGEA",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1395",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_800304",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "e-HYBRID",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) e-HYBRID",
+    "engineCodes": "DUCB",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_159267",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "LEON",
+    "series": {
+      "title": "LEON Sportstourer (KL8, KU8, KUD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlarqhkeikup0nzzdwaf.png"
+        }
+      }
+    },
+    "model": "VZ e-HYBRID",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "CUPRA LEON Sportstourer (KL8, KU8, KUD) VZ e-HYBRID",
+    "engineCodes": "DUCA, EANB",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_156459",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TAVASCAN",
+    "series": {
+      "title": "TAVASCAN (KR1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cc342kygbm5paojyznk6.png"
+        }
+      }
+    },
+    "model": "Endurance",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "CUPRA TAVASCAN (KR1) Endurance",
+    "engineCodes": "EDFA",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156460",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TAVASCAN",
+    "series": {
+      "title": "TAVASCAN (KR1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cc342kygbm5paojyznk6.png"
+        }
+      }
+    },
+    "model": "VZ 4Drive",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "CUPRA TAVASCAN (KR1) VZ 4Drive",
+    "engineCodes": "EDDA, EDFA",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801130",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "1.5 eHybrid",
+    "from": "2024/06",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 1.5 eHybrid",
+    "engineCodes": "DUCB",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800546",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "1.5 e-HYBRID VZ",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 1.5 e-HYBRID VZ",
+    "engineCodes": "DUCA",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800545",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "1.5 eTSI",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 1.5 eTSI",
+    "engineCodes": "DXDB",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801240",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "2.0 TSI 4Drive",
+    "from": "2025/01",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 2.0 TSI 4Drive",
+    "engineCodes": "DNNE",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800549",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "2.0 TSI VZ 4Drive",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 2.0 TSI VZ 4Drive",
+    "engineCodes": "DNPB",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801224",
+    "manufacturer": {
+      "title": "CUPRA"
+    },
+    "family": "TERRAMAR",
+    "series": {
+      "title": "TERRAMAR (KP1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/prm4ehbankcjsx3qocj5.png"
+        }
+      }
+    },
+    "model": "2.0 TSI VZ 4Drive",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "CUPRA TERRAMAR (KP1) 2.0 TSI VZ 4Drive",
+    "engineCodes": "n/a",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "1984",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

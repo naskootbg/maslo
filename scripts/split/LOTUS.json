@@ -1,0 +1,1318 @@
+[
+  {
+    "code": "CAR_34805",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "2",
+    "series": {
+      "title": "2 ELEVEN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mmmuxnjkqedkl2b323dm.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2007/04",
+    "to": "2011/07",
+    "name": "LOTUS 2 ELEVEN 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_106234",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "2",
+    "series": {
+      "title": "2 ELEVEN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mmmuxnjkqedkl2b323dm.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2007/04",
+    "to": "2011/07",
+    "name": "LOTUS 2 ELEVEN 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128117",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "3",
+    "series": {
+      "title": "3 ELEVEN Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sywlkurksmon5hdtgvuo.png"
+        }
+      }
+    },
+    "model": "3.5 Road",
+    "from": "2016/02",
+    "to": "n/a",
+    "name": "LOTUS 3 ELEVEN Convertible 3.5 Road",
+    "engineCodes": "2GR-FE",
+    "kw": "306",
+    "hp": "416",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9727",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELAN",
+    "series": {
+      "title": "ELAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etlqfdpoltvzxnju8gbu.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V Turbo",
+    "from": "1989/09",
+    "to": "1995/11",
+    "name": "LOTUS ELAN 1.6 i 16V Turbo",
+    "engineCodes": "4XE1-T",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_150745",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELETRE",
+    "series": {
+      "title": "ELETRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pu1zpivozbs56lxeems3.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/10",
+    "to": "n/a",
+    "name": "LOTUS ELETRE EV All-wheel Drive",
+    "engineCodes": "TZ230XS225",
+    "kw": "450",
+    "hp": "612",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150746",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELETRE",
+    "series": {
+      "title": "ELETRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pu1zpivozbs56lxeems3.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/10",
+    "to": "n/a",
+    "name": "LOTUS ELETRE EV All-wheel Drive",
+    "engineCodes": "TZ230XS225, TZ264XY000",
+    "kw": "675",
+    "hp": "918",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9722",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igyfamruuzimvkgwf9u9.png"
+        }
+      }
+    },
+    "model": "111 S",
+    "from": "1999/03",
+    "to": "2000/11",
+    "name": "LOTUS ELISE 111 S",
+    "engineCodes": "18 K4K",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9721",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igyfamruuzimvkgwf9u9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1995/08",
+    "to": "2000/11",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "18 K4F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_106237",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igyfamruuzimvkgwf9u9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1998/11",
+    "to": "2001/01",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "18 K4G",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108250",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igyfamruuzimvkgwf9u9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1998/11",
+    "to": "2001/01",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "18 K4K",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108251",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igyfamruuzimvkgwf9u9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1999/03",
+    "to": "2001/01",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "18 K4K",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34807",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2007/06",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.6",
+    "engineCodes": "1ZR-FAE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15636",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/11",
+    "to": "2005/08",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "18 K4F",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_29910",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2003/10",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "1ZZ-FE",
+    "kw": "99",
+    "hp": "135",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16847",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2002/05",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_25103",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2002/11",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17860",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2004/01",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_56829",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2004/01",
+    "to": "2013/10",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "2ZZ-GE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34808",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2007/06",
+    "to": "n/a",
+    "name": "LOTUS ELISE 1.8",
+    "engineCodes": "2ZR-FE",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_129512",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "CUP 250",
+    "from": "2016/02",
+    "to": "n/a",
+    "name": "LOTUS ELISE CUP 250",
+    "engineCodes": "n/a",
+    "kw": "181",
+    "hp": "246",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_145186",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/riv46txwvoutoky7baoh.png"
+        }
+      }
+    },
+    "model": "Sport 240",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "LOTUS ELISE Sport 240",
+    "engineCodes": "2ZR-FE",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_14660",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ELISE",
+    "series": {
+      "title": "ELISE 340 R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xzzj0ust2puwllgn41ck.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2000/03",
+    "to": "2001/02",
+    "name": "LOTUS ELISE 340 R 1.8",
+    "engineCodes": "n/a",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_157462",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EMEYA",
+    "series": {
+      "title": "EMEYA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2coibxrh05szb9io23l.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "LOTUS EMEYA EV All-wheel Drive",
+    "engineCodes": "TZ230XS225",
+    "kw": "450",
+    "hp": "612",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_157463",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EMEYA",
+    "series": {
+      "title": "EMEYA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2coibxrh05szb9io23l.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2024/01",
+    "to": "n/a",
+    "name": "LOTUS EMEYA EV All-wheel Drive",
+    "engineCodes": "TZ230XS225, TZ264XY000",
+    "kw": "675",
+    "hp": "918",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_150688",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EMIRA",
+    "series": {
+      "title": "EMIRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jy79li7epfhzxfo8eedc.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "LOTUS EMIRA 2.0",
+    "engineCodes": "M 139.980",
+    "kw": "268",
+    "hp": "364",
+    "ccm": "1991",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_148227",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EMIRA",
+    "series": {
+      "title": "EMIRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jy79li7epfhzxfo8eedc.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "LOTUS EMIRA 3.5",
+    "engineCodes": "2GR-FE",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9724",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ESPRIT",
+    "series": {
+      "title": "ESPRIT S4 (082)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxbscd2qhdojygcyyh3y.png"
+        }
+      }
+    },
+    "model": "2.2 16V Turbo SE",
+    "from": "1989/05",
+    "to": "1996/09",
+    "name": "LOTUS ESPRIT S4 (082) 2.2 16V Turbo SE",
+    "engineCodes": "910 S",
+    "kw": "197",
+    "hp": "268",
+    "ccm": "2174",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9723",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "ESPRIT",
+    "series": {
+      "title": "ESPRIT S4 (082)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xxbscd2qhdojygcyyh3y.png"
+        }
+      }
+    },
+    "model": "3.5 V8 32V Turbo",
+    "from": "1996/02",
+    "to": "2003/06",
+    "name": "LOTUS ESPRIT S4 (082) 3.5 V8 32V Turbo",
+    "engineCodes": "918",
+    "kw": "260",
+    "hp": "354",
+    "ccm": "3506",
+    "liters": "3.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19895",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EUROPA",
+    "series": {
+      "title": "EUROPA S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jece0desyj0qcqo5lwiw.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2006/07",
+    "to": "n/a",
+    "name": "LOTUS EUROPA S 2.0 Turbo",
+    "engineCodes": "Z 20 LER",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34819",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EUROPA",
+    "series": {
+      "title": "EUROPA S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jece0desyj0qcqo5lwiw.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2008/09",
+    "to": "n/a",
+    "name": "LOTUS EUROPA S 2.0 Turbo",
+    "engineCodes": "Z 20 LER",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_31209",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EVORA",
+    "series": {
+      "title": "EVORA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u6bzqmdqmkqktzvxmxct.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2009/05",
+    "to": "2016/04",
+    "name": "LOTUS EVORA 3.5",
+    "engineCodes": "2GR-FE",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_117729",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EVORA",
+    "series": {
+      "title": "EVORA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u6bzqmdqmkqktzvxmxct.png"
+        }
+      }
+    },
+    "model": "3.5 400",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "LOTUS EVORA 3.5 400",
+    "engineCodes": "2GR-FE",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_127088",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EVORA",
+    "series": {
+      "title": "EVORA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u6bzqmdqmkqktzvxmxct.png"
+        }
+      }
+    },
+    "model": "3.5 410",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "LOTUS EVORA 3.5 410",
+    "engineCodes": "2GR-FE",
+    "kw": "306",
+    "hp": "416",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128430",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EVORA",
+    "series": {
+      "title": "EVORA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u6bzqmdqmkqktzvxmxct.png"
+        }
+      }
+    },
+    "model": "3.5 430",
+    "from": "2017/06",
+    "to": "n/a",
+    "name": "LOTUS EVORA 3.5 430",
+    "engineCodes": "2GR-FE",
+    "kw": "321",
+    "hp": "436",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7843",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EVORA",
+    "series": {
+      "title": "EVORA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u6bzqmdqmkqktzvxmxct.png"
+        }
+      }
+    },
+    "model": "3.5 S",
+    "from": "2010/12",
+    "to": "2016/04",
+    "name": "LOTUS EVORA 3.5 S",
+    "engineCodes": "2GR-FE",
+    "kw": "258",
+    "hp": "351",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_55601",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hezfv3n7mqwm7mxneg9k.png"
+        }
+      }
+    },
+    "model": "3.5 350 S",
+    "from": "2012/06",
+    "to": "n/a",
+    "name": "LOTUS EXIGE 3.5 350 S",
+    "engineCodes": "2GR-FE",
+    "kw": "257",
+    "hp": "350",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_127092",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hezfv3n7mqwm7mxneg9k.png"
+        }
+      }
+    },
+    "model": "3.5 380",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "LOTUS EXIGE 3.5 380",
+    "engineCodes": "2GR-FE",
+    "kw": "280",
+    "hp": "380",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_145037",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hezfv3n7mqwm7mxneg9k.png"
+        }
+      }
+    },
+    "model": "3.5 390",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "LOTUS EXIGE 3.5 390",
+    "engineCodes": "2GR-FE",
+    "kw": "296",
+    "hp": "402",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_145039",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hezfv3n7mqwm7mxneg9k.png"
+        }
+      }
+    },
+    "model": "3.5 420",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "LOTUS EXIGE 3.5 420",
+    "engineCodes": "2GR-FE",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16817",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2000/05",
+    "to": "2008/07",
+    "name": "LOTUS EXIGE (SCC_) 1.8 16V",
+    "engineCodes": "2ZZ-GE",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16818",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2001/09",
+    "to": "2008/07",
+    "name": "LOTUS EXIGE (SCC_) 1.8 16V",
+    "engineCodes": "2ZZ-GE",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19378",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 16V",
+    "from": "2006/04",
+    "to": "2012/06",
+    "name": "LOTUS EXIGE (SCC_) 1.8 16V",
+    "engineCodes": "2ZZ-GE",
+    "kw": "163",
+    "hp": "222",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_19759",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 265 E",
+    "from": "2006/08",
+    "to": "2012/06",
+    "name": "LOTUS EXIGE (SCC_) 1.8 265 E",
+    "engineCodes": "2ZZ-GE",
+    "kw": "197",
+    "hp": "268",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34815",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 Cup 260",
+    "from": "2006/04",
+    "to": "2012/06",
+    "name": "LOTUS EXIGE (SCC_) 1.8 Cup 260",
+    "engineCodes": "2ZZ-GE",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_11127",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE (SCC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbmttfyf8wosmoqt3vbh.png"
+        }
+      }
+    },
+    "model": "1.8 GT3",
+    "from": "2006/08",
+    "to": "2012/06",
+    "name": "LOTUS EXIGE (SCC_) 1.8 GT3",
+    "engineCodes": "2ZZ-GE",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129518",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mdfoslnivhnw9pgkr0fq.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "2012/06",
+    "to": "2021/12",
+    "name": "LOTUS EXIGE Convertible 3.5",
+    "engineCodes": "2GR-FE",
+    "kw": "257",
+    "hp": "349",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_135638",
+    "manufacturer": {
+      "title": "LOTUS"
+    },
+    "family": "EXIGE",
+    "series": {
+      "title": "EXIGE Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mdfoslnivhnw9pgkr0fq.png"
+        }
+      }
+    },
+    "model": "3.5 380",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "LOTUS EXIGE Convertible 3.5 380",
+    "engineCodes": "n/a",
+    "kw": "279",
+    "hp": "379",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "code": "CAR_56058",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kw4gfgr4byr5wocw0au0.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1985/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Bus 2.5 D",
+    "engineCodes": "14J",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2495",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_16801",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kw4gfgr4byr5wocw0au0.png"
+        }
+      }
+    },
+    "model": "3.5",
+    "from": "1984/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Bus 3.5",
+    "engineCodes": "n/a",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "3528",
+    "liters": "3.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_134100",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Platform/Chassis (ZK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wwy3vtjetv3nsxwgiqgz.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "1986/11",
+    "to": "1989/04",
+    "name": "LDV FREIGHT ROVER SHERPA Platform/Chassis (ZK) 2.0 D",
+    "engineCodes": "BA20",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_134103",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Platform/Chassis (ZK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wwy3vtjetv3nsxwgiqgz.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1984/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Platform/Chassis (ZK) 2.5 D",
+    "engineCodes": "14J",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2495",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_134104",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Platform/Chassis (ZK)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wwy3vtjetv3nsxwgiqgz.png"
+        }
+      }
+    },
+    "model": "2.5 D All-wheel Drive",
+    "from": "1985/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Platform/Chassis (ZK) 2.5 D All-wheel Drive",
+    "engineCodes": "14J",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2495",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_109427",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rmkpsxmesphpe64afktx.png"
+        }
+      }
+    },
+    "model": "2.0 D",
+    "from": "1986/11",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Van 2.0 D",
+    "engineCodes": "BA20",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_57217",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rmkpsxmesphpe64afktx.png"
+        }
+      }
+    },
+    "model": "2.5 D",
+    "from": "1984/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Van 2.5 D",
+    "engineCodes": "14J",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2495",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_57216",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "FREIGHT",
+    "series": {
+      "title": "FREIGHT ROVER SHERPA Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rmkpsxmesphpe64afktx.png"
+        }
+      }
+    },
+    "model": "2.5 D All-wheel Drive",
+    "from": "1984/07",
+    "to": "1989/03",
+    "name": "LDV FREIGHT ROVER SHERPA Van 2.5 D All-wheel Drive",
+    "engineCodes": "14J",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2495",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_16793",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "SHERPA",
+    "series": {
+      "title": "SHERPA Bus (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1974/03",
+    "to": "1978/09",
+    "name": "LDV SHERPA Bus (AS) 1.6",
+    "engineCodes": "KB16",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1622",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_16794",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "SHERPA",
+    "series": {
+      "title": "SHERPA Bus (AS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.7",
+    "from": "1978/10",
+    "to": "1982/12",
+    "name": "LDV SHERPA Bus (AS) 1.7",
+    "engineCodes": "KB17",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1700",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_16797",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "SHERPA",
+    "series": {
+      "title": "SHERPA Bus (FR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kp1hvxsghdrhkzph0vip.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1983/01",
+    "to": "1988/09",
+    "name": "LDV SHERPA Bus (FR) 1.6",
+    "engineCodes": "G16A",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_16799",
+    "manufacturer": {
+      "title": "LDV"
+    },
+    "family": "SHERPA",
+    "series": {
+      "title": "SHERPA Bus (FR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kp1hvxsghdrhkzph0vip.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1983/01",
+    "to": "1988/09",
+    "name": "LDV SHERPA Bus (FR) 1.8",
+    "engineCodes": "G18A",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1760",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  }
+]

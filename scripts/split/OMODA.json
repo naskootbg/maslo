@@ -1,0 +1,226 @@
+[
+  {
+    "code": "CAR_801129",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "5",
+    "series": {
+      "title": "5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oncpqgadcpsexa66pvyv.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "OMODA 5 1.6",
+    "engineCodes": "n/a",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157988",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "5",
+    "series": {
+      "title": "5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oncpqgadcpsexa66pvyv.png"
+        }
+      }
+    },
+    "model": "E5 All-wheel Drive",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "OMODA 5 E5 All-wheel Drive",
+    "engineCodes": "n/a",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700713",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "9",
+    "series": {
+      "title": "9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5I PHEV C-DM",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "OMODA 9 1.5I PHEV C-DM",
+    "engineCodes": "n/a",
+    "kw": "442",
+    "hp": "601",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700712",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "9",
+    "series": {
+      "title": "9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0I Turbo",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "OMODA 9 2.0I Turbo",
+    "engineCodes": "n/a",
+    "kw": "192",
+    "hp": "261",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_161660",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "9",
+    "series": {
+      "title": "9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "PHEV AWD",
+    "from": "2025/05",
+    "to": "n/a",
+    "name": "OMODA 9 PHEV AWD",
+    "engineCodes": "SQRH4J15",
+    "kw": "393",
+    "hp": "534",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156928",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "C5",
+    "series": {
+      "title": "C5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooedzgurk2oosur6tzbw.png"
+        }
+      }
+    },
+    "model": "1.5 Turbo",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "OMODA C5 1.5 Turbo",
+    "engineCodes": "SQRE4T15C",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156931",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "C5",
+    "series": {
+      "title": "C5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooedzgurk2oosur6tzbw.png"
+        }
+      }
+    },
+    "model": "1.6 Turbo",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "OMODA C5 1.6 Turbo",
+    "engineCodes": "SQRF4J16",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158098",
+    "manufacturer": {
+      "title": "OMODA"
+    },
+    "family": "C5",
+    "series": {
+      "title": "C5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooedzgurk2oosur6tzbw.png"
+        }
+      }
+    },
+    "model": "GT 1.6",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "OMODA C5 GT 1.6",
+    "engineCodes": "SQRF4J16",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

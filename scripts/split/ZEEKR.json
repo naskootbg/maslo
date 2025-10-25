@@ -1,0 +1,170 @@
+[
+  {
+    "code": "CAR_144844",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "001",
+    "series": {
+      "title": "001",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "ZEEKR 001 EV",
+    "engineCodes": "TZ184XY180, TZ220XSA01, TZ220XSA02",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144846",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "001",
+    "series": {
+      "title": "001",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "ZEEKR 001 EV All-wheel Drive",
+    "engineCodes": "TZ184XY180, TZ220XSA01",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_150971",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "009",
+    "series": {
+      "title": "009",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ocej4rascdwzitnc6igr.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/11",
+    "to": "n/a",
+    "name": "ZEEKR 009 EV All-wheel Drive",
+    "engineCodes": "TZ220XSA01, TZ220XSA02",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_160480",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "7X",
+    "series": {
+      "title": "7X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "ZEEKR 7X EV",
+    "engineCodes": "YS190XYE01",
+    "kw": "470",
+    "hp": "639",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_153586",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "X",
+    "series": {
+      "title": "X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ntbnwufvs7d5pxadulan.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "ZEEKR X EV",
+    "engineCodes": "TZ220XSA02",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_153587",
+    "manufacturer": {
+      "title": "ZEEKR"
+    },
+    "family": "X",
+    "series": {
+      "title": "X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ntbnwufvs7d5pxadulan.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "ZEEKR X EV All-wheel Drive",
+    "engineCodes": "TZ180XSB01, TZ220XSA02",
+    "kw": "315",
+    "hp": "428",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

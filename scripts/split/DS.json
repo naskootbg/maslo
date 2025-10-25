@@ -1,0 +1,1822 @@
+[
+  {
+    "code": "CAR_118004",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.2 THP 110 / PureTech 110 (SAHNPS, SAHNZ6, SAHNZT)",
+    "from": "2015/04",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.2 THP 110 / PureTech 110 (SAHNPS, SAHNZ6, SAHNZT)",
+    "engineCodes": "HNP (EB2ADT), HNZ (EB2DT)",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118598",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.2 THP 130 (SAHNYM)",
+    "from": "2015/09",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.2 THP 130 (SAHNYM)",
+    "engineCodes": "HNY (EB2DTS)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118003",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.2 VTi 82 (SAHMZ6)",
+    "from": "2015/04",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.2 VTi 82 (SAHMZ6)",
+    "engineCodes": "HMZ (EB2), HMZ (EB2F)",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_146611",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.4 HDi 70 (SA8HR4, SA8HP4)",
+    "from": "2015/07",
+    "to": "2016/12",
+    "name": "DS DS 3 (SA_) 1.4 HDi 70 (SA8HR4, SA8HP4)",
+    "engineCodes": "8HP (DV4C), 8HR (DV4C)",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1398",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118006",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 100 (SABHY0, SABHYT)",
+    "from": "2015/04",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.6 BlueHDi 100 (SABHY0, SABHYT)",
+    "engineCodes": "BHY (DV6FD)",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118007",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 120 (SABHZM)",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.6 BlueHDi 120 (SABHZM)",
+    "engineCodes": "BHZ (DV6FC)",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118602",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 75 (SABHW6)",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.6 BlueHDi 75 (SABHW6)",
+    "engineCodes": "BHW (DV6FE)",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118005",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.6 THP 165 (SA5GZM)",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.6 THP 165 (SA5GZM)",
+    "engineCodes": "5GZ (EP6FDT)",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118603",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 (SA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byozah8d0o6rkcwyzxna.png"
+        }
+      }
+    },
+    "model": "1.6 THP 208 (SA5GRM)",
+    "from": "2015/09",
+    "to": "2019/07",
+    "name": "DS DS 3 (SA_) 1.6 THP 208 (SA5GRM)",
+    "engineCodes": "5GR (EP6FDTX)",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158337",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oqax2uvcwlrnc2xwgdxf.png"
+        }
+      }
+    },
+    "model": "1.2 Hybrid 136 (URHPYF)",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "DS DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_) 1.2 Hybrid 136 (URHPYF)",
+    "engineCodes": "HPY (EB2LTDH2)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801879",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oqax2uvcwlrnc2xwgdxf.png"
+        }
+      }
+    },
+    "model": "1.2 Hybrid 145",
+    "from": "2025/04",
+    "to": "n/a",
+    "name": "DS DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_) 1.2 Hybrid 145",
+    "engineCodes": "n/a",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143251",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oqax2uvcwlrnc2xwgdxf.png"
+        }
+      }
+    },
+    "model": "1.5 BlueHDi 110 (UCYHSK)",
+    "from": "2021/01",
+    "to": "2022/12",
+    "name": "DS DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_) 1.5 BlueHDi 110 (UCYHSK)",
+    "engineCodes": "YHS (DV5RCE)",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_136144",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oqax2uvcwlrnc2xwgdxf.png"
+        }
+      }
+    },
+    "model": "E-TENSE (UZZKXZ)",
+    "from": "2019/05",
+    "to": "2022/12",
+    "name": "DS DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_) E-TENSE (UZZKXZ)",
+    "engineCodes": "ZKX (ZK01)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_151534",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oqax2uvcwlrnc2xwgdxf.png"
+        }
+      }
+    },
+    "model": "E-TENSE (UZZKXZ)",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "DS DS 3 / DS 3 CROSSBACK (UR_, UC_, UJ_) E-TENSE (UZZKXZ)",
+    "engineCodes": "ZKX (ZK02)",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118008",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.2 THP 110",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.2 THP 110",
+    "engineCodes": "HNP (EB2ADT), HNZ (EB2DT)",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118599",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.2 THP 130",
+    "from": "2015/09",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.2 THP 130",
+    "engineCodes": "HNY (EB2DTS)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118601",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.2 VTi 82",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.2 VTi 82",
+    "engineCodes": "HMZ (EB2F)",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118010",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 100",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.6 BlueHDi 100",
+    "engineCodes": "BHY (DV6FD)",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118011",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 120",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.6 BlueHDi 120",
+    "engineCodes": "BHZ (DV6FC)",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118009",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.6 THP 165",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.6 THP 165",
+    "engineCodes": "5GZ (EP6FDT)",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118604",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.6 THP 208",
+    "from": "2015/09",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.6 THP 208",
+    "engineCodes": "5GR (EP6FDTX)",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_132668",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 3 Convertible (SB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spkvkejpmx5iyi8ja3kp.png"
+        }
+      }
+    },
+    "model": "1.6 THP (SB5GWM)",
+    "from": "2015/07",
+    "to": "2019/07",
+    "name": "DS DS 3 Convertible (SB_) 1.6 THP (SB5GWM)",
+    "engineCodes": "5GW (EP6FDT)",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_118012",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.2 THP 130 (NXHNYM)",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.2 THP 130 (NXHNYM)",
+    "engineCodes": "HNY (EB2DTS)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119832",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 100",
+    "from": "2016/04",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 BlueHDi 100",
+    "engineCodes": "BHY (DV6FD)",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132558",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 115",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 BlueHDi 115",
+    "engineCodes": "BHX (DV6FC)",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118015",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 120",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 BlueHDi 120",
+    "engineCodes": "BHZ (DV6FC)",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129064",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 THP 160",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 THP 160",
+    "engineCodes": "5FM (EP6CDTM)",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118013",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 THP 165",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 THP 165",
+    "engineCodes": "5GZ (EP6FDT)",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118014",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "1.6 THP 210",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 1.6 THP 210",
+    "engineCodes": "5GM (EP6FDTX)",
+    "kw": "155",
+    "hp": "210",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118016",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "2.0 BlueHDi 150",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 2.0 BlueHDi 150",
+    "engineCodes": "AHR (DW10FD)",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118017",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 / DS 4 CROSSBACK (NX_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qa4cemib8iqybtnjvom7.png"
+        }
+      }
+    },
+    "model": "2.0 BlueHDi 180",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 4 / DS 4 CROSSBACK (NX_) 2.0 BlueHDi 180",
+    "engineCodes": "AHW (DW10FC)",
+    "kw": "133",
+    "hp": "180",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144481",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "BlueHDi 130 (FBYHZT)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) BlueHDi 130 (FBYHZT)",
+    "engineCodes": "YHZ (DV5RC)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144484",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "E-TENSE 225 (F3DGZT)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) E-TENSE 225 (F3DGZT)",
+    "engineCodes": "DGZ (EP6FADTXHPD)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_158771",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "Hybrid 136 (FPHPYC)",
+    "from": "2024/06",
+    "to": "2025/03",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) Hybrid 136 (FPHPYC)",
+    "engineCodes": "HPY (EB2LTDH2)",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801884",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "Hybrid 145",
+    "from": "2025/03",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) Hybrid 145",
+    "engineCodes": "HPY (EB2LTDH2)",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144480",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "PureTech 130",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) PureTech 130",
+    "engineCodes": "HNS (EB2ADTS)",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144482",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "PureTech 180 (F35GFT)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) PureTech 180 (F35GFT)",
+    "engineCodes": "5GF (EP6FADTXD)",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144483",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 4 II (FR_, FB_, F3_, FP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lugamrk8iggkwqaltfmn.png"
+        }
+      }
+    },
+    "model": "PureTech 225 (FP5GGT)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "DS DS 4 II (FR_, FB_, F3_, FP_) PureTech 225 (FP5GGT)",
+    "engineCodes": "5GG (EP6FADTX)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118606",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "1.6 BlueHDi 120",
+    "from": "2015/06",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) 1.6 BlueHDi 120",
+    "engineCodes": "BHZ (DV6FC)",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1560",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118607",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "1.6 THP 165 (KF5GZT)",
+    "from": "2015/07",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) 1.6 THP 165 (KF5GZT)",
+    "engineCodes": "5GZ (EP6FDT)",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118018",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "1.6 THP 210",
+    "from": "2015/04",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) 1.6 THP 210",
+    "engineCodes": "5GM (EP6FDTX)",
+    "kw": "155",
+    "hp": "210",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118019",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "2.0 BlueHDi 150",
+    "from": "2015/04",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) 2.0 BlueHDi 150",
+    "engineCodes": "AHR (DW10FD)",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118020",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "2.0 BlueHDi 180",
+    "from": "2015/04",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) 2.0 BlueHDi 180",
+    "engineCodes": "AHW (DW10FC)",
+    "kw": "133",
+    "hp": "180",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_136142",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 5 (KF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xj1cb2qrln5efiqdjxne.png"
+        }
+      }
+    },
+    "model": "Hybrid4",
+    "from": "2015/04",
+    "to": "2018/12",
+    "name": "DS DS 5 (KF_) Hybrid4",
+    "engineCodes": "RHC (DW10CTED4)",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel/Electro",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_149699",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "BlueHDi 130 (JCYHZU)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) BlueHDi 130 (JCYHZU)",
+    "engineCodes": "YHZ (DV5RC)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_149701",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "E-TENSE 225 (J4DGZU)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) E-TENSE 225 (J4DGZU)",
+    "engineCodes": "DGZ (EP6FADTXHPD)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_149703",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "E-TENSE 4x4 300 (J45GBU)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) E-TENSE 4x4 300 (J45GBU)",
+    "engineCodes": "5GB (EP6FADTXHPA)",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_149707",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "E-TENSE 4x4 360 (J45GBT)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) E-TENSE 4x4 360 (J45GBT)",
+    "engineCodes": "5GB (EP6FADTXHPR)",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151266",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "PureTech 180 (J45GFU)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) PureTech 180 (J45GFU)",
+    "engineCodes": "5GF (EP6FADTXD)",
+    "kw": "133",
+    "hp": "180",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151267",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 (J4_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "PureTech 225 (J45GGU)",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "DS DS 7 (J4_, JC_) PureTech 225 (J45GGU)",
+    "engineCodes": "5GG (EP6FADTX)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_129160",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 Crossback (J4_, JR_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndue7i9xrcuegmtzo96g.png"
+        }
+      }
+    },
+    "model": "1.5 BlueHDi 130 (JCYHZJ, JCYHZR)",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "DS DS 7 Crossback (J4_, JR_, JC_) 1.5 BlueHDi 130 (JCYHZJ, JCYHZR)",
+    "engineCodes": "YHZ (DV5RC)",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128856",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 Crossback (J4_, JR_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndue7i9xrcuegmtzo96g.png"
+        }
+      }
+    },
+    "model": "1.6 PureTech 225 (J45GCR, J45GGR)",
+    "from": "2017/09",
+    "to": "2022/12",
+    "name": "DS DS 7 Crossback (J4_, JR_, JC_) 1.6 PureTech 225 (J45GCR, J45GGR)",
+    "engineCodes": "5GC (EP6FADTX), 5GG (EP6FADTX)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128857",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 Crossback (J4_, JR_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndue7i9xrcuegmtzo96g.png"
+        }
+      }
+    },
+    "model": "2.0 BlueHDi 180 (JJEHZR)",
+    "from": "2017/09",
+    "to": "2020/09",
+    "name": "DS DS 7 Crossback (J4_, JR_, JC_) 2.0 BlueHDi 180 (JJEHZR)",
+    "engineCodes": "EHZ (DW10FC)",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145318",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 Crossback (J4_, JR_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndue7i9xrcuegmtzo96g.png"
+        }
+      }
+    },
+    "model": "E-TENSE 225 (J4DGZU, J45GQU)",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "DS DS 7 Crossback (J4_, JR_, JC_) E-TENSE 225 (J4DGZU, J45GQU)",
+    "engineCodes": "5GQ (EP6FADTXHP), DGZ (EP6FADTXHPD)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_136141",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 7 Crossback (J4_, JR_, JC_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndue7i9xrcuegmtzo96g.png"
+        }
+      }
+    },
+    "model": "E-TENSE 4x4 (J45GBU)",
+    "from": "2019/05",
+    "to": "n/a",
+    "name": "DS DS 7 Crossback (J4_, JR_, JC_) E-TENSE 4x4 (J45GBU)",
+    "engineCodes": "5GB (EP6FADTXHP)",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_144486",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 9 (X2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nuub9cw1xdahpnxx4bpj.png"
+        }
+      }
+    },
+    "model": "1.6 E-TENSE 225 (X2DGZR)",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "DS DS 9 (X2_) 1.6 E-TENSE 225 (X2DGZR)",
+    "engineCodes": "DGZ (EP6FADTXHPD)",
+    "kw": "165",
+    "hp": "225",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_149810",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 9 (X2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nuub9cw1xdahpnxx4bpj.png"
+        }
+      }
+    },
+    "model": "1.6 E-TENSE 250 (X2DGYR)",
+    "from": "2022/08",
+    "to": "n/a",
+    "name": "DS DS 9 (X2_) 1.6 E-TENSE 250 (X2DGYR)",
+    "engineCodes": "DGY (EP6FADTXHP)",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_142175",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 9 (X2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nuub9cw1xdahpnxx4bpj.png"
+        }
+      }
+    },
+    "model": "1.6 PureTech 225 (X25GGR)",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "DS DS 9 (X2_) 1.6 PureTech 225 (X25GGR)",
+    "engineCodes": "5GG (EP6FADTX)",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_145080",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "DS",
+    "series": {
+      "title": "DS 9 (X2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nuub9cw1xdahpnxx4bpj.png"
+        }
+      }
+    },
+    "model": "E-TENSE 360 4x4 (X25GBR)",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "DS DS 9 (X2_) E-TENSE 360 4x4 (X25GBR)",
+    "engineCodes": "DGS (EP6FADTXHPR)",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_161783",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°4",
+    "series": {
+      "title": "N°4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.2 Hybrid 145",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "DS N°4 1.2 Hybrid 145",
+    "engineCodes": "n/a",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1199",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_161782",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°4",
+    "series": {
+      "title": "N°4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 Plug-in-Hybrid 225",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "DS N°4 1.6 Plug-in-Hybrid 225",
+    "engineCodes": "n/a",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_161779",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°4",
+    "series": {
+      "title": "N°4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "E-TENSE 213",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "DS N°4 E-TENSE 213",
+    "engineCodes": "n/a",
+    "kw": "157",
+    "hp": "214",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_160379",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°8",
+    "series": {
+      "title": "N°8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ywt3dtic5knemh3si2jh.png"
+        }
+      }
+    },
+    "model": "74",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "DS N°8 74",
+    "engineCodes": "n/a",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_160377",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°8",
+    "series": {
+      "title": "N°8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ywt3dtic5knemh3si2jh.png"
+        }
+      }
+    },
+    "model": "97 Long Range",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "DS N°8 97 Long Range",
+    "engineCodes": "n/a",
+    "kw": "207",
+    "hp": "282",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_160378",
+    "manufacturer": {
+      "title": "DS"
+    },
+    "family": "N°8",
+    "series": {
+      "title": "N°8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ywt3dtic5knemh3si2jh.png"
+        }
+      }
+    },
+    "model": "97 Long Range 4x4",
+    "from": "2025/02",
+    "to": "n/a",
+    "name": "DS N°8 97 Long Range 4x4",
+    "engineCodes": "n/a",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]

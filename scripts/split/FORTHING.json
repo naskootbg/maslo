@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CAR_157036",
+    "manufacturer": {
+      "title": "FORTHING"
+    },
+    "family": "T5",
+    "series": {
+      "title": "T5 EVO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wayxyldqzsg8sn3ejzf7.png"
+        }
+      }
+    },
+    "model": "1.5 (LZ6465)",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "FORTHING T5 EVO 1.5 (LZ6465)",
+    "engineCodes": "4A95TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157037",
+    "manufacturer": {
+      "title": "FORTHING"
+    },
+    "family": "T5",
+    "series": {
+      "title": "T5 EVO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wayxyldqzsg8sn3ejzf7.png"
+        }
+      }
+    },
+    "model": "LPG (LZ6465)",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "FORTHING T5 EVO LPG (LZ6465)",
+    "engineCodes": "4A95TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157038",
+    "manufacturer": {
+      "title": "FORTHING"
+    },
+    "family": "U-TOUR",
+    "series": {
+      "title": "U-TOUR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jokda5ooneklyewpuco5.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "FORTHING U-TOUR 1.5",
+    "engineCodes": "4A95TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_157039",
+    "manufacturer": {
+      "title": "FORTHING"
+    },
+    "family": "U-TOUR",
+    "series": {
+      "title": "U-TOUR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jokda5ooneklyewpuco5.png"
+        }
+      }
+    },
+    "model": "LPG",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "FORTHING U-TOUR LPG",
+    "engineCodes": "4A95TD",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1481",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  }
+]

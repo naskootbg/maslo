@@ -1,0 +1,982 @@
+[
+  {
+    "code": "CAR_132442",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 Estate Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uqlebemvw6bsti9d79st.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "AIXAM 500 Estate Van 0.5",
+    "engineCodes": "Z 482",
+    "kw": "10",
+    "hp": "14",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_24427",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "500",
+    "series": {
+      "title": "500 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zzehmomdwit7pigtbl7g.png"
+        }
+      }
+    },
+    "model": "0.5 D",
+    "from": "1997/12",
+    "to": "2004/03",
+    "name": "AIXAM 500 Hatchback 0.5 D",
+    "engineCodes": "Z 482",
+    "kw": "10",
+    "hp": "14",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_24428",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "A.721",
+    "series": {
+      "title": "A.721",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uzuwq3anf4vydqpl7zns.png"
+        }
+      }
+    },
+    "model": "0.4 D",
+    "from": "2005/01",
+    "to": "n/a",
+    "name": "AIXAM A.721 0.4 D",
+    "engineCodes": "Z402",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_24429",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "A.741",
+    "series": {
+      "title": "A.741",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/punwn8wbuow1k2cnoy1t.png"
+        }
+      }
+    },
+    "model": "0.4 D",
+    "from": "2005/01",
+    "to": "n/a",
+    "name": "AIXAM A.741 0.4 D",
+    "engineCodes": "Z402",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100703",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "A.751",
+    "series": {
+      "title": "A.751",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rxd2qssc3apbezi1tt3n.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2005/07",
+    "to": "2010/03",
+    "name": "AIXAM A.751 0.5",
+    "engineCodes": "LGW 523",
+    "kw": "15",
+    "hp": "20",
+    "ccm": "505",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_24430",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "A.751",
+    "series": {
+      "title": "A.751",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rxd2qssc3apbezi1tt3n.png"
+        }
+      }
+    },
+    "model": "0.5 D",
+    "from": "2005/01",
+    "to": "2010/03",
+    "name": "AIXAM A.751 0.5 D",
+    "engineCodes": "Z 482",
+    "kw": "10",
+    "hp": "14",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100175",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CITY",
+    "series": {
+      "title": "CITY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/axybti6yyzwrckehijf0.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM CITY 0.4",
+    "engineCodes": "Z402",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106507",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CITY",
+    "series": {
+      "title": "CITY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/axybti6yyzwrckehijf0.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM CITY Electric",
+    "engineCodes": "AIX12",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132955",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CITY",
+    "series": {
+      "title": "CITY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hu3pc46txwrsbfws87ru.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "AIXAM CITY 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132970",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CITY",
+    "series": {
+      "title": "CITY",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hu3pc46txwrsbfws87ru.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "AIXAM CITY Electric",
+    "engineCodes": "AIX12",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100179",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "COUPE",
+    "series": {
+      "title": "COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kg5dx9c4dcw3xzlezxp4.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM COUPE Electric",
+    "engineCodes": "AIX12",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132961",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "COUPE",
+    "series": {
+      "title": "COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjlsyyetagjyybryu2sj.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "AIXAM COUPE 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132976",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "COUPE",
+    "series": {
+      "title": "COUPE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjlsyyetagjyybryu2sj.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "AIXAM COUPE Electric",
+    "engineCodes": "AIX12",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12773",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CROSSLINE",
+    "series": {
+      "title": "CROSSLINE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wlvaqd6mwbl5gm5ynxqz.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM CROSSLINE 0.5",
+    "engineCodes": "LGW 523",
+    "kw": "15",
+    "hp": "20",
+    "ccm": "505",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127221",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CROSSLINE",
+    "series": {
+      "title": "CROSSLINE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wlvaqd6mwbl5gm5ynxqz.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM CROSSLINE 0.6",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132963",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CROSSLINE",
+    "series": {
+      "title": "CROSSLINE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqixsyl7omj5v7nkbhc1.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "AIXAM CROSSLINE 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_140723",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CROSSOVER",
+    "series": {
+      "title": "CROSSOVER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnre8sqsbrwzb7iy0lgf.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2018/01",
+    "to": "n/a",
+    "name": "AIXAM CROSSOVER 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118699",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "CROSSOVER",
+    "series": {
+      "title": "CROSSOVER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnre8sqsbrwzb7iy0lgf.png"
+        }
+      }
+    },
+    "model": "0.5 GTR",
+    "from": "2012/01",
+    "to": "2016/12",
+    "name": "AIXAM CROSSOVER 0.5 GTR",
+    "engineCodes": "LGW 523",
+    "kw": "15",
+    "hp": "20",
+    "ccm": "505",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_106509",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Furgon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4c3bpyv8rpnnjvip3lh.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Furgon 0.4",
+    "engineCodes": "Z400LL",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_133369",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Furgon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4c3bpyv8rpnnjvip3lh.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2018/02",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Furgon 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_118039",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Furgon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4c3bpyv8rpnnjvip3lh.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Furgon 0.6",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_106510",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK pick-up",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnwdt1d90zccqvjx0rvv.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK pick-up 0.4",
+    "engineCodes": "Z400LL",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_118040",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK pick-up",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnwdt1d90zccqvjx0rvv.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK pick-up 0.6",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_106511",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Platforma / podwozie",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jh7fdh7m1xothy8pwrq7.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Platforma / podwozie 0.4",
+    "engineCodes": "Z400LL",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_133370",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Platforma / podwozie",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jh7fdh7m1xothy8pwrq7.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2018/02",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Platforma / podwozie 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_118041",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "D-TRUCK",
+    "series": {
+      "title": "D-TRUCK Platforma / podwozie",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jh7fdh7m1xothy8pwrq7.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "2015/05",
+    "to": "n/a",
+    "name": "AIXAM D-TRUCK Platforma / podwozie 0.6",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_127220",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MEGA",
+    "series": {
+      "title": "MEGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flk42owszaisbvqffvzk.png"
+        }
+      }
+    },
+    "model": "0.5 D",
+    "from": "2003/09",
+    "to": "2011/12",
+    "name": "AIXAM MEGA 0.5 D",
+    "engineCodes": "Z482A",
+    "kw": "9",
+    "hp": "12",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_122697",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MEGA",
+    "series": {
+      "title": "MEGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flk42owszaisbvqffvzk.png"
+        }
+      }
+    },
+    "model": "0.5 D",
+    "from": "2003/09",
+    "to": "n/a",
+    "name": "AIXAM MEGA 0.5 D",
+    "engineCodes": "Z482A",
+    "kw": "10",
+    "hp": "14",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_121296",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MEGA",
+    "series": {
+      "title": "MEGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flk42owszaisbvqffvzk.png"
+        }
+      }
+    },
+    "model": "0.6 D",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "AIXAM MEGA 0.6 D",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_122694",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MEGA",
+    "series": {
+      "title": "MEGA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/flk42owszaisbvqffvzk.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2007/01",
+    "to": "2011/12",
+    "name": "AIXAM MEGA Electric",
+    "engineCodes": "n/a",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_133210",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MINAUTO",
+    "series": {
+      "title": "MINAUTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qrwldrwqgiiijljdzcsu.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "AIXAM MINAUTO 0.5",
+    "engineCodes": "Z 482",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "479",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_801819",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "MINAUTO",
+    "series": {
+      "title": "MINAUTO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qrwldrwqgiiijljdzcsu.png"
+        }
+      }
+    },
+    "model": "Electric",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "AIXAM MINAUTO Electric",
+    "engineCodes": "n/a",
+    "kw": "6",
+    "hp": "8",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_140722",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "ROADLINE",
+    "series": {
+      "title": "ROADLINE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byisy3gh0mmxnpua5qxn.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2009/09",
+    "to": "2012/07",
+    "name": "AIXAM ROADLINE 0.4",
+    "engineCodes": "n/a",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_112213",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "ROADLINE",
+    "series": {
+      "title": "ROADLINE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/byisy3gh0mmxnpua5qxn.png"
+        }
+      }
+    },
+    "model": "0.6",
+    "from": "2009/09",
+    "to": "2012/07",
+    "name": "AIXAM ROADLINE 0.6",
+    "engineCodes": "Z402B",
+    "kw": "11",
+    "hp": "15",
+    "ccm": "599",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100181",
+    "manufacturer": {
+      "title": "AIXAM"
+    },
+    "family": "SCOUTY",
+    "series": {
+      "title": "SCOUTY Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wg1qfex2z7yxrm4p7y9w.png"
+        }
+      }
+    },
+    "model": "0.4",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "AIXAM SCOUTY Convertible 0.4",
+    "engineCodes": "Z402",
+    "kw": "4",
+    "hp": "5",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "2",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  }
+]

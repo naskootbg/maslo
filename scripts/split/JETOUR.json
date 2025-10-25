@@ -1,0 +1,142 @@
+[
+  {
+    "code": "CAR_149997",
+    "manufacturer": {
+      "title": "JETOUR"
+    },
+    "family": "DASHENG",
+    "series": {
+      "title": "DASHENG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imkvvtblzuwlohnf5ivy.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "JETOUR DASHENG 1.5",
+    "engineCodes": "SQRE4T15C",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158007",
+    "manufacturer": {
+      "title": "JETOUR"
+    },
+    "family": "DASHENG",
+    "series": {
+      "title": "DASHENG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imkvvtblzuwlohnf5ivy.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2023/07",
+    "to": "n/a",
+    "name": "JETOUR DASHENG 1.5 T",
+    "engineCodes": "SQRE4T15C",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_149998",
+    "manufacturer": {
+      "title": "JETOUR"
+    },
+    "family": "DASHENG",
+    "series": {
+      "title": "DASHENG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imkvvtblzuwlohnf5ivy.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "JETOUR DASHENG 1.6",
+    "engineCodes": "SQRF4J16",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158008",
+    "manufacturer": {
+      "title": "JETOUR"
+    },
+    "family": "DASHENG",
+    "series": {
+      "title": "DASHENG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/imkvvtblzuwlohnf5ivy.png"
+        }
+      }
+    },
+    "model": "1.6 T",
+    "from": "2023/07",
+    "to": "n/a",
+    "name": "JETOUR DASHENG 1.6 T",
+    "engineCodes": "SQRF4J16",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157989",
+    "manufacturer": {
+      "title": "JETOUR"
+    },
+    "family": "TRAVELER",
+    "series": {
+      "title": "TRAVELER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qb6fp99at99sye5ul3u7.png"
+        }
+      }
+    },
+    "model": "2.0 T All-wheel Drive",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "JETOUR TRAVELER 2.0 T All-wheel Drive",
+    "engineCodes": "SQRF4J20",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

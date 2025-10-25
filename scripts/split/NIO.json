@@ -1,0 +1,310 @@
+[
+  {
+    "code": "CAR_156227",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "EC6",
+    "series": {
+      "title": "EC6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qwjvowfdqpszx75gzn6g.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "NIO EC6 EV",
+    "engineCodes": "TZ210S001, YS150S001",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154975",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "EL6",
+    "series": {
+      "title": "EL6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u1xcpvmhsrsiim7cboci.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "NIO EL6 EV All-wheel Drive",
+    "engineCodes": "TZ210S001, YS150S001",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150465",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "EL7",
+    "series": {
+      "title": "EL7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qx3psas9zcw6cc9nbhy5.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "NIO EL7 EV All-wheel Drive",
+    "engineCodes": "TZ180S001, YS300S002",
+    "kw": "480",
+    "hp": "653",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159371",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "EL8",
+    "series": {
+      "title": "EL8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kfsofrewegymvv9qozfy.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "NIO EL8 EV",
+    "engineCodes": "n/a",
+    "kw": "480",
+    "hp": "653",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155115",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ES6",
+    "series": {
+      "title": "ES6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/05",
+    "to": "n/a",
+    "name": "NIO ES6 EV",
+    "engineCodes": "TZ210S001, YS150S001",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147934",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ES7",
+    "series": {
+      "title": "ES7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mrtqegveenszeutwnp0f.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "NIO ES7 EV All-wheel Drive",
+    "engineCodes": "TZ180S001, YS300S002",
+    "kw": "480",
+    "hp": "653",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_139022",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ES8",
+    "series": {
+      "title": "ES8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwyoxgjuocihh8yhjbij.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2019/12",
+    "to": "n/a",
+    "name": "NIO ES8 EV",
+    "engineCodes": "TZ160S001, YS240S001",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151711",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ES8",
+    "series": {
+      "title": "ES8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "NIO ES8 EV All-wheel Drive",
+    "engineCodes": "TZ180S001, YS300S002",
+    "kw": "480",
+    "hp": "653",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146217",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ET5",
+    "series": {
+      "title": "ET5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dycdohqm9vubcflxzbkr.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2021/12",
+    "to": "n/a",
+    "name": "NIO ET5 EV All-wheel Drive",
+    "engineCodes": "TZ210S001, YS150S001",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_154974",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ET5",
+    "series": {
+      "title": "ET5 Touring",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/08",
+    "to": "n/a",
+    "name": "NIO ET5 Touring EV All-wheel Drive",
+    "engineCodes": "TZ210S001, YS150S001",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_143290",
+    "manufacturer": {
+      "title": "NIO"
+    },
+    "family": "ET7",
+    "series": {
+      "title": "ET7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zfvcwgfy7ml6ycsjkktt.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2021/01",
+    "to": "n/a",
+    "name": "NIO ET7 EV All-wheel Drive",
+    "engineCodes": "TZ180S001, YS300S001",
+    "kw": "480",
+    "hp": "653",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

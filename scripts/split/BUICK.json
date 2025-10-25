@@ -1,0 +1,2634 @@
+[
+  {
+    "code": "CAR_700667",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ALLURE",
+    "series": {
+      "title": "ALLURE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/owm258gv7vwxpjmur7qa.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2004/09",
+    "to": "n/a",
+    "name": "BUICK ALLURE Saloon 3.8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3800",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24268",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Coupe (4A_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vzylyvn5ptmnxwelpecm.png"
+        }
+      }
+    },
+    "model": "3.8 Custom",
+    "from": "1986/10",
+    "to": "1988/09",
+    "name": "BUICK CENTURY Coupe (4A_) 3.8 Custom",
+    "engineCodes": "LG3(231CUV6)",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24267",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Coupe (4A_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vzylyvn5ptmnxwelpecm.png"
+        }
+      }
+    },
+    "model": "3.8 T-Type",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BUICK CENTURY Coupe (4A_) 3.8 T-Type",
+    "engineCodes": "LN3",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_23764",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1991/10",
+    "to": "1996/09",
+    "name": "BUICK CENTURY Estate (4_35) 2.2",
+    "engineCodes": "LN2",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21858",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "2.2 Special",
+    "from": "1991/10",
+    "to": "1996/12",
+    "name": "BUICK CENTURY Estate (4_35) 2.2 Special",
+    "engineCodes": "LN2",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21847",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "2.8 Custom",
+    "from": "1983/09",
+    "to": "1986/09",
+    "name": "BUICK CENTURY Estate (4_35) 2.8 Custom",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23760",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1981/10",
+    "to": "1983/08",
+    "name": "BUICK CENTURY Estate (4_35) 3.0",
+    "engineCodes": "LK9(183CUV6)",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "2966",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_21854",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1986/10",
+    "to": "1991/09",
+    "name": "BUICK CENTURY Estate (4_35) 3.3",
+    "engineCodes": "LG7",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3340",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23761",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1986/10",
+    "to": "1988/09",
+    "name": "BUICK CENTURY Estate (4_35) 3.8",
+    "engineCodes": "LG3(231CUV6)",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23864",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (4_35)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyzbco414gz06m60nyty.png"
+        }
+      }
+    },
+    "model": "3.8 T-Type",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BUICK CENTURY Estate (4_35) 3.8 T-Type",
+    "engineCodes": "LN3",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24269",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Estate (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xrkuity5hbjoxpbd7hpf.png"
+        }
+      }
+    },
+    "model": "3.8 Special",
+    "from": "1977/10",
+    "to": "1981/12",
+    "name": "BUICK CENTURY Estate (A) 3.8 Special",
+    "engineCodes": "LD7",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_8406",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ap7tvuix9hmjlmzwjadw.png"
+        }
+      }
+    },
+    "model": "5.7 D",
+    "from": "1978/04",
+    "to": "1979/12",
+    "name": "BUICK CENTURY Saloon 5.7 D",
+    "engineCodes": "LF9",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "5736",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23762",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "2.2",
+    "from": "1991/10",
+    "to": "1996/09",
+    "name": "BUICK CENTURY Saloon 2.2",
+    "engineCodes": "LN2",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2190",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23757",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1981/10",
+    "to": "1986/09",
+    "name": "BUICK CENTURY Saloon 2.5",
+    "engineCodes": "LR8",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2471",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21845",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "2.8 Limited",
+    "from": "1981/10",
+    "to": "1986/08",
+    "name": "BUICK CENTURY Saloon 2.8 Limited",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "82",
+    "hp": "112",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23758",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1981/10",
+    "to": "1986/09",
+    "name": "BUICK CENTURY Saloon 3.0",
+    "engineCodes": "LK9(183CUV6)",
+    "kw": "82",
+    "hp": "111",
+    "ccm": "2966",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23763",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1993/10",
+    "to": "1996/09",
+    "name": "BUICK CENTURY Saloon 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21850",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1986/10",
+    "to": "1990/12",
+    "name": "BUICK CENTURY Saloon 3.3",
+    "engineCodes": "LG7",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3340",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23759",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1983/10",
+    "to": "1986/09",
+    "name": "BUICK CENTURY Saloon 3.8",
+    "engineCodes": "LN3",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21852",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ea7ur6pqwvc1dnp2fyjm.png"
+        }
+      }
+    },
+    "model": "3.8 Custom",
+    "from": "1985/09",
+    "to": "1988/12",
+    "name": "BUICK CENTURY Saloon 3.8 Custom",
+    "engineCodes": "LG3(231CUV6), LN3",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24270",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "CENTURY",
+    "series": {
+      "title": "CENTURY Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fqzajeveut6bjm2emg4v.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1996/10",
+    "to": "2005/02",
+    "name": "BUICK CENTURY Saloon 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21988",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/raol3pkko1ycvddhj9td.png"
+        }
+      }
+    },
+    "model": "4.1",
+    "from": "1981/10",
+    "to": "1984/09",
+    "name": "BUICK ELECTRA 4.1",
+    "engineCodes": "LC4",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "4128",
+    "liters": "4.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21995",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "1984/10",
+    "to": "1985/09",
+    "name": "BUICK ELECTRA 3.0",
+    "engineCodes": "LK9(183CUV6)",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "2966",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22002",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "LN3",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21996",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1984/10",
+    "to": "1986/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "LD5",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21997",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "LN3",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21993",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1986/10",
+    "to": "1990/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "LN3",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21998",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1984/10",
+    "to": "1990/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "LN3",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21999",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1990/10",
+    "to": "1991/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22000",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1990/10",
+    "to": "1991/09",
+    "name": "BUICK ELECTRA 3.8",
+    "engineCodes": "L67",
+    "kw": "168",
+    "hp": "228",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35930",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "4.3 D",
+    "from": "1984/10",
+    "to": "1985/12",
+    "name": "BUICK ELECTRA 4.3 D",
+    "engineCodes": "LS2(262CUV6)",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "4299",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22001",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mocs5zppiyjz6gnuuanm.png"
+        }
+      }
+    },
+    "model": "4.3 D",
+    "from": "1984/10",
+    "to": "1985/09",
+    "name": "BUICK ELECTRA 4.3 D",
+    "engineCodes": "LT7",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "4302",
+    "liters": "4.3",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35907",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ELECTRA",
+    "series": {
+      "title": "ELECTRA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe5dxie9aotrk4ylghzt.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "1976/09",
+    "to": "1979/12",
+    "name": "BUICK ELECTRA Coupe 6.6",
+    "engineCodes": "B403",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "6604",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_59232",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCLAVE",
+    "series": {
+      "title": "ENCLAVE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnswfq3bwppacohxqzn2.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2007/04",
+    "to": "2008/12",
+    "name": "BUICK ENCLAVE 3.6",
+    "engineCodes": "LY7",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100154",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCLAVE",
+    "series": {
+      "title": "ENCLAVE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnswfq3bwppacohxqzn2.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2008/09",
+    "to": "2017/04",
+    "name": "BUICK ENCLAVE 3.6",
+    "engineCodes": "LLT",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_115631",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCLAVE",
+    "series": {
+      "title": "ENCLAVE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnswfq3bwppacohxqzn2.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2007/04",
+    "to": "2008/12",
+    "name": "BUICK ENCLAVE 3.6 AWD",
+    "engineCodes": "LY7",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_55221",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCLAVE",
+    "series": {
+      "title": "ENCLAVE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cnswfq3bwppacohxqzn2.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2008/09",
+    "to": "2017/04",
+    "name": "BUICK ENCLAVE 3.6 AWD",
+    "engineCodes": "LLT",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700603",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCLAVE",
+    "series": {
+      "title": "ENCLAVE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i93ufvhmc5vqmqiyhw4b.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "BUICK ENCLAVE 3.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3600",
+    "liters": "3.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700624",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCORE",
+    "series": {
+      "title": "ENCORE GX SUV (4T_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vpfzjbg1bcxo7lrfpwbd.png"
+        }
+      }
+    },
+    "model": "1.2 T",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "BUICK ENCORE GX SUV (4T_) 1.2 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1200",
+    "liters": "1.2",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700625",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCORE",
+    "series": {
+      "title": "ENCORE GX SUV (4T_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vpfzjbg1bcxo7lrfpwbd.png"
+        }
+      }
+    },
+    "model": "1.3 T",
+    "from": "2019/09",
+    "to": "n/a",
+    "name": "BUICK ENCORE GX SUV (4T_) 1.3 T",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1300",
+    "liters": "1.3",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_57382",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ENCORE",
+    "series": {
+      "title": "ENCORE SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dq1ssivnbucb1ni6ndqx.png"
+        }
+      }
+    },
+    "model": "1.4",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "BUICK ENCORE SUV 1.4",
+    "engineCodes": "LUV",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1364",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700363",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LA",
+    "series": {
+      "title": "LA CROSSE Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yiyhtqn7wtyx7z5cv6aj.png"
+        }
+      }
+    },
+    "model": "3.8 V6 231CID",
+    "from": "2005/01",
+    "to": "2009/12",
+    "name": "BUICK LA CROSSE Hatchback 3.8 V6 231CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700553",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LA",
+    "series": {
+      "title": "LA CROSSE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sl8tjzcvrwyhrpz9lsyg.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "BUICK LA CROSSE Saloon 2.5",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2500",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_56314",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LA",
+    "series": {
+      "title": "LA CROSSE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvtp00av5gqyqonajzlm.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "BUICK LA CROSSE Saloon 3.6",
+    "engineCodes": "LFX, LLT",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "3564",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35080",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xpoj0t15o8lswq4xr8zl.png"
+        }
+      }
+    },
+    "model": "5.7 D",
+    "from": "1979/09",
+    "to": "1985/12",
+    "name": "BUICK LESABRE 5.7 D",
+    "engineCodes": "LF9",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "5736",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_52084",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xpoj0t15o8lswq4xr8zl.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "1976/09",
+    "to": "1978/12",
+    "name": "BUICK LESABRE 6.6",
+    "engineCodes": "B403",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "6595",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22127",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w5qatdhmn15cf0t0odbn.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1986/10",
+    "to": "1987/09",
+    "name": "BUICK LESABRE 3.8",
+    "engineCodes": "LN3",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22129",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/getl1wqcuupccsf4sqig.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/10",
+    "to": "1995/09",
+    "name": "BUICK LESABRE 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11440",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xfuyrjlhrwlm7tjpecy4.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1999/01",
+    "to": "n/a",
+    "name": "BUICK LESABRE 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_151092",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqhia2224anokw7tnkdb.png"
+        }
+      }
+    },
+    "model": "7.5",
+    "from": "1971/09",
+    "to": "1972/09",
+    "name": "BUICK LESABRE Convertible 7.5",
+    "engineCodes": "455",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "7468",
+    "liters": "7.5",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_35969",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b15r3ff6e4ngusmbvoce.png"
+        }
+      }
+    },
+    "model": "5.7 D",
+    "from": "1979/09",
+    "to": "1985/12",
+    "name": "BUICK LESABRE Coupe 5.7 D",
+    "engineCodes": "LF9",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "5736",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_52081",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LESABRE",
+    "series": {
+      "title": "LESABRE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b15r3ff6e4ngusmbvoce.png"
+        }
+      }
+    },
+    "model": "6.6",
+    "from": "1976/09",
+    "to": "1978/12",
+    "name": "BUICK LESABRE Coupe 6.6",
+    "engineCodes": "B403",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "6595",
+    "liters": "6.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_700680",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LUCERNE",
+    "series": {
+      "title": "LUCERNE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sby5al7hfecb67clayml.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "BUICK LUCERNE Saloon 3.8",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3800",
+    "liters": "3.8",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700681",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LUCERNE",
+    "series": {
+      "title": "LUCERNE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sby5al7hfecb67clayml.png"
+        }
+      }
+    },
+    "model": "3.9",
+    "from": "2008/09",
+    "to": "n/a",
+    "name": "BUICK LUCERNE Saloon 3.9",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3900",
+    "liters": "3.9",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700682",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "LUCERNE",
+    "series": {
+      "title": "LUCERNE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sby5al7hfecb67clayml.png"
+        }
+      }
+    },
+    "model": "4.6",
+    "from": "2005/09",
+    "to": "n/a",
+    "name": "BUICK LUCERNE Saloon 4.6",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "4600",
+    "liters": "4.6",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_8408",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "PARK",
+    "series": {
+      "title": "PARK AVENUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h6xjbulaxdpwbniiryuz.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/01",
+    "to": "1996/10",
+    "name": "BUICK PARK AVENUE 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21494",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "PARK",
+    "series": {
+      "title": "PARK AVENUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h6xjbulaxdpwbniiryuz.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1994/10",
+    "to": "1996/10",
+    "name": "BUICK PARK AVENUE 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22649",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "PARK",
+    "series": {
+      "title": "PARK AVENUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/h6xjbulaxdpwbniiryuz.png"
+        }
+      }
+    },
+    "model": "3.8 Ultra",
+    "from": "1990/10",
+    "to": "1996/09",
+    "name": "BUICK PARK AVENUE 3.8 Ultra",
+    "engineCodes": "L67",
+    "kw": "168",
+    "hp": "228",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20620",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "PARK",
+    "series": {
+      "title": "PARK AVENUE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lo9iriqats4wgnnqiedd.png"
+        }
+      }
+    },
+    "model": "3.8 Supercharged",
+    "from": "1996/10",
+    "to": "2005/12",
+    "name": "BUICK PARK AVENUE 3.8 Supercharged",
+    "engineCodes": "L67",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22218",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tqms4mb6jragm4a2r5hf.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1987/10",
+    "to": "1989/09",
+    "name": "BUICK REGAL 2.8",
+    "engineCodes": "LB6",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "2835",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22219",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tqms4mb6jragm4a2r5hf.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1988/10",
+    "to": "1991/09",
+    "name": "BUICK REGAL 3.1",
+    "engineCodes": "LHO",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22220",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tqms4mb6jragm4a2r5hf.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1989/10",
+    "to": "1991/09",
+    "name": "BUICK REGAL 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22221",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a9gnx7eytqs78o6tcvuz.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1991/10",
+    "to": "1993/09",
+    "name": "BUICK REGAL 3.1",
+    "engineCodes": "LH0",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22222",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a9gnx7eytqs78o6tcvuz.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1993/10",
+    "to": "1997/09",
+    "name": "BUICK REGAL 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22223",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a9gnx7eytqs78o6tcvuz.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/10",
+    "to": "1994/09",
+    "name": "BUICK REGAL 3.8",
+    "engineCodes": "L27",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22224",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a9gnx7eytqs78o6tcvuz.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/10",
+    "to": "1994/09",
+    "name": "BUICK REGAL 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22225",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a9gnx7eytqs78o6tcvuz.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1991/10",
+    "to": "1997/09",
+    "name": "BUICK REGAL 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22230",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL (4WF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lsvku6hmarjpuffahe1y.png"
+        }
+      }
+    },
+    "model": "3.8 Supercharged",
+    "from": "1997/10",
+    "to": "2003/10",
+    "name": "BUICK REGAL (4WF_) 3.8 Supercharged",
+    "engineCodes": "L67",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36066",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfy9fp3rzc8d2qh52vyc.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1977/09",
+    "to": "1980/12",
+    "name": "BUICK REGAL Coupe 5.0",
+    "engineCodes": "LG4",
+    "kw": "116",
+    "hp": "157",
+    "ccm": "5002",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115734",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "REGAL",
+    "series": {
+      "title": "REGAL Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xqrbf6tjap1y7mbnixxd.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1993/09",
+    "to": "1996/12",
+    "name": "BUICK REGAL Coupe 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_30583",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RENDEZVOUZ",
+    "series": {
+      "title": "RENDEZVOUZ",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d7awhrq40j0dnyjzp81d.png"
+        }
+      }
+    },
+    "model": "3.4 AWD",
+    "from": "2000/04",
+    "to": "2006/09",
+    "name": "BUICK RENDEZVOUZ 3.4 AWD",
+    "engineCodes": "LA1",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "3350",
+    "liters": "3.4",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_125716",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RIVIERA",
+    "series": {
+      "title": "RIVIERA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/utrmsenat9x3xd3ciwyc.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1978/09",
+    "to": "1985/12",
+    "name": "BUICK RIVIERA Coupe 3.8",
+    "engineCodes": "L27",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_54594",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RIVIERA",
+    "series": {
+      "title": "RIVIERA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxcjmklkw9qwoozccovd.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1985/09",
+    "to": "1987/12",
+    "name": "BUICK RIVIERA Coupe 3.8",
+    "engineCodes": "LN3",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115768",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RIVIERA",
+    "series": {
+      "title": "RIVIERA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxcjmklkw9qwoozccovd.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1987/09",
+    "to": "1990/12",
+    "name": "BUICK RIVIERA Coupe 3.8",
+    "engineCodes": "LN3",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_36065",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RIVIERA",
+    "series": {
+      "title": "RIVIERA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zajtdf9p4ft6zrtpkbuw.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "1994/09",
+    "to": "1999/12",
+    "name": "BUICK RIVIERA Coupe 3.8",
+    "engineCodes": "L36(231CUV6)",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_123841",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "RIVIERA",
+    "series": {
+      "title": "RIVIERA Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zajtdf9p4ft6zrtpkbuw.png"
+        }
+      }
+    },
+    "model": "3.8 Supercharged",
+    "from": "1997/10",
+    "to": "1999/12",
+    "name": "BUICK RIVIERA Coupe 3.8 Supercharged",
+    "engineCodes": "L67",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "3791",
+    "liters": "3.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_22234",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "ROADMASTER",
+    "series": {
+      "title": "ROADMASTER Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sfhmz9pjud85ctywx6ue.png"
+        }
+      }
+    },
+    "model": "5.0",
+    "from": "1990/10",
+    "to": "1992/09",
+    "name": "BUICK ROADMASTER Estate 5.0",
+    "engineCodes": "LG2",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "4998",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_115747",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kbfpjymuiujcmgcl77cn.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1989/09",
+    "to": "1991/12",
+    "name": "BUICK SKYLARK 2.3",
+    "engineCodes": "LD2",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9106",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kbfpjymuiujcmgcl77cn.png"
+        }
+      }
+    },
+    "model": "3.3 V6",
+    "from": "1989/09",
+    "to": "1991/12",
+    "name": "BUICK SKYLARK 3.3 V6",
+    "engineCodes": "LG7",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3340",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23634",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g9hhohdfevmd6ypwrso5.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1993/10",
+    "to": "1994/09",
+    "name": "BUICK SKYLARK 2.3",
+    "engineCodes": "L40",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36131",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g9hhohdfevmd6ypwrso5.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1994/09",
+    "to": "1995/09",
+    "name": "BUICK SKYLARK 2.3",
+    "engineCodes": "LD2",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21452",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g9hhohdfevmd6ypwrso5.png"
+        }
+      }
+    },
+    "model": "2.3 Limited",
+    "from": "1992/09",
+    "to": "1993/09",
+    "name": "BUICK SKYLARK 2.3 Limited",
+    "engineCodes": "L40",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9534",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g9hhohdfevmd6ypwrso5.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1995/01",
+    "to": "1999/12",
+    "name": "BUICK SKYLARK 2.4",
+    "engineCodes": "LD9(146CUL4)",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2392",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9535",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g9hhohdfevmd6ypwrso5.png"
+        }
+      }
+    },
+    "model": "3.1",
+    "from": "1994/01",
+    "to": "1999/12",
+    "name": "BUICK SKYLARK 3.1",
+    "engineCodes": "L82(191CUV6)",
+    "kw": "117",
+    "hp": "159",
+    "ccm": "3135",
+    "liters": "3.1",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8402",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK (N)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s9mnnhtxoagccimepxg2.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1979/04",
+    "to": "1982/12",
+    "name": "BUICK SKYLARK (N) 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36129",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK (N)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s9mnnhtxoagccimepxg2.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1981/09",
+    "to": "1984/12",
+    "name": "BUICK SKYLARK (N) 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_36107",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mqwahtvlpy8oqmzzhrse.png"
+        }
+      }
+    },
+    "model": "2.5",
+    "from": "1979/09",
+    "to": "1984/12",
+    "name": "BUICK SKYLARK Coupe 2.5",
+    "engineCodes": "LR8",
+    "kw": "67",
+    "hp": "92",
+    "ccm": "2471",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115753",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mqwahtvlpy8oqmzzhrse.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1979/09",
+    "to": "1982/12",
+    "name": "BUICK SKYLARK Coupe 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_36106",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mqwahtvlpy8oqmzzhrse.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1981/09",
+    "to": "1984/12",
+    "name": "BUICK SKYLARK Coupe 2.8",
+    "engineCodes": "LE2(CU173V6)",
+    "kw": "101",
+    "hp": "136",
+    "ccm": "2838",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115748",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rgy70a0cowc6zx3h6vbx.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1989/09",
+    "to": "1991/12",
+    "name": "BUICK SKYLARK Coupe 2.3",
+    "engineCodes": "LD2",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_36112",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqdedym4s5ssvj73lwbf.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1992/09",
+    "to": "1994/12",
+    "name": "BUICK SKYLARK Coupe 2.3",
+    "engineCodes": "L40",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_115744",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqdedym4s5ssvj73lwbf.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1991/09",
+    "to": "1992/12",
+    "name": "BUICK SKYLARK Coupe 2.3",
+    "engineCodes": "L40",
+    "kw": "90",
+    "hp": "121",
+    "ccm": "2260",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_125711",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqdedym4s5ssvj73lwbf.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "1995/01",
+    "to": "1997/12",
+    "name": "BUICK SKYLARK Coupe 2.4",
+    "engineCodes": "LD9(146CUL4)",
+    "kw": "112",
+    "hp": "152",
+    "ccm": "2392",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_36111",
+    "manufacturer": {
+      "title": "BUICK"
+    },
+    "family": "SKYLARK",
+    "series": {
+      "title": "SKYLARK Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqdedym4s5ssvj73lwbf.png"
+        }
+      }
+    },
+    "model": "3.3",
+    "from": "1991/09",
+    "to": "1993/12",
+    "name": "BUICK SKYLARK Coupe 3.3",
+    "engineCodes": "LG7",
+    "kw": "119",
+    "hp": "162",
+    "ccm": "3340",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]

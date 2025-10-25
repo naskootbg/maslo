@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CAR_159942",
+    "manufacturer": {
+      "title": "VOYAH"
+    },
+    "family": "COURAGE",
+    "series": {
+      "title": "COURAGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "VOYAH COURAGE EV",
+    "engineCodes": "TZ220XSP02",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_159944",
+    "manufacturer": {
+      "title": "VOYAH"
+    },
+    "family": "COURAGE",
+    "series": {
+      "title": "COURAGE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "VOYAH COURAGE EV",
+    "engineCodes": "TZ200XSP08",
+    "kw": "320",
+    "hp": "435",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147538",
+    "manufacturer": {
+      "title": "VOYAH"
+    },
+    "family": "DREAM",
+    "series": {
+      "title": "DREAM",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "VOYAH DREAM EV All-wheel Drive",
+    "engineCodes": "TZ200XSP08",
+    "kw": "320",
+    "hp": "435",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_150130",
+    "manufacturer": {
+      "title": "VOYAH"
+    },
+    "family": "FREE",
+    "series": {
+      "title": "FREE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c58hw4yhvy2yfunkuyla.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "VOYAH FREE EV All-wheel Drive",
+    "engineCodes": "TZ200XSP10, TZ220XSP01",
+    "kw": "360",
+    "hp": "489",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

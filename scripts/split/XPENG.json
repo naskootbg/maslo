@@ -1,0 +1,338 @@
+[
+  {
+    "code": "CAR_134433",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G3",
+    "series": {
+      "title": "G3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ptksc3ka0pti35uolxhb.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/12",
+    "to": "n/a",
+    "name": "XPENG G3 EV",
+    "engineCodes": "TZ220XS518, TZ228XS68H, TZ230XS65A",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146029",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G3i",
+    "series": {
+      "title": "G3i",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/07",
+    "to": "n/a",
+    "name": "XPENG G3i EV",
+    "engineCodes": "TZ228XS68H, TZ230XS65A",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800259",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "XPENG G6 EV",
+    "engineCodes": "TZ230XY01F30X",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "Electrical transmission",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800260",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "XPENG G6 EV",
+    "engineCodes": "TZ230XY01F30X",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "Electrical transmission",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155403",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "XPENG G6 EV",
+    "engineCodes": "TZ230XY01F30B, TZ230XY01F30X",
+    "kw": "218",
+    "hp": "296",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800715",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "XPENG G6 EV All-wheel Drive",
+    "engineCodes": "YS230XY01F30X",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_155404",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G6",
+    "series": {
+      "title": "G6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "XPENG G6 EV All-wheel Drive",
+    "engineCodes": "TZ230XY01F30X, YS230XY01F30X",
+    "kw": "358",
+    "hp": "487",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150157",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G9",
+    "series": {
+      "title": "G9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "XPENG G9 EV",
+    "engineCodes": "TZ220XSEDM220",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150158",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "G9",
+    "series": {
+      "title": "G9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/09",
+    "to": "n/a",
+    "name": "XPENG G9 EV All-wheel Drive",
+    "engineCodes": "TZ220XSEDM220, YS220XSEP30",
+    "kw": "405",
+    "hp": "551",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140398",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "P7",
+    "series": {
+      "title": "P7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krgovni5zqjgidmdujjn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/04",
+    "to": "n/a",
+    "name": "XPENG P7 EV",
+    "engineCodes": "TZ220XS701, TZ220XSFDM80",
+    "kw": "196",
+    "hp": "266",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_152822",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "P7",
+    "series": {
+      "title": "P7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krgovni5zqjgidmdujjn.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "XPENG P7 EV",
+    "engineCodes": "TZ220XSFDM80A",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_152823",
+    "manufacturer": {
+      "title": "XPENG"
+    },
+    "family": "P7",
+    "series": {
+      "title": "P7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/krgovni5zqjgidmdujjn.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/03",
+    "to": "n/a",
+    "name": "XPENG P7 EV All-wheel Drive",
+    "engineCodes": "TZ220XSFDM80A, YS220XSEP28",
+    "kw": "348",
+    "hp": "473",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

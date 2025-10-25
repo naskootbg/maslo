@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CAR_125026",
+    "manufacturer": {
+      "title": "BRILLIANCE"
+    },
+    "family": "BS4",
+    "series": {
+      "title": "BS4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2006/02",
+    "to": "n/a",
+    "name": "BRILLIANCE BS4 2.0",
+    "engineCodes": "4G63S",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_113741",
+    "manufacturer": {
+      "title": "BRILLIANCE"
+    },
+    "family": "BS6",
+    "series": {
+      "title": "BS6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2003/07",
+    "to": "2009/06",
+    "name": "BRILLIANCE BS6 2.0",
+    "engineCodes": "n/a",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_157432",
+    "manufacturer": {
+      "title": "BRILLIANCE"
+    },
+    "family": "V3",
+    "series": {
+      "title": "V3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2019/05",
+    "to": "2020/12",
+    "name": "BRILLIANCE V3 1.5",
+    "engineCodes": "BM15LC",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_113725",
+    "manufacturer": {
+      "title": "BRILLIANCE"
+    },
+    "family": "V5",
+    "series": {
+      "title": "V5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2014/01",
+    "to": "n/a",
+    "name": "BRILLIANCE V5 1.6",
+    "engineCodes": "4A92S",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

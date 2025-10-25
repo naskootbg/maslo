@@ -1,0 +1,30 @@
+[
+  {
+    "code": "CAR_700700",
+    "manufacturer": {
+      "title": "JAECOO"
+    },
+    "family": "J7",
+    "series": {
+      "title": "J7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1,6 T-GDI",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "JAECOO J7 1,6 T-GDI",
+    "engineCodes": "n/a",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  }
+]

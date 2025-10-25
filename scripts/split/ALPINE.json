@@ -1,0 +1,758 @@
+[
+  {
+    "code": "CAR_6160",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1974/01",
+    "to": "1975/12",
+    "name": "ALPINE 1300 1.3",
+    "engineCodes": "81011",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6156",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3 85",
+    "from": "1970/01",
+    "to": "1973/12",
+    "name": "ALPINE 1300 1.3 85",
+    "engineCodes": "81018",
+    "kw": "60",
+    "hp": "81",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6157",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3 G",
+    "from": "1970/01",
+    "to": "1972/12",
+    "name": "ALPINE 1300 1.3 G",
+    "engineCodes": "80800",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1255",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6159",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1300",
+    "series": {
+      "title": "1300",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.3 S",
+    "from": "1970/01",
+    "to": "1972/12",
+    "name": "ALPINE 1300 1.3 S",
+    "engineCodes": "81206",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1296",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6161",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1600",
+    "series": {
+      "title": "1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1970/01",
+    "to": "1971/12",
+    "name": "ALPINE 1600 1.6",
+    "engineCodes": "80810",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1565",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6162",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1600",
+    "series": {
+      "title": "1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 S",
+    "from": "1969/01",
+    "to": "1973/12",
+    "name": "ALPINE 1600 1.6 S",
+    "engineCodes": "80816",
+    "kw": "101",
+    "hp": "138",
+    "ccm": "1565",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6163",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1600",
+    "series": {
+      "title": "1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 SC-SI",
+    "from": "1973/01",
+    "to": "1975/12",
+    "name": "ALPINE 1600 1.6 SC-SI",
+    "engineCodes": "83432",
+    "kw": "93",
+    "hp": "127",
+    "ccm": "1605",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6164",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "1600",
+    "series": {
+      "title": "1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 SC-SI",
+    "from": "1973/01",
+    "to": "1975/12",
+    "name": "ALPINE 1600 1.6 SC-SI",
+    "engineCodes": "83432",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1605",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6149",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1100 (L)",
+    "from": "1968/01",
+    "to": "1970/12",
+    "name": "ALPINE A110 I 1100 (L)",
+    "engineCodes": "11VK",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1108",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6150",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1300 (L)",
+    "from": "1968/01",
+    "to": "1970/12",
+    "name": "ALPINE A110 I 1300 (L)",
+    "engineCodes": "80800",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1255",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6152",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1500 (L)",
+    "from": "1966/01",
+    "to": "1970/12",
+    "name": "ALPINE A110 I 1500 (L)",
+    "engineCodes": "NE15",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "1470",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6153",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1500 (L)",
+    "from": "1966/01",
+    "to": "1970/12",
+    "name": "ALPINE A110 I 1500 (L)",
+    "engineCodes": "NE15",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1470",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_131107",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cpcwuu1jslsobjgm8cao.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2017/12",
+    "to": "n/a",
+    "name": "ALPINE A110 II 1.8",
+    "engineCodes": "M5P 400, M5P 404, M5P 610",
+    "kw": "185",
+    "hp": "252",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_147428",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cpcwuu1jslsobjgm8cao.png"
+        }
+      }
+    },
+    "model": "1.8 GT",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "ALPINE A110 II 1.8 GT",
+    "engineCodes": "M5P 610",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_137592",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A110",
+    "series": {
+      "title": "A110 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cpcwuu1jslsobjgm8cao.png"
+        }
+      }
+    },
+    "model": "1.8 S",
+    "from": "2019/10",
+    "to": "n/a",
+    "name": "ALPINE A110 II 1.8 S",
+    "engineCodes": "M5P 424, M5P 610",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_159584",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A290",
+    "series": {
+      "title": "A290",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lqsc33ys4lanqerhieag.png"
+        }
+      }
+    },
+    "model": "180",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "ALPINE A290 180",
+    "engineCodes": "6AM412, 6AM416",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_159585",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A290",
+    "series": {
+      "title": "A290",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lqsc33ys4lanqerhieag.png"
+        }
+      }
+    },
+    "model": "220",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "ALPINE A290 220",
+    "engineCodes": "6AM412, 6AM416",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_6166",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A310",
+    "series": {
+      "title": "A310",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1971/01",
+    "to": "1977/12",
+    "name": "ALPINE A310 1.6",
+    "engineCodes": "16VFI",
+    "kw": "93",
+    "hp": "127",
+    "ccm": "1605",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6169",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A310",
+    "series": {
+      "title": "A310",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 Injection",
+    "from": "1976/01",
+    "to": "1977/12",
+    "name": "ALPINE A310 1.6 Injection",
+    "engineCodes": "16VFI",
+    "kw": "94",
+    "hp": "127",
+    "ccm": "1605",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6165",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A310",
+    "series": {
+      "title": "A310",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.7",
+    "from": "1971/01",
+    "to": "1977/12",
+    "name": "ALPINE A310 1.7",
+    "engineCodes": "16VG",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1647",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6170",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A310",
+    "series": {
+      "title": "A310",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.7 V6",
+    "from": "1976/01",
+    "to": "1984/12",
+    "name": "ALPINE A310 2.7 V6",
+    "engineCodes": "n/a",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2664",
+    "liters": "2.7",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6179",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "A610",
+    "series": {
+      "title": "A610",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vkkqrzwmnamykmj93zqk.png"
+        }
+      }
+    },
+    "model": "3.0 TURBO",
+    "from": "1991/01",
+    "to": "1995/04",
+    "name": "ALPINE A610 3.0 TURBO",
+    "engineCodes": "Z7X 744",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2975",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6171",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "BERLINETTE",
+    "series": {
+      "title": "BERLINETTE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1976/01",
+    "to": "1977/12",
+    "name": "ALPINE BERLINETTE 1300",
+    "engineCodes": "13VB",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1289",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6172",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "BERLINETTE",
+    "series": {
+      "title": "BERLINETTE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1600 SX",
+    "from": "1976/01",
+    "to": "1977/12",
+    "name": "ALPINE BERLINETTE 1600 SX",
+    "engineCodes": "16VG",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1647",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6173",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "V6",
+    "series": {
+      "title": "V6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "GT",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ALPINE V6 GT",
+    "engineCodes": "Z6W 700",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "2849",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6174",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "V6",
+    "series": {
+      "title": "V6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "TURBO",
+    "from": "1985/01",
+    "to": "1990/12",
+    "name": "ALPINE V6 TURBO",
+    "engineCodes": "Z7U 734",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2458",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_6175",
+    "manufacturer": {
+      "title": "ALPINE"
+    },
+    "family": "V6",
+    "series": {
+      "title": "V6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "TURBO",
+    "from": "1988/01",
+    "to": "1990/12",
+    "name": "ALPINE V6 TURBO",
+    "engineCodes": "Z7U 730",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2458",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]

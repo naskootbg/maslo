@@ -1,0 +1,758 @@
+[
+  {
+    "code": "CAR_112904",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "540C",
+    "series": {
+      "title": "540C",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nap0qqjlmgnnvoznti50.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "MCLAREN 540C 3.8",
+    "engineCodes": "M838TE",
+    "kw": "397",
+    "hp": "540",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_120389",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "570GT",
+    "series": {
+      "title": "570GT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zdeyr0to6feae54wy9cf.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "MCLAREN 570GT 3.8",
+    "engineCodes": "M838TE",
+    "kw": "419",
+    "hp": "570",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_112606",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "570S",
+    "series": {
+      "title": "570S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/svmdi926mp3qhjuuijzh.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2015/04",
+    "to": "n/a",
+    "name": "MCLAREN 570S 3.8",
+    "engineCodes": "M838TE",
+    "kw": "419",
+    "hp": "570",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128648",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "570S",
+    "series": {
+      "title": "570S Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dcary1widmbbhwkqpu4s.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MCLAREN 570S Spider 3.8",
+    "engineCodes": "M838TE",
+    "kw": "419",
+    "hp": "570",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_137720",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "600LT",
+    "series": {
+      "title": "600LT Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a0tjfcyuvrnhvae7fjov.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "MCLAREN 600LT Spider 3.8",
+    "engineCodes": "M838TE",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_101176",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "650S",
+    "series": {
+      "title": "650S Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ze3rltqfinvxhgphmrpu.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2014/04",
+    "to": "n/a",
+    "name": "MCLAREN 650S Coupe 3.8",
+    "engineCodes": "M838T",
+    "kw": "478",
+    "hp": "650",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_101177",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "650S",
+    "series": {
+      "title": "650S Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hfj38npt9jg1eerdhtgw.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2014/02",
+    "to": "n/a",
+    "name": "MCLAREN 650S Spider 3.8",
+    "engineCodes": "M838T",
+    "kw": "478",
+    "hp": "650",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_112907",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "675LT",
+    "series": {
+      "title": "675LT Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/detqutpwihyrnpswygfb.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "MCLAREN 675LT Coupe 3.8",
+    "engineCodes": "M838TE",
+    "kw": "496",
+    "hp": "675",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_120391",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "675LT",
+    "series": {
+      "title": "675LT Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/czw1irbru9vwr4bllzoh.png"
+        }
+      }
+    },
+    "model": "3.8",
+    "from": "2016/08",
+    "to": "n/a",
+    "name": "MCLAREN 675LT Spider 3.8",
+    "engineCodes": "M838TE",
+    "kw": "496",
+    "hp": "675",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_127199",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "720S",
+    "series": {
+      "title": "720S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tupicyybsxuepl4wugcy.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2017/03",
+    "to": "n/a",
+    "name": "MCLAREN 720S 4.0",
+    "engineCodes": "M840T",
+    "kw": "527",
+    "hp": "720",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_140906",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "720S",
+    "series": {
+      "title": "720S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tupicyybsxuepl4wugcy.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "MCLAREN 720S 4.0",
+    "engineCodes": "M840T",
+    "kw": "530",
+    "hp": "720",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_136813",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "720S",
+    "series": {
+      "title": "720S Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjijafs56inlsjvw9eyr.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "MCLAREN 720S Spider 4.0",
+    "engineCodes": "M840T",
+    "kw": "530",
+    "hp": "720",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_154579",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "750S",
+    "series": {
+      "title": "750S Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a01yax3p1fifxf3vtk3x.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "MCLAREN 750S Convertible 4.0",
+    "engineCodes": "M840T",
+    "kw": "552",
+    "hp": "751",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_153899",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "750S",
+    "series": {
+      "title": "750S Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w3sijgakzdh8j9n9uemb.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "MCLAREN 750S Coupe 4.0",
+    "engineCodes": "n/a",
+    "kw": "552",
+    "hp": "751",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_140071",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "765LT",
+    "series": {
+      "title": "765LT Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vjhcpttofd65n7id7bhf.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "MCLAREN 765LT Coupe 4.0",
+    "engineCodes": "M840T",
+    "kw": "563",
+    "hp": "765",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_158035",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "ARTURA",
+    "series": {
+      "title": "ARTURA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cpeakatbb9wf5fwr5j23.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MCLAREN ARTURA PHEV",
+    "engineCodes": "M630",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "2993",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_158298",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "ARTURA",
+    "series": {
+      "title": "ARTURA Spider 2024",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iznujjqlbhas3klmgbla.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MCLAREN ARTURA Spider 2024 PHEV",
+    "engineCodes": "M630",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "2993",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12819",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "F1",
+    "series": {
+      "title": "F1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uh7f8y7o5sypetykhdwf.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "1993/01",
+    "to": "1998/03",
+    "name": "MCLAREN F1 6.0",
+    "engineCodes": "S70/2",
+    "kw": "461",
+    "hp": "627",
+    "ccm": "6064",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12820",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "F1",
+    "series": {
+      "title": "F1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uh7f8y7o5sypetykhdwf.png"
+        }
+      }
+    },
+    "model": "6.0 GTR",
+    "from": "1994/01",
+    "to": "1998/03",
+    "name": "MCLAREN F1 6.0 GTR",
+    "engineCodes": "S70/2",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "6064",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_139047",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "GT",
+    "series": {
+      "title": "GT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z3lavwav3dciazdahdnb.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2019/08",
+    "to": "n/a",
+    "name": "MCLAREN GT 4.0",
+    "engineCodes": "M840TE",
+    "kw": "456",
+    "hp": "620",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_159324",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "GTS",
+    "series": {
+      "title": "GTS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mbeoo05e24haothtfv7y.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2024/06",
+    "to": "n/a",
+    "name": "MCLAREN GTS 4.0",
+    "engineCodes": "M840TE",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12821",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "LM",
+    "series": {
+      "title": "LM",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ukq6vaw5tn0d564hiqjv.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "1995/01",
+    "to": "1998/03",
+    "name": "MCLAREN LM 6.0",
+    "engineCodes": "S70/2",
+    "kw": "491",
+    "hp": "668",
+    "ccm": "6064",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_5837",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "MP4",
+    "series": {
+      "title": "MP4 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opsturuwlih166ijprwr.png"
+        }
+      }
+    },
+    "model": "12C",
+    "from": "2011/04",
+    "to": "2014/04",
+    "name": "MCLAREN MP4 Coupe 12C",
+    "engineCodes": "M838T",
+    "kw": "441",
+    "hp": "600",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_112910",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "MP4",
+    "series": {
+      "title": "MP4 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opsturuwlih166ijprwr.png"
+        }
+      }
+    },
+    "model": "12C",
+    "from": "2012/10",
+    "to": "2014/04",
+    "name": "MCLAREN MP4 Coupe 12C",
+    "engineCodes": "M838T",
+    "kw": "460",
+    "hp": "625",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_56874",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "MP4",
+    "series": {
+      "title": "MP4 Spider",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/leopvlocevlekoj621uh.png"
+        }
+      }
+    },
+    "model": "12C",
+    "from": "2012/08",
+    "to": "2014/04",
+    "name": "MCLAREN MP4 Spider 12C",
+    "engineCodes": "M838T",
+    "kw": "460",
+    "hp": "625",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_107365",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "P1",
+    "series": {
+      "title": "P1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wfufdqmnx43qhtehec6v.png"
+        }
+      }
+    },
+    "model": "3.8 Hybrid",
+    "from": "2013/03",
+    "to": "2015/12",
+    "name": "MCLAREN P1 3.8 Hybrid",
+    "engineCodes": "M838T",
+    "kw": "674",
+    "hp": "916",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_140074",
+    "manufacturer": {
+      "title": "MCLAREN"
+    },
+    "family": "SPEEDTAIL",
+    "series": {
+      "title": "SPEEDTAIL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xlfek4bl6ygqlvau0bhn.png"
+        }
+      }
+    },
+    "model": "4.0 Hybrid",
+    "from": "2019/12",
+    "to": "n/a",
+    "name": "MCLAREN SPEEDTAIL 4.0 Hybrid",
+    "engineCodes": "M840T",
+    "kw": "787",
+    "hp": "1070",
+    "ccm": "3994",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]

@@ -1,0 +1,3950 @@
+[
+  {
+    "code": "CAR_4404",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "APPLAUSE",
+    "series": {
+      "title": "APPLAUSE I Hatchback (A101, A111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m9zfibttaw8muo32km1d.png"
+        }
+      }
+    },
+    "model": "1.6 16V 4WD (A111)",
+    "from": "1989/06",
+    "to": "1997/07",
+    "name": "DAIHATSU APPLAUSE I Hatchback (A101, A111) 1.6 16V 4WD (A111)",
+    "engineCodes": "HD-E",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8516",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "APPLAUSE",
+    "series": {
+      "title": "APPLAUSE I Hatchback (A101, A111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m9zfibttaw8muo32km1d.png"
+        }
+      }
+    },
+    "model": "1.6 16V (A101)",
+    "from": "1989/06",
+    "to": "1997/07",
+    "name": "DAIHATSU APPLAUSE I Hatchback (A101, A111) 1.6 16V (A101)",
+    "engineCodes": "HD",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4402",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "APPLAUSE",
+    "series": {
+      "title": "APPLAUSE I Hatchback (A101, A111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m9zfibttaw8muo32km1d.png"
+        }
+      }
+    },
+    "model": "1.6 16V (A101)",
+    "from": "1989/06",
+    "to": "1997/07",
+    "name": "DAIHATSU APPLAUSE I Hatchback (A101, A111) 1.6 16V (A101)",
+    "engineCodes": "HD-E",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11862",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "APPLAUSE",
+    "series": {
+      "title": "APPLAUSE II Hatchback (A101)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dzeuprnvjcyjlhcqjroa.png"
+        }
+      }
+    },
+    "model": "1.6 16V (A101)",
+    "from": "1997/07",
+    "to": "2000/05",
+    "name": "DAIHATSU APPLAUSE II Hatchback (A101) 1.6 16V (A101)",
+    "engineCodes": "HD-E",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4348",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE I (G10)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cmcyllykdl0tgr1xuu5x.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1977/10",
+    "to": "1981/02",
+    "name": "DAIHATSU CHARADE I (G10) 1.0",
+    "engineCodes": "CB 20",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4350",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE I (G10)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cmcyllykdl0tgr1xuu5x.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1981/02",
+    "to": "1983/02",
+    "name": "DAIHATSU CHARADE I (G10) 1.0",
+    "engineCodes": "CB 20, CB 22",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4346",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE II (G11, G30)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrqglud1jwrytvixriw5.png"
+        }
+      }
+    },
+    "model": "1.0 D (G30)",
+    "from": "1983/10",
+    "to": "1987/03",
+    "name": "DAIHATSU CHARADE II (G11, G30) 1.0 D (G30)",
+    "engineCodes": "CL 10",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4352",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE II (G11, G30)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrqglud1jwrytvixriw5.png"
+        }
+      }
+    },
+    "model": "1.0 (G11)",
+    "from": "1983/10",
+    "to": "1987/03",
+    "name": "DAIHATSU CHARADE II (G11, G30) 1.0 (G11)",
+    "engineCodes": "CB 20, CB 22, CB 23",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4347",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE II (G11, G30)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrqglud1jwrytvixriw5.png"
+        }
+      }
+    },
+    "model": "1.0 TD (G30)",
+    "from": "1985/02",
+    "to": "1987/03",
+    "name": "DAIHATSU CHARADE II (G11, G30) 1.0 TD (G30)",
+    "engineCodes": "CL 60",
+    "kw": "34",
+    "hp": "46",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4353",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE II (G11, G30)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zrqglud1jwrytvixriw5.png"
+        }
+      }
+    },
+    "model": "1.0 Turbo (G11, G11R)",
+    "from": "1983/10",
+    "to": "1987/03",
+    "name": "DAIHATSU CHARADE II (G11, G30) 1.0 Turbo (G11, G11R)",
+    "engineCodes": "CB 60",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_33868",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE II Hatchback Van (G11)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.0 Duet",
+    "from": "1983/04",
+    "to": "1987/05",
+    "name": "DAIHATSU CHARADE II Hatchback Van (G11) 1.0 Duet",
+    "engineCodes": "CB 22",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback Van"
+  },
+  {
+    "code": "CAR_4389",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 D (G101)",
+    "from": "1987/03",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 D (G101)",
+    "engineCodes": "CL 11",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4393",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 (G100)",
+    "from": "1987/03",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 (G100)",
+    "engineCodes": "CB 23",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4394",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 (G100)",
+    "from": "1990/11",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 (G100)",
+    "engineCodes": "CB 90",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4396",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 (G100)",
+    "from": "1989/04",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 (G100)",
+    "engineCodes": "CB 90",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4398",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 GTi (G100)",
+    "from": "1987/03",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 GTi (G100)",
+    "engineCodes": "CB 80 T",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4392",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 TD (G101)",
+    "from": "1987/03",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 TD (G101)",
+    "engineCodes": "CL, CL 61",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4386",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.0 Turbo (G100)",
+    "from": "1987/03",
+    "to": "1990/10",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.0 Turbo (G100)",
+    "engineCodes": "CB 61",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20355",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1988/09",
+    "to": "1992/01",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.3",
+    "engineCodes": "HC-C",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4401",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.3 i 4WD (G102)",
+    "from": "1988/06",
+    "to": "1993/01",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.3 i 4WD (G102)",
+    "engineCodes": "HC-E",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4400",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III (G100, G101, G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/eryxgns0yrumobcl4kpy.png"
+        }
+      }
+    },
+    "model": "1.3 i (G102)",
+    "from": "1988/06",
+    "to": "1992/12",
+    "name": "DAIHATSU CHARADE III (G100, G101, G102) 1.3 i (G102)",
+    "engineCodes": "HC-E",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17423",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE III Saloon (G102)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlom06opif7pdtxonk83.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1990/11",
+    "to": "1993/02",
+    "name": "DAIHATSU CHARADE III Saloon (G102) 1.3",
+    "engineCodes": "HC-E",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17425",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1994/09",
+    "to": "1996/03",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.0",
+    "engineCodes": "CB 22",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7716",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1996/09",
+    "to": "1999/11",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.3",
+    "engineCodes": "HC, HC-U",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7687",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.3 16V",
+    "from": "1996/05",
+    "to": "1999/11",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.3 16V",
+    "engineCodes": "HC-E",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4405",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.3 i 16V",
+    "from": "1993/01",
+    "to": "2000/09",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.3 i 16V",
+    "engineCodes": "HC, HC-E",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1295",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20354",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.5 HG",
+    "from": "1994/06",
+    "to": "1996/03",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.5 HG",
+    "engineCodes": "HEE, HEEG",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7727",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.5 i 16V",
+    "from": "1997/01",
+    "to": "1999/11",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.5 i 16V",
+    "engineCodes": "HEE, HEEG",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4406",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV (G200, G202)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/s328lfreessrepvb5ip7.png"
+        }
+      }
+    },
+    "model": "1.6 GTi",
+    "from": "1993/03",
+    "to": "1999/11",
+    "name": "DAIHATSU CHARADE IV (G200, G202) 1.6 GTi",
+    "engineCodes": "HD-E",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7718",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV Saloon (G203)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tqtoplddjvyfteqsdeea.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1994/10",
+    "to": "2001/01",
+    "name": "DAIHATSU CHARADE IV Saloon (G203) 1.5 16V",
+    "engineCodes": "HEE",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4408",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE IV Saloon (G203)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tqtoplddjvyfteqsdeea.png"
+        }
+      }
+    },
+    "model": "1.5 i 16V",
+    "from": "1994/06",
+    "to": "1999/11",
+    "name": "DAIHATSU CHARADE IV Saloon (G203) 1.5 i 16V",
+    "engineCodes": "HEE",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11732",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARADE",
+    "series": {
+      "title": "CHARADE VIII",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hkbmwvskgnfy9hpswhtv.png"
+        }
+      }
+    },
+    "model": "1.33 16V",
+    "from": "2011/05",
+    "to": "n/a",
+    "name": "DAIHATSU CHARADE VIII 1.33 16V",
+    "engineCodes": "1NR-FE",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1329",
+    "liters": "1.33",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4354",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARMANT",
+    "series": {
+      "title": "CHARMANT (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xx7ve3sheqnarlnvtf96.png"
+        }
+      }
+    },
+    "model": "1.3 (A35)",
+    "from": "1981/11",
+    "to": "1987/07",
+    "name": "DAIHATSU CHARMANT (A) 1.3 (A35)",
+    "engineCodes": "4K",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1290",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4358",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARMANT",
+    "series": {
+      "title": "CHARMANT (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xx7ve3sheqnarlnvtf96.png"
+        }
+      }
+    },
+    "model": "1.6 (A45)",
+    "from": "1981/12",
+    "to": "1984/09",
+    "name": "DAIHATSU CHARMANT (A) 1.6 (A45)",
+    "engineCodes": "2T",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4356",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARMANT",
+    "series": {
+      "title": "CHARMANT (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xx7ve3sheqnarlnvtf96.png"
+        }
+      }
+    },
+    "model": "1.6 (A60)",
+    "from": "1986/05",
+    "to": "1987/07",
+    "name": "DAIHATSU CHARMANT (A) 1.6 (A60)",
+    "engineCodes": "4A",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1587",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4357",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARMANT",
+    "series": {
+      "title": "CHARMANT (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xx7ve3sheqnarlnvtf96.png"
+        }
+      }
+    },
+    "model": "1.6 (A60)",
+    "from": "1983/08",
+    "to": "1987/07",
+    "name": "DAIHATSU CHARMANT (A) 1.6 (A60)",
+    "engineCodes": "4A",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1587",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4355",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CHARMANT",
+    "series": {
+      "title": "CHARMANT (A)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xx7ve3sheqnarlnvtf96.png"
+        }
+      }
+    },
+    "model": "1.6 (A60)",
+    "from": "1985/09",
+    "to": "1987/07",
+    "name": "DAIHATSU CHARMANT (A) 1.6 (A60)",
+    "engineCodes": "4A",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_34827",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "COPEN",
+    "series": {
+      "title": "COPEN (L880_, L881_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lb68ims4dvkkcs076jyn.png"
+        }
+      }
+    },
+    "model": "0.7",
+    "from": "2003/09",
+    "to": "2012/09",
+    "name": "DAIHATSU COPEN (L880_, L881_) 0.7",
+    "engineCodes": "JB-DET",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "659",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17468",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "COPEN",
+    "series": {
+      "title": "COPEN (L880_, L881_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lb68ims4dvkkcs076jyn.png"
+        }
+      }
+    },
+    "model": "0.7 (L880)",
+    "from": "2003/09",
+    "to": "2007/12",
+    "name": "DAIHATSU COPEN (L880_, L881_) 0.7 (L880)",
+    "engineCodes": "JB-DET",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "659",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_19318",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "COPEN",
+    "series": {
+      "title": "COPEN (L880_, L881_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lb68ims4dvkkcs076jyn.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2006/03",
+    "to": "2012/09",
+    "name": "DAIHATSU COPEN (L880_, L881_) 1.3",
+    "engineCodes": "K3-VE",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4341",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE I (L55, L60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/husfh6omc2spajkpvrzu.png"
+        }
+      }
+    },
+    "model": "0.5 (L55)",
+    "from": "1980/10",
+    "to": "1985/09",
+    "name": "DAIHATSU CUORE I (L55, L60) 0.5 (L55)",
+    "engineCodes": "AB 30",
+    "kw": "20",
+    "hp": "27",
+    "ccm": "547",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4342",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE I (L55, L60)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/husfh6omc2spajkpvrzu.png"
+        }
+      }
+    },
+    "model": "0.6 (L60)",
+    "from": "1982/08",
+    "to": "1985/09",
+    "name": "DAIHATSU CUORE I (L55, L60) 0.6 (L60)",
+    "engineCodes": "AD 10",
+    "kw": "22",
+    "hp": "30",
+    "ccm": "617",
+    "liters": "0.6",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4518",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE II (L80, L81)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m7znoinxintztlrf7dat.png"
+        }
+      }
+    },
+    "model": "0.8 4WD (L81)",
+    "from": "1986/09",
+    "to": "1988/10",
+    "name": "DAIHATSU CUORE II (L80, L81) 0.8 4WD (L81)",
+    "engineCodes": "ED 10",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4343",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE II (L80, L81)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m7znoinxintztlrf7dat.png"
+        }
+      }
+    },
+    "model": "0.8 (L80)",
+    "from": "1989/11",
+    "to": "1990/12",
+    "name": "DAIHATSU CUORE II (L80, L81) 0.8 (L80)",
+    "engineCodes": "ED 10",
+    "kw": "29",
+    "hp": "39",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4345",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE II (L80, L81)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m7znoinxintztlrf7dat.png"
+        }
+      }
+    },
+    "model": "0.8 (L80)",
+    "from": "1985/09",
+    "to": "1990/06",
+    "name": "DAIHATSU CUORE II (L80, L81) 0.8 (L80)",
+    "engineCodes": "ED 10",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4344",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE III (L200, L201)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nxagj7apa8f5haibbprz.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1990/10",
+    "to": "1994/12",
+    "name": "DAIHATSU CUORE III (L200, L201) 0.8",
+    "engineCodes": "ED 10 K",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7724",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE IV (L501)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qfu39b2aiivjplwbcpsx.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1996/11",
+    "to": "1998/10",
+    "name": "DAIHATSU CUORE IV (L501) 0.8",
+    "engineCodes": "ED 20",
+    "kw": "31",
+    "hp": "42",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4787",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE IV (L501)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qfu39b2aiivjplwbcpsx.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1995/01",
+    "to": "1998/08",
+    "name": "DAIHATSU CUORE IV (L501) 0.8",
+    "engineCodes": "ED 20",
+    "kw": "32",
+    "hp": "43",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22582",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE V (L7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyrkrystz8wc3lx95pp7.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1998/11",
+    "to": "2000/09",
+    "name": "DAIHATSU CUORE V (L7_) 1.0",
+    "engineCodes": "EJ-DE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_141526",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE V (L7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyrkrystz8wc3lx95pp7.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1998/11",
+    "to": "2002/12",
+    "name": "DAIHATSU CUORE V (L7_) 1.0",
+    "engineCodes": "EJ-DE, EJ-VE",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_23816",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE V (L7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iyrkrystz8wc3lx95pp7.png"
+        }
+      }
+    },
+    "model": "1.0 DVVT (L700S)",
+    "from": "2000/10",
+    "to": "2003/02",
+    "name": "DAIHATSU CUORE V (L7_) 1.0 DVVT (L700S)",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_21581",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE VI (L251, L250_, L260_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lmuxtxwfmhcymqjp67pq.png"
+        }
+      }
+    },
+    "model": "0.7",
+    "from": "2003/03",
+    "to": "n/a",
+    "name": "DAIHATSU CUORE VI (L251, L250_, L260_) 0.7",
+    "engineCodes": "EF-SE",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "659",
+    "liters": "0.7",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17325",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE VI (L251, L250_, L260_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lmuxtxwfmhcymqjp67pq.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2003/05",
+    "to": "n/a",
+    "name": "DAIHATSU CUORE VI (L251, L250_, L260_) 1.0",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_118707",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE VII (L275_, L285_, L276_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m5thw339gy8euvbyamnp.png"
+        }
+      }
+    },
+    "model": "0.7 (L275S)",
+    "from": "2006/12",
+    "to": "n/a",
+    "name": "DAIHATSU CUORE VII (L275_, L285_, L276_) 0.7 (L275S)",
+    "engineCodes": "KF-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "658",
+    "liters": "0.7",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_23496",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE VII (L275_, L285_, L276_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m5thw339gy8euvbyamnp.png"
+        }
+      }
+    },
+    "model": "1.0 (L276)",
+    "from": "2007/04",
+    "to": "n/a",
+    "name": "DAIHATSU CUORE VII (L275_, L285_, L276_) 1.0 (L276)",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133112",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "CUORE",
+    "series": {
+      "title": "CUORE VII (L275_, L285_, L276_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m5thw339gy8euvbyamnp.png"
+        }
+      }
+    },
+    "model": "1.0 LPG",
+    "from": "2011/09",
+    "to": "2012/12",
+    "name": "DAIHATSU CUORE VII (L275_, L285_, L276_) 1.0 LPG",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_56138",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2 (V107)",
+    "from": "1991/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA Bus 2.2 (V107)",
+    "engineCodes": "4Y",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_56137",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA Bus",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1987/09",
+    "to": "1994/04",
+    "name": "DAIHATSU DELTA Bus 2.8 D",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_27458",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA Bus (V9_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0 D (V99)",
+    "from": "1984/09",
+    "to": "1987/08",
+    "name": "DAIHATSU DELTA Bus (V9_) 3.0 D (V99)",
+    "engineCodes": "B",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_57343",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA Van (V1_, V2_, V5_, YB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.2 (V107)",
+    "from": "1991/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA Van (V1_, V2_, V5_, YB_) 2.2 (V107)",
+    "engineCodes": "4Y",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "2237",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_27440",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dyon1fibx4uajvmchk2m.png"
+        }
+      }
+    },
+    "model": "2.8 D (V57, V58)",
+    "from": "1987/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_) 2.8 D (V57, V58)",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_27438",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dyon1fibx4uajvmchk2m.png"
+        }
+      }
+    },
+    "model": "3.0 D (V98)",
+    "from": "1984/09",
+    "to": "1987/08",
+    "name": "DAIHATSU DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_) 3.0 D (V98)",
+    "engineCodes": "B",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_27437",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dyon1fibx4uajvmchk2m.png"
+        }
+      }
+    },
+    "model": "3.7 D (V116, V118, V119)",
+    "from": "1988/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA WIDE Platform/Chassis (YB_, V5_, V7_, V9_, V11_) 3.7 D (V116, V118, V119)",
+    "engineCodes": "14B",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "3661",
+    "liters": "3.7",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_27433",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Van (YB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.8 D (V56, V57, V58, V59)",
+    "from": "1987/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA WIDE Van (YB_) 2.8 D (V56, V57, V58, V59)",
+    "engineCodes": "DL40",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_27434",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Van (YB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0 D (V97)",
+    "from": "1984/09",
+    "to": "1987/08",
+    "name": "DAIHATSU DELTA WIDE Van (YB_) 3.0 D (V97)",
+    "engineCodes": "B",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2977",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_27432",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "DELTA",
+    "series": {
+      "title": "DELTA WIDE Van (YB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.7 D (V116, V118, V119)",
+    "from": "1988/09",
+    "to": "1999/04",
+    "name": "DAIHATSU DELTA WIDE Van (YB_) 3.7 D (V116, V118, V119)",
+    "engineCodes": "14B",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "3661",
+    "liters": "3.7",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_18158",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "EXTOL",
+    "series": {
+      "title": "EXTOL Bus (S22_, S23_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hl2rxmidgurtjeqqewmb.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2000/07",
+    "to": "2011/11",
+    "name": "DAIHATSU EXTOL Bus (S22_, S23_) 1.3",
+    "engineCodes": "K3-VE",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_20900",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "EXTOL",
+    "series": {
+      "title": "EXTOL Bus (S22_, S23_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hl2rxmidgurtjeqqewmb.png"
+        }
+      }
+    },
+    "model": "1.3 4x4",
+    "from": "2000/07",
+    "to": "2003/09",
+    "name": "DAIHATSU EXTOL Bus (S22_, S23_) 1.3 4x4",
+    "engineCodes": "K3-VE",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_20902",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "EXTOL",
+    "series": {
+      "title": "EXTOL Bus (S22_, S23_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hl2rxmidgurtjeqqewmb.png"
+        }
+      }
+    },
+    "model": "1.3 4x4",
+    "from": "2003/10",
+    "to": "2005/12",
+    "name": "DAIHATSU EXTOL Bus (S22_, S23_) 1.3 4x4",
+    "engineCodes": "K3-VE",
+    "kw": "68",
+    "hp": "92",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_55614",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "EXTOL",
+    "series": {
+      "title": "EXTOL Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ilzqbvsrqskx5bossbne.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2000/07",
+    "to": "n/a",
+    "name": "DAIHATSU EXTOL Van 1.3",
+    "engineCodes": "K3-VE",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_132740",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "FEROZA",
+    "series": {
+      "title": "FEROZA Hard Top (F300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooq1m1k57bsx0oap4wqi.png"
+        }
+      }
+    },
+    "model": "1.6 16V 4x4",
+    "from": "1993/09",
+    "to": "1997/12",
+    "name": "DAIHATSU FEROZA Hard Top (F300) 1.6 16V 4x4",
+    "engineCodes": "HD-C",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4379",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "FEROZA",
+    "series": {
+      "title": "FEROZA Hard Top (F300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooq1m1k57bsx0oap4wqi.png"
+        }
+      }
+    },
+    "model": "1.6 16V 4x4",
+    "from": "1988/10",
+    "to": "1999/12",
+    "name": "DAIHATSU FEROZA Hard Top (F300) 1.6 16V 4x4",
+    "engineCodes": "HD-C",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4382",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "FEROZA",
+    "series": {
+      "title": "FEROZA Hard Top (F300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ooq1m1k57bsx0oap4wqi.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V 4x4",
+    "from": "1988/10",
+    "to": "1999/12",
+    "name": "DAIHATSU FEROZA Hard Top (F300) 1.6 i 16V 4x4",
+    "engineCodes": "HD-E",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4378",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "FEROZA",
+    "series": {
+      "title": "FEROZA Soft Top (F300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jswetuopurf6mkbcky0c.png"
+        }
+      }
+    },
+    "model": "1.6 16V",
+    "from": "1988/10",
+    "to": "1999/12",
+    "name": "DAIHATSU FEROZA Soft Top (F300) 1.6 16V",
+    "engineCodes": "HD-C",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4380",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "FEROZA",
+    "series": {
+      "title": "FEROZA Soft Top (F300)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jswetuopurf6mkbcky0c.png"
+        }
+      }
+    },
+    "model": "1.6 i 16V",
+    "from": "1988/10",
+    "to": "1999/12",
+    "name": "DAIHATSU FEROZA Soft Top (F300) 1.6 i 16V",
+    "engineCodes": "HD-E",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_7719",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN MOVE (G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pcs5afhmxejutihmjq3u.png"
+        }
+      }
+    },
+    "model": "1.5 16V (G303)",
+    "from": "1996/10",
+    "to": "1998/07",
+    "name": "DAIHATSU GRAN MOVE (G3) 1.5 16V (G303)",
+    "engineCodes": "HEEG",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_10141",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN MOVE (G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pcs5afhmxejutihmjq3u.png"
+        }
+      }
+    },
+    "model": "1.6 16V (G301)",
+    "from": "1998/05",
+    "to": "n/a",
+    "name": "DAIHATSU GRAN MOVE (G3) 1.6 16V (G301)",
+    "engineCodes": "HD-EP",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1589",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_22623",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN MOVE (G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pcs5afhmxejutihmjq3u.png"
+        }
+      }
+    },
+    "model": "1.6 GX",
+    "from": "1998/06",
+    "to": "2002/07",
+    "name": "DAIHATSU GRAN MOVE (G3) 1.6 GX",
+    "engineCodes": "HD-EP",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1589",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_22463",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MATERIA",
+    "series": {
+      "title": "MATERIA (M4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jaheja6d7hjldxtpwsst.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "DAIHATSU MATERIA (M4_) 1.3",
+    "engineCodes": "K3-VE",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_22464",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MATERIA",
+    "series": {
+      "title": "MATERIA (M4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jaheja6d7hjldxtpwsst.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "DAIHATSU MATERIA (M4_) 1.5",
+    "engineCodes": "3SZ-VE",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_22468",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MATERIA",
+    "series": {
+      "title": "MATERIA (M4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jaheja6d7hjldxtpwsst.png"
+        }
+      }
+    },
+    "model": "1.5 ECO 4WD",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "DAIHATSU MATERIA (M4_) 1.5 ECO 4WD",
+    "engineCodes": "3SZ-VE",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_133113",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MATERIA",
+    "series": {
+      "title": "MATERIA (M4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jaheja6d7hjldxtpwsst.png"
+        }
+      }
+    },
+    "model": "1.5 LPG",
+    "from": "2010/01",
+    "to": "2011/12",
+    "name": "DAIHATSU MATERIA (M4_) 1.5 LPG",
+    "engineCodes": "3SZ-VE",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_7722",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MOVE",
+    "series": {
+      "title": "MOVE (L6_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbqm6ncranzmcaf9ognm.png"
+        }
+      }
+    },
+    "model": "0.8 (L601)",
+    "from": "1997/01",
+    "to": "1999/11",
+    "name": "DAIHATSU MOVE (L6_) 0.8 (L601)",
+    "engineCodes": "ED 20",
+    "kw": "31",
+    "hp": "42",
+    "ccm": "847",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_32359",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MOVE",
+    "series": {
+      "title": "MOVE (L9_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/erum9cxffqpjq5ped661.png"
+        }
+      }
+    },
+    "model": "1.0 i",
+    "from": "1998/10",
+    "to": "2000/12",
+    "name": "DAIHATSU MOVE (L9_) 1.0 i",
+    "engineCodes": "EJ-VE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11498",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "MOVE",
+    "series": {
+      "title": "MOVE (L9_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/erum9cxffqpjq5ped661.png"
+        }
+      }
+    },
+    "model": "1.0 i",
+    "from": "1998/10",
+    "to": "2002/09",
+    "name": "DAIHATSU MOVE (L9_) 1.0 i",
+    "engineCodes": "EJ-DE",
+    "kw": "41",
+    "hp": "55",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_4366",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Hard Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bm4fzvgtvg40aq3zxoft.png"
+        }
+      }
+    },
+    "model": "2.0 4x4 (F70, F75, F80, F85)",
+    "from": "1985/02",
+    "to": "1993/04",
+    "name": "DAIHATSU ROCKY Hard Top (F7, F8) 2.0 4x4 (F70, F75, F80, F85)",
+    "engineCodes": "3Y",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4375",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Hard Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bm4fzvgtvg40aq3zxoft.png"
+        }
+      }
+    },
+    "model": "2.8 D (F70, F75, F80, F85)",
+    "from": "1985/02",
+    "to": "1998/12",
+    "name": "DAIHATSU ROCKY Hard Top (F7, F8) 2.8 D (F70, F75, F80, F85)",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5731",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Hard Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bm4fzvgtvg40aq3zxoft.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1993/05",
+    "to": "1998/12",
+    "name": "DAIHATSU ROCKY Hard Top (F7, F8) 2.8 TD",
+    "engineCodes": "DL 52, DLT-C",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4372",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Hard Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bm4fzvgtvg40aq3zxoft.png"
+        }
+      }
+    },
+    "model": "2.8 TD (F70, F75, F80, F85)",
+    "from": "1987/12",
+    "to": "1993/04",
+    "name": "DAIHATSU ROCKY Hard Top (F7, F8) 2.8 TD (F70, F75, F80, F85)",
+    "engineCodes": "DL 51",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4377",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Hard Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bm4fzvgtvg40aq3zxoft.png"
+        }
+      }
+    },
+    "model": "2.8 TD (F70, F75, F80, F85)",
+    "from": "1991/09",
+    "to": "1998/12",
+    "name": "DAIHATSU ROCKY Hard Top (F7, F8) 2.8 TD (F70, F75, F80, F85)",
+    "engineCodes": "DL 52, DLT",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4365",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Soft Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yadffkm1bnikjysrkvli.png"
+        }
+      }
+    },
+    "model": "2.0 (F70, F75, F80, F85)",
+    "from": "1985/02",
+    "to": "1993/04",
+    "name": "DAIHATSU ROCKY Soft Top (F7, F8) 2.0 (F70, F75, F80, F85)",
+    "engineCodes": "3Y",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4374",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Soft Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yadffkm1bnikjysrkvli.png"
+        }
+      }
+    },
+    "model": "2.8 D (F70, F75, F80, F85)",
+    "from": "1985/02",
+    "to": "1998/12",
+    "name": "DAIHATSU ROCKY Soft Top (F7, F8) 2.8 D (F70, F75, F80, F85)",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4369",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Soft Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yadffkm1bnikjysrkvli.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1987/12",
+    "to": "1993/04",
+    "name": "DAIHATSU ROCKY Soft Top (F7, F8) 2.8 TD",
+    "engineCodes": "DL 51",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4376",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "ROCKY",
+    "series": {
+      "title": "ROCKY Soft Top (F7, F8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yadffkm1bnikjysrkvli.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1991/09",
+    "to": "1998/12",
+    "name": "DAIHATSU ROCKY Soft Top (F7, F8) 2.8 TD",
+    "engineCodes": "DL 52",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_26478",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "RUGGER",
+    "series": {
+      "title": "RUGGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 4x4",
+    "from": "1984/04",
+    "to": "1988/10",
+    "name": "DAIHATSU RUGGER 2.0 4x4",
+    "engineCodes": "3Y",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_26479",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "RUGGER",
+    "series": {
+      "title": "RUGGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.8 D 4x4",
+    "from": "1984/04",
+    "to": "1993/04",
+    "name": "DAIHATSU RUGGER 2.8 D 4x4",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_26485",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "RUGGER",
+    "series": {
+      "title": "RUGGER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gziedzrupwlyvjsfkgwi.png"
+        }
+      }
+    },
+    "model": "2.8 TDiC 4x4",
+    "from": "1993/05",
+    "to": "1996/06",
+    "name": "DAIHATSU RUGGER 2.8 TDiC 4x4",
+    "engineCodes": "DLT",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14412",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.0 i 4WD (M110)",
+    "from": "1999/04",
+    "to": "2000/09",
+    "name": "DAIHATSU SIRION (M1) 1.0 i 4WD (M110)",
+    "engineCodes": "EJ-DE",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15538",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.0 i 4WD (M110)",
+    "from": "2000/09",
+    "to": "2005/01",
+    "name": "DAIHATSU SIRION (M1) 1.0 i 4WD (M110)",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9343",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.0 i (M100)",
+    "from": "1998/04",
+    "to": "2000/09",
+    "name": "DAIHATSU SIRION (M1) 1.0 i (M100)",
+    "engineCodes": "EJ-DE",
+    "kw": "41",
+    "hp": "56",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15537",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.0 i (M100)",
+    "from": "2000/09",
+    "to": "2005/01",
+    "name": "DAIHATSU SIRION (M1) 1.0 i (M100)",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22576",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.0 (M100)",
+    "from": "1998/04",
+    "to": "2000/10",
+    "name": "DAIHATSU SIRION (M1) 1.0 (M100)",
+    "engineCodes": "EJ-DE",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15362",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.3 Sport 4WD",
+    "from": "2000/08",
+    "to": "2005/03",
+    "name": "DAIHATSU SIRION (M1) 1.3 Sport 4WD",
+    "engineCodes": "K3-VE2",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15361",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tojbkrfojtuym7fa1woy.png"
+        }
+      }
+    },
+    "model": "1.3 Sport (M101)",
+    "from": "2000/08",
+    "to": "2005/01",
+    "name": "DAIHATSU SIRION (M1) 1.3 Sport (M101)",
+    "engineCodes": "K3-VE2",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_22609",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.0 DVVT 4WD",
+    "from": "2005/04",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.0 DVVT 4WD",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_133111",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.0 LPG",
+    "from": "2005/01",
+    "to": "2013/06",
+    "name": "DAIHATSU SIRION (M3_) 1.0 LPG",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18482",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.0 (M300)",
+    "from": "2005/01",
+    "to": "2013/06",
+    "name": "DAIHATSU SIRION (M3_) 1.0 (M300)",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "70",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20634",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.3 4WD",
+    "from": "2005/04",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.3 4WD",
+    "engineCodes": "K3-VE",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26619",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.3 4WD",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.3 4WD",
+    "engineCodes": "K3-VE",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18483",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.3 (M301)",
+    "from": "2005/01",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.3 (M301)",
+    "engineCodes": "K3-VE",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26618",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.3 (M301)",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.3 (M301)",
+    "engineCodes": "K3-VE",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26620",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SIRION",
+    "series": {
+      "title": "SIRION (M3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gizqouam4ruvcyxeqtzn.png"
+        }
+      }
+    },
+    "model": "1.5 (M303)",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "DAIHATSU SIRION (M3_) 1.5 (M303)",
+    "engineCodes": "3SZ-VE",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14122",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SPARCAR",
+    "series": {
+      "title": "SPARCAR Bus (S7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/onreemjala2t8uwvie6w.png"
+        }
+      }
+    },
+    "model": "0.8 (S70)",
+    "from": "1983/09",
+    "to": "1986/05",
+    "name": "DAIHATSU SPARCAR Bus (S7_) 0.8 (S70)",
+    "engineCodes": "CD",
+    "kw": "29",
+    "hp": "39",
+    "ccm": "843",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_14123",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SPARCAR",
+    "series": {
+      "title": "SPARCAR Bus (S7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/onreemjala2t8uwvie6w.png"
+        }
+      }
+    },
+    "model": "1.0 (S75)",
+    "from": "1983/09",
+    "to": "1986/05",
+    "name": "DAIHATSU SPARCAR Bus (S7_) 1.0 (S75)",
+    "engineCodes": "CB",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_14124",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SPARCAR",
+    "series": {
+      "title": "SPARCAR Van (S7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qnszxnkvb0qkd7zfevge.png"
+        }
+      }
+    },
+    "model": "0.8 (S70)",
+    "from": "1983/09",
+    "to": "1986/05",
+    "name": "DAIHATSU SPARCAR Van (S7_) 0.8 (S70)",
+    "engineCodes": "CD",
+    "kw": "29",
+    "hp": "39",
+    "ccm": "843",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_14125",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "SPARCAR",
+    "series": {
+      "title": "SPARCAR Van (S7_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qnszxnkvb0qkd7zfevge.png"
+        }
+      }
+    },
+    "model": "1.0 (S75)",
+    "from": "1983/09",
+    "to": "1986/05",
+    "name": "DAIHATSU SPARCAR Van (S7_) 1.0 (S75)",
+    "engineCodes": "CB",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_120371",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TAFT",
+    "series": {
+      "title": "TAFT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdlyk5l7dkaipi4wndoj.png"
+        }
+      }
+    },
+    "model": "1.6 4x4",
+    "from": "1976/09",
+    "to": "1985/02",
+    "name": "DAIHATSU TAFT 1.6 4x4",
+    "engineCodes": "n/a",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1587",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14074",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TAFT",
+    "series": {
+      "title": "TAFT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdlyk5l7dkaipi4wndoj.png"
+        }
+      }
+    },
+    "model": "2.5 D 4x4 (F50, F55)",
+    "from": "1978/08",
+    "to": "1982/08",
+    "name": "DAIHATSU TAFT 2.5 D 4x4 (F50, F55)",
+    "engineCodes": "DG",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2530",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14075",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TAFT",
+    "series": {
+      "title": "TAFT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gdlyk5l7dkaipi4wndoj.png"
+        }
+      }
+    },
+    "model": "2.8 D 4x4 (F60, F65)",
+    "from": "1982/08",
+    "to": "1985/02",
+    "name": "DAIHATSU TAFT 2.8 D 4x4 (F60, F65)",
+    "engineCodes": "DL",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_121750",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bq47njjnsqamp5eaucvk.png"
+        }
+      }
+    },
+    "model": "1.3 4WD",
+    "from": "1997/05",
+    "to": "1999/12",
+    "name": "DAIHATSU TERIOS (J1_) 1.3 4WD",
+    "engineCodes": "HC-EJ",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1296",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_8786",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bq47njjnsqamp5eaucvk.png"
+        }
+      }
+    },
+    "model": "1.3 4WD (J100)",
+    "from": "1997/10",
+    "to": "2000/10",
+    "name": "DAIHATSU TERIOS (J1_) 1.3 4WD (J100)",
+    "engineCodes": "HC-EJ",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1296",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_15551",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bq47njjnsqamp5eaucvk.png"
+        }
+      }
+    },
+    "model": "1.3 4WD (J102)",
+    "from": "2000/10",
+    "to": "2005/10",
+    "name": "DAIHATSU TERIOS (J1_) 1.3 4WD (J102)",
+    "engineCodes": "K3-VE",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16278",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bq47njjnsqamp5eaucvk.png"
+        }
+      }
+    },
+    "model": "1.3 (J122)",
+    "from": "2000/07",
+    "to": "2006/10",
+    "name": "DAIHATSU TERIOS (J1_) 1.3 (J122)",
+    "engineCodes": "K3-VE",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_20582",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bq47njjnsqamp5eaucvk.png"
+        }
+      }
+    },
+    "model": "1.3 VVT-i Turbo 4WD",
+    "from": "2002/10",
+    "to": "2005/10",
+    "name": "DAIHATSU TERIOS (J1_) 1.3 VVT-i Turbo 4WD",
+    "engineCodes": "K3-VET",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23818",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.3 VVT-i 4x4",
+    "from": "2005/11",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.3 VVT-i 4x4",
+    "engineCodes": "K3-VE",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133114",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.3 VVT-i LPG 4x4",
+    "from": "2009/01",
+    "to": "2009/12",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.3 VVT-i LPG 4x4",
+    "engineCodes": "K3-VE",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_19605",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 4x4",
+    "from": "2006/05",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 4x4",
+    "engineCodes": "3SZ-VE",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_133115",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 LPG 4x4",
+    "from": "2009/06",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 LPG 4x4",
+    "engineCodes": "3SZ-VE",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_28040",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 VVT-i 4x4",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 VVT-i 4x4",
+    "engineCodes": "3SZ-VE",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_109655",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 VVT-i (F700)",
+    "from": "2006/12",
+    "to": "2010/10",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 VVT-i (F700)",
+    "engineCodes": "3SZ-VE",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_116155",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 VVT-i RWD",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 VVT-i RWD",
+    "engineCodes": "3SZ-VE",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_21760",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TERIOS",
+    "series": {
+      "title": "TERIOS (J2_, F7__)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qgwiv05yrqhxwdug6xck.png"
+        }
+      }
+    },
+    "model": "1.5 VVT-i RWD",
+    "from": "2005/11",
+    "to": "n/a",
+    "name": "DAIHATSU TERIOS (J2_, F7__) 1.5 VVT-i RWD",
+    "engineCodes": "3SZ-VE",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1495",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_22471",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "TREVIS",
+    "series": {
+      "title": "TREVIS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cuw1e0arveqgjlhaamay.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "DAIHATSU TREVIS 1.0",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4359",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "WILDCAT/ROCKY",
+    "series": {
+      "title": "WILDCAT/ROCKY (F70)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tb07ppf08ogfycuhgzd8.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1985/02",
+    "to": "1987/03",
+    "name": "DAIHATSU WILDCAT/ROCKY (F70) 2.8 D",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4362",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "WILDCAT/ROCKY",
+    "series": {
+      "title": "WILDCAT/ROCKY (F70)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tb07ppf08ogfycuhgzd8.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1985/09",
+    "to": "1987/04",
+    "name": "DAIHATSU WILDCAT/ROCKY (F70) 2.8 TD",
+    "engineCodes": "DL 50",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4360",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "WILDCAT/ROCKY",
+    "series": {
+      "title": "WILDCAT/ROCKY (F75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nzxnkdcajj0yhotflec0.png"
+        }
+      }
+    },
+    "model": "2.8 D",
+    "from": "1985/02",
+    "to": "1987/03",
+    "name": "DAIHATSU WILDCAT/ROCKY (F75) 2.8 D",
+    "engineCodes": "DL",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4361",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "WILDCAT/ROCKY",
+    "series": {
+      "title": "WILDCAT/ROCKY (F75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nzxnkdcajj0yhotflec0.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1985/09",
+    "to": "1987/04",
+    "name": "DAIHATSU WILDCAT/ROCKY (F75) 2.8 TD",
+    "engineCodes": "DL 50",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "2765",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16823",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "YRV",
+    "series": {
+      "title": "YRV (M2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awjxadnsxsz7vuhk4esq.png"
+        }
+      }
+    },
+    "model": "1.0 (M200)",
+    "from": "2001/02",
+    "to": "n/a",
+    "name": "DAIHATSU YRV (M2) 1.0 (M200)",
+    "engineCodes": "EJ-VE",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "989",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_15953",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "YRV",
+    "series": {
+      "title": "YRV (M2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awjxadnsxsz7vuhk4esq.png"
+        }
+      }
+    },
+    "model": "1.3 4WD (M211)",
+    "from": "2001/02",
+    "to": "n/a",
+    "name": "DAIHATSU YRV (M2) 1.3 4WD (M211)",
+    "engineCodes": "K3-VE",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_16926",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "YRV",
+    "series": {
+      "title": "YRV (M2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awjxadnsxsz7vuhk4esq.png"
+        }
+      }
+    },
+    "model": "1.3 GTti (M201)",
+    "from": "2002/07",
+    "to": "n/a",
+    "name": "DAIHATSU YRV (M2) 1.3 GTti (M201)",
+    "engineCodes": "K3-VET",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_15614",
+    "manufacturer": {
+      "title": "DAIHATSU"
+    },
+    "family": "YRV",
+    "series": {
+      "title": "YRV (M2)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/awjxadnsxsz7vuhk4esq.png"
+        }
+      }
+    },
+    "model": "1.3 (M201)",
+    "from": "2001/02",
+    "to": "n/a",
+    "name": "DAIHATSU YRV (M2) 1.3 (M201)",
+    "engineCodes": "K3-VE",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  }
+]

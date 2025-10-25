@@ -1,0 +1,3026 @@
+[
+  {
+    "code": "CAR_1627",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "CYGNET",
+    "series": {
+      "title": "CYGNET",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oyzpc2w0s5kztjxd7ari.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2011/04",
+    "to": "2013/10",
+    "name": "ASTON MARTIN CYGNET 1.3",
+    "engineCodes": "1NR-FE",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1329",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_129341",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB11",
+    "series": {
+      "title": "DB11 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnvzngnjfs8f5wwjuigu.png"
+        }
+      }
+    },
+    "model": "4.0 V8",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "ASTON MARTIN DB11 Vantage 4.0 V8",
+    "engineCodes": "178980, M 177.950, M 177.980",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_134226",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB11",
+    "series": {
+      "title": "DB11 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnvzngnjfs8f5wwjuigu.png"
+        }
+      }
+    },
+    "model": "5.2 AMR",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "ASTON MARTIN DB11 Vantage 5.2 AMR",
+    "engineCodes": "AE31",
+    "kw": "470",
+    "hp": "639",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_119186",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB11",
+    "series": {
+      "title": "DB11 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnvzngnjfs8f5wwjuigu.png"
+        }
+      }
+    },
+    "model": "5.2 V12",
+    "from": "2016/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN DB11 Vantage 5.2 V12",
+    "engineCodes": "AE31",
+    "kw": "447",
+    "hp": "608",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129343",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB11",
+    "series": {
+      "title": "DB11 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wg8pxj9qfukp4zthxano.png"
+        }
+      }
+    },
+    "model": "4.0 V8",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "ASTON MARTIN DB11 Volante 4.0 V8",
+    "engineCodes": "178980, M 177.950, M 177.980",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8179",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB6",
+    "series": {
+      "title": "DB6 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1964/10",
+    "to": "1970/12",
+    "name": "ASTON MARTIN DB6 Vantage 4.0",
+    "engineCodes": "AJ6",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3995",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8180",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB6",
+    "series": {
+      "title": "DB6 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1964/10",
+    "to": "1970/12",
+    "name": "ASTON MARTIN DB6 Vantage 4.0",
+    "engineCodes": "AJ6",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "3995",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8181",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB6",
+    "series": {
+      "title": "DB6 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1964/10",
+    "to": "1970/12",
+    "name": "ASTON MARTIN DB6 Volante 4.0",
+    "engineCodes": "AJ6",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3995",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8201",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6wll7uvfvouf7ax4kzm.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1994/05",
+    "to": "1999/06",
+    "name": "ASTON MARTIN DB7 Vantage 3.2",
+    "engineCodes": "AJ6HT",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_12199",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6wll7uvfvouf7ax4kzm.png"
+        }
+      }
+    },
+    "model": "5.9",
+    "from": "1999/03",
+    "to": "2003/10",
+    "name": "ASTON MARTIN DB7 Vantage 5.9",
+    "engineCodes": "AM2",
+    "kw": "309",
+    "hp": "420",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_28751",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6wll7uvfvouf7ax4kzm.png"
+        }
+      }
+    },
+    "model": "5.9",
+    "from": "2002/10",
+    "to": "2003/10",
+    "name": "ASTON MARTIN DB7 Vantage 5.9",
+    "engineCodes": "AM2",
+    "kw": "320",
+    "hp": "435",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_27835",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dunpzyhmdgcuizicianj.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1995/11",
+    "to": "1999/06",
+    "name": "ASTON MARTIN DB7 Volante 3.2",
+    "engineCodes": "AJ6HT",
+    "kw": "233",
+    "hp": "317",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8202",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dunpzyhmdgcuizicianj.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1996/01",
+    "to": "2003/10",
+    "name": "ASTON MARTIN DB7 Volante 3.2",
+    "engineCodes": "AJ6HT",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "3239",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_20528",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dunpzyhmdgcuizicianj.png"
+        }
+      }
+    },
+    "model": "5.9",
+    "from": "1999/07",
+    "to": "2003/10",
+    "name": "ASTON MARTIN DB7 Volante 5.9",
+    "engineCodes": "AM2",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12200",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB7",
+    "series": {
+      "title": "DB7 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dunpzyhmdgcuizicianj.png"
+        }
+      }
+    },
+    "model": "5.9",
+    "from": "1999/07",
+    "to": "2003/10",
+    "name": "ASTON MARTIN DB7 Volante 5.9",
+    "engineCodes": "AM2",
+    "kw": "309",
+    "hp": "420",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17825",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulydv1l4kjdpztjwozbt.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2004/01",
+    "to": "2016/10",
+    "name": "ASTON MARTIN DB9 Vantage 6.0 V12",
+    "engineCodes": "AM3",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_800914",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulydv1l4kjdpztjwozbt.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2004/04",
+    "to": "2008/04",
+    "name": "ASTON MARTIN DB9 Vantage 6.0 V12",
+    "engineCodes": "AM04, AM3",
+    "kw": "336",
+    "hp": "457",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34741",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulydv1l4kjdpztjwozbt.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2008/01",
+    "to": "2012/07",
+    "name": "ASTON MARTIN DB9 Vantage 6.0 V12",
+    "engineCodes": "AM3",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_57111",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulydv1l4kjdpztjwozbt.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2012/07",
+    "to": "2016/10",
+    "name": "ASTON MARTIN DB9 Vantage 6.0 V12",
+    "engineCodes": "AM11",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_119776",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ulydv1l4kjdpztjwozbt.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2015/04",
+    "to": "2016/10",
+    "name": "ASTON MARTIN DB9 Vantage 6.0 V12",
+    "engineCodes": "AM11",
+    "kw": "403",
+    "hp": "548",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17826",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lejbjgkxfpmaluo5rzpg.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2004/04",
+    "to": "2012/07",
+    "name": "ASTON MARTIN DB9 Volante 6.0 V12",
+    "engineCodes": "AM3",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800913",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lejbjgkxfpmaluo5rzpg.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2004/04",
+    "to": "2008/04",
+    "name": "ASTON MARTIN DB9 Volante 6.0 V12",
+    "engineCodes": "AM04, AM3",
+    "kw": "336",
+    "hp": "457",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34743",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lejbjgkxfpmaluo5rzpg.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2005/09",
+    "to": "2012/07",
+    "name": "ASTON MARTIN DB9 Volante 6.0 V12",
+    "engineCodes": "AM3",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_57112",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DB9",
+    "series": {
+      "title": "DB9 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lejbjgkxfpmaluo5rzpg.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2012/07",
+    "to": "2016/10",
+    "name": "ASTON MARTIN DB9 Volante 6.0 V12",
+    "engineCodes": "AM11",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_153380",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljm3abux8lc2irjjiojx.png"
+        }
+      }
+    },
+    "model": "5.2 770 Ultimate",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Coupe 5.2 770 Ultimate",
+    "engineCodes": "AE31",
+    "kw": "566",
+    "hp": "770",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_134437",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljm3abux8lc2irjjiojx.png"
+        }
+      }
+    },
+    "model": "5.2 Superleggera (R1A30)",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Coupe 5.2 Superleggera (R1A30)",
+    "engineCodes": "AE31, AM52",
+    "kw": "533",
+    "hp": "725",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8182",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "1966/01",
+    "to": "1972/12",
+    "name": "ASTON MARTIN DBS Vantage 4.0",
+    "engineCodes": "AJ6",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "3995",
+    "liters": "4.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_123876",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1968/10",
+    "to": "1972/08",
+    "name": "ASTON MARTIN DBS Vantage 5.3",
+    "engineCodes": "40HA3",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34756",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pzu2ikg7zu388mjmhtvu.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2007/09",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Vantage 6.0 V12",
+    "engineCodes": "AM4R9",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34766",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zx3rqvcto9zk0p2ryqpc.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2007/09",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Volante 6.0 V12",
+    "engineCodes": "AM4R9",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_153381",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzg71y9rip4td5w1bphv.png"
+        }
+      }
+    },
+    "model": "5.2 770 Ultimate",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Volante 5.2 770 Ultimate",
+    "engineCodes": "AE31",
+    "kw": "566",
+    "hp": "770",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_136396",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBS",
+    "series": {
+      "title": "DBS Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qzg71y9rip4td5w1bphv.png"
+        }
+      }
+    },
+    "model": "Superleggera",
+    "from": "2019/04",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBS Volante Superleggera",
+    "engineCodes": "AE31",
+    "kw": "533",
+    "hp": "725",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_139672",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBX",
+    "series": {
+      "title": "DBX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sjeadf6gwpk5kkz9ajk3.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBX 4.0",
+    "engineCodes": "M 177.950, M 177.980",
+    "kw": "405",
+    "hp": "551",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147148",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "DBX",
+    "series": {
+      "title": "DBX",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sjeadf6gwpk5kkz9ajk3.png"
+        }
+      }
+    },
+    "model": "4.0 All-wheel Drive",
+    "from": "2022/03",
+    "to": "n/a",
+    "name": "ASTON MARTIN DBX 4.0 All-wheel Drive",
+    "engineCodes": "M 177.950, M 177.980",
+    "kw": "520",
+    "hp": "707",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_21445",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "LAGONDA",
+    "series": {
+      "title": "LAGONDA I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehkiiuqpxipyojoaq1wh.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1988/01",
+    "to": "1995/08",
+    "name": "ASTON MARTIN LAGONDA I 5.3",
+    "engineCodes": "40HCA, 40HES",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8183",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "LAGONDA",
+    "series": {
+      "title": "LAGONDA I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehkiiuqpxipyojoaq1wh.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1976/01",
+    "to": "1997/12",
+    "name": "ASTON MARTIN LAGONDA I 5.3",
+    "engineCodes": "40HCA, 40HEL",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21446",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "LAGONDA",
+    "series": {
+      "title": "LAGONDA I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ehkiiuqpxipyojoaq1wh.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1985/11",
+    "to": "1987/12",
+    "name": "ASTON MARTIN LAGONDA I 5.3",
+    "engineCodes": "40HE",
+    "kw": "262",
+    "hp": "356",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8184",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "LAGONDA",
+    "series": {
+      "title": "LAGONDA I Shooting Brake",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zslt5ij5wxpgventvipv.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1976/01",
+    "to": "1997/12",
+    "name": "ASTON MARTIN LAGONDA I Shooting Brake 5.3",
+    "engineCodes": "40HCA, 40HES",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_125881",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "LAGONDA",
+    "series": {
+      "title": "LAGONDA I Shooting Brake",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zslt5ij5wxpgventvipv.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1985/11",
+    "to": "1987/12",
+    "name": "ASTON MARTIN LAGONDA I Shooting Brake 5.3",
+    "engineCodes": "40HE",
+    "kw": "262",
+    "hp": "356",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9348",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "ONE-77",
+    "series": {
+      "title": "ONE-77",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kmfmlvalj3ojwp5hdt1d.png"
+        }
+      }
+    },
+    "model": "7.3",
+    "from": "2010/06",
+    "to": "2012/06",
+    "name": "ASTON MARTIN ONE-77 7.3",
+    "engineCodes": "AM21",
+    "kw": "559",
+    "hp": "760",
+    "ccm": "7312",
+    "liters": "7.3",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_33022",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "RAPIDE",
+    "series": {
+      "title": "RAPIDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d3xso6jegvqaxserlzpz.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2010/03",
+    "to": "2013/09",
+    "name": "ASTON MARTIN RAPIDE 6.0",
+    "engineCodes": "AM16, AM4R9",
+    "kw": "350",
+    "hp": "476",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_134438",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "RAPIDE",
+    "series": {
+      "title": "RAPIDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d3xso6jegvqaxserlzpz.png"
+        }
+      }
+    },
+    "model": "6.0 AMR",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "ASTON MARTIN RAPIDE 6.0 AMR",
+    "engineCodes": "AM29",
+    "kw": "444",
+    "hp": "604",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_58925",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "RAPIDE",
+    "series": {
+      "title": "RAPIDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d3xso6jegvqaxserlzpz.png"
+        }
+      }
+    },
+    "model": "6.0 S",
+    "from": "2013/02",
+    "to": "2014/02",
+    "name": "ASTON MARTIN RAPIDE 6.0 S",
+    "engineCodes": "AM11, AM29",
+    "kw": "410",
+    "hp": "558",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125126",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "RAPIDE",
+    "series": {
+      "title": "RAPIDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d3xso6jegvqaxserlzpz.png"
+        }
+      }
+    },
+    "model": "6.0 S",
+    "from": "2014/08",
+    "to": "n/a",
+    "name": "ASTON MARTIN RAPIDE 6.0 S",
+    "engineCodes": "AM29",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_155243",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "RAPIDE",
+    "series": {
+      "title": "RAPIDE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/d3xso6jegvqaxserlzpz.png"
+        }
+      }
+    },
+    "model": "6.0 S",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN RAPIDE 6.0 S",
+    "engineCodes": "AM29",
+    "kw": "421",
+    "hp": "572",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_8185",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "TICKFORD",
+    "series": {
+      "title": "TICKFORD CAPRI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.8 T",
+    "from": "1982/01",
+    "to": "1985/12",
+    "name": "ASTON MARTIN TICKFORD CAPRI 2.8 T",
+    "engineCodes": "n/a",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2800",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_147008",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V12",
+    "series": {
+      "title": "V12 Speedster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wco8wg4vz0fwn1xnluyc.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "ASTON MARTIN V12 Speedster 5.2",
+    "engineCodes": "AE31",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8186",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnji38h0oceeqhtgovvg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1969/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN V8 Vantage 5.3",
+    "engineCodes": "40HCA",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8187",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnji38h0oceeqhtgovvg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1969/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN V8 Vantage 5.3",
+    "engineCodes": "40HE",
+    "kw": "376",
+    "hp": "511",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_20524",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnji38h0oceeqhtgovvg.png"
+        }
+      }
+    },
+    "model": "5.3 2+2 Sports",
+    "from": "1985/10",
+    "to": "1987/12",
+    "name": "ASTON MARTIN V8 Vantage 5.3 2+2 Sports",
+    "engineCodes": "40HCA",
+    "kw": "258",
+    "hp": "351",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_22633",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tnji38h0oceeqhtgovvg.png"
+        }
+      }
+    },
+    "model": "5.3 S+S",
+    "from": "1988/01",
+    "to": "1993/02",
+    "name": "ASTON MARTIN V8 Vantage 5.3 S+S",
+    "engineCodes": "40HES",
+    "kw": "260",
+    "hp": "354",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8188",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1978/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN V8 Volante 5.3",
+    "engineCodes": "40HCA",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8189",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1978/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN V8 Volante 5.3",
+    "engineCodes": "40HCD",
+    "kw": "276",
+    "hp": "375",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108196",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "V8",
+    "series": {
+      "title": "V8 Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "5.3 V8",
+    "from": "1980/01",
+    "to": "1986/01",
+    "name": "ASTON MARTIN V8 Volante 5.3 V8",
+    "engineCodes": "40HCA",
+    "kw": "235",
+    "hp": "320",
+    "ccm": "5340",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_158642",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VALHALLA",
+    "series": {
+      "title": "VALHALLA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nrfk3egow3fnwuyxpiw2.png"
+        }
+      }
+    },
+    "model": "4.0 PHEV",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "ASTON MARTIN VALHALLA 4.0 PHEV",
+    "engineCodes": "178980",
+    "kw": "744",
+    "hp": "1012",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_159397",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VALIANT",
+    "series": {
+      "title": "VALIANT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yz2gtaaobkrnawmyxggc.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "ASTON MARTIN VALIANT 5.2",
+    "engineCodes": "n/a",
+    "kw": "548",
+    "hp": "745",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_158351",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VALKYRIE",
+    "series": {
+      "title": "VALKYRIE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lq0vvfao1ae2deljc1zc.png"
+        }
+      }
+    },
+    "model": "6.5",
+    "from": "2021/05",
+    "to": "n/a",
+    "name": "ASTON MARTIN VALKYRIE 6.5",
+    "engineCodes": "n/a",
+    "kw": "865",
+    "hp": "1176",
+    "ccm": "6499",
+    "liters": "6.5",
+    "cylinders": "12",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_158323",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VALOUR",
+    "series": {
+      "title": "VALOUR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hgvvqrvqg9sct99rnp6i.png"
+        }
+      }
+    },
+    "model": "5.2",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "ASTON MARTIN VALOUR 5.2",
+    "engineCodes": "n/a",
+    "kw": "526",
+    "hp": "715",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_20827",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pqzbmhqxafkzyhsdndye.png"
+        }
+      }
+    },
+    "model": "6.0 S",
+    "from": "2004/11",
+    "to": "2007/08",
+    "name": "ASTON MARTIN VANQUISH Vantage 6.0 S",
+    "engineCodes": "AM06, AM4R9",
+    "kw": "388",
+    "hp": "528",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16061",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pqzbmhqxafkzyhsdndye.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2001/05",
+    "to": "2007/08",
+    "name": "ASTON MARTIN VANQUISH Vantage 6.0 V12",
+    "engineCodes": "AM 702",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_56732",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dxqskwzlkzrd785qoiiy.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2012/10",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Vantage 6.0",
+    "engineCodes": "AM11",
+    "kw": "421",
+    "hp": "573",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_108025",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dxqskwzlkzrd785qoiiy.png"
+        }
+      }
+    },
+    "model": "6.0 (AM310)",
+    "from": "2014/05",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Vantage 6.0 (AM310)",
+    "engineCodes": "AM29",
+    "kw": "424",
+    "hp": "577",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_130364",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dxqskwzlkzrd785qoiiy.png"
+        }
+      }
+    },
+    "model": "S 5.9",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Vantage S 5.9",
+    "engineCodes": "AM27, AM29",
+    "kw": "433",
+    "hp": "589",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128126",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dxqskwzlkzrd785qoiiy.png"
+        }
+      }
+    },
+    "model": "S 6.0",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Vantage S 6.0",
+    "engineCodes": "AM29",
+    "kw": "444",
+    "hp": "604",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_30565",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c2sk0lkjp1zkxkrmgnep.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Volante 6.0",
+    "engineCodes": "AM11",
+    "kw": "421",
+    "hp": "573",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_108148",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c2sk0lkjp1zkxkrmgnep.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2014/09",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Volante 6.0",
+    "engineCodes": "AM29",
+    "kw": "423",
+    "hp": "575",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_126963",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c2sk0lkjp1zkxkrmgnep.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2014/05",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Volante 6.0",
+    "engineCodes": "AM29",
+    "kw": "424",
+    "hp": "576",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_130365",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c2sk0lkjp1zkxkrmgnep.png"
+        }
+      }
+    },
+    "model": "S 5.9",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Volante S 5.9",
+    "engineCodes": "AM27, AM29",
+    "kw": "433",
+    "hp": "589",
+    "ccm": "5935",
+    "liters": "5.9",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_128127",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANQUISH",
+    "series": {
+      "title": "VANQUISH Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c2sk0lkjp1zkxkrmgnep.png"
+        }
+      }
+    },
+    "model": "S 6.0",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANQUISH Volante S 6.0",
+    "engineCodes": "AM29",
+    "kw": "444",
+    "hp": "604",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_151841",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ppdhdwcbhhnoduhfiox9.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Coupe V12",
+    "engineCodes": "AE31",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_155251",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ppdhdwcbhhnoduhfiox9.png"
+        }
+      }
+    },
+    "model": "V12 AMR",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Coupe V12 AMR",
+    "engineCodes": "n/a",
+    "kw": "444",
+    "hp": "603",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129344",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ppdhdwcbhhnoduhfiox9.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Coupe V8",
+    "engineCodes": "M 177.950, M 177.980",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_144783",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ppdhdwcbhhnoduhfiox9.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Coupe V8",
+    "engineCodes": "M 177.950",
+    "kw": "393",
+    "hp": "534",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_158122",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ppdhdwcbhhnoduhfiox9.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Coupe V8",
+    "engineCodes": "n/a",
+    "kw": "489",
+    "hp": "665",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_151842",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qie5cg9pzcwcknx80cty.png"
+        }
+      }
+    },
+    "model": "V12",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Roadster V12",
+    "engineCodes": "AE31",
+    "kw": "515",
+    "hp": "700",
+    "ccm": "5204",
+    "liters": "5.2",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_139788",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qie5cg9pzcwcknx80cty.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2020/02",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Roadster V8",
+    "engineCodes": "M 177.950, M 177.980",
+    "kw": "375",
+    "hp": "510",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_144784",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qie5cg9pzcwcknx80cty.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Roadster V8",
+    "engineCodes": "M 177.950",
+    "kw": "393",
+    "hp": "534",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_801413",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Roadster",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qie5cg9pzcwcknx80cty.png"
+        }
+      }
+    },
+    "model": "V8",
+    "from": "2025/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Roadster V8",
+    "engineCodes": "n/a",
+    "kw": "489",
+    "hp": "665",
+    "ccm": "3982",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_23160",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "2005/10",
+    "to": "2008/12",
+    "name": "ASTON MARTIN VANTAGE Vantage 4.3",
+    "engineCodes": "AM05, AM6U5",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "4280",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_121304",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "4.3 N400",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "ASTON MARTIN VANTAGE Vantage 4.3 N400",
+    "engineCodes": "AM05",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "4280",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_125883",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "4.7 GT8",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Vantage 4.7 GT8",
+    "engineCodes": "AM15",
+    "kw": "328",
+    "hp": "446",
+    "ccm": "4735",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34762",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "4.7 V8",
+    "from": "2008/10",
+    "to": "2018/07",
+    "name": "ASTON MARTIN VANTAGE Vantage 4.7 V8",
+    "engineCodes": "AM07, AM14",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "4735",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9344",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "4.7 V8S",
+    "from": "2011/06",
+    "to": "2018/07",
+    "name": "ASTON MARTIN VANTAGE Vantage 4.7 V8S",
+    "engineCodes": "AM15",
+    "kw": "321",
+    "hp": "437",
+    "ccm": "4735",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34759",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2009/09",
+    "to": "2013/12",
+    "name": "ASTON MARTIN VANTAGE Vantage 6.0 V12",
+    "engineCodes": "AM10",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_100249",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hcadd246mzwj0y3oplet.png"
+        }
+      }
+    },
+    "model": "6.0 V12S",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Vantage 6.0 V12S",
+    "engineCodes": "AM28",
+    "kw": "421",
+    "hp": "573",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_23161",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "2007/04",
+    "to": "2008/12",
+    "name": "ASTON MARTIN VANTAGE Volante 4.3",
+    "engineCodes": "AM05, AM6U5",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "4280",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_127111",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "4.3",
+    "from": "2008/01",
+    "to": "2010/12",
+    "name": "ASTON MARTIN VANTAGE Volante 4.3",
+    "engineCodes": "AM05",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "4280",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9346",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "4.7 S",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Volante 4.7 S",
+    "engineCodes": "AM15",
+    "kw": "321",
+    "hp": "437",
+    "ccm": "4735",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34763",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "4.7 V8",
+    "from": "2008/10",
+    "to": "2018/07",
+    "name": "ASTON MARTIN VANTAGE Volante 4.7 V8",
+    "engineCodes": "AM07, AM14",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "4735",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_51339",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Volante 6.0",
+    "engineCodes": "AM10",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_106902",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VANTAGE",
+    "series": {
+      "title": "VANTAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fazkv4jipiya7an2wxjk.png"
+        }
+      }
+    },
+    "model": "6.0 V12S",
+    "from": "2014/04",
+    "to": "n/a",
+    "name": "ASTON MARTIN VANTAGE Volante 6.0 V12S",
+    "engineCodes": "AM28",
+    "kw": "421",
+    "hp": "573",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8200",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Limited Edition Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v9tbq2ge65ewz9hyx8cr.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1995/01",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Limited Edition Vantage 5.3",
+    "engineCodes": "40HTE",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8195",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qmlqpbpjd4ixprskmkhj.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1994/01",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Saloon 5.3",
+    "engineCodes": "40HTE",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8196",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qmlqpbpjd4ixprskmkhj.png"
+        }
+      }
+    },
+    "model": "6.3",
+    "from": "1995/01",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Saloon 6.3",
+    "engineCodes": "63TK4",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "6347",
+    "liters": "6.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8194",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Shooting Brake",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vl92kk7hdmamxfzzh3lj.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1993/01",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Shooting Brake 5.3",
+    "engineCodes": "40HTE",
+    "kw": "246",
+    "hp": "335",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_8197",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Shooting Brake",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vl92kk7hdmamxfzzh3lj.png"
+        }
+      }
+    },
+    "model": "6.3",
+    "from": "1994/01",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Shooting Brake 6.3",
+    "engineCodes": "63TK4",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "6347",
+    "liters": "6.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_127112",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bj3bekpiy5inhnok4rsu.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1991/01",
+    "to": "1992/12",
+    "name": "ASTON MARTIN VIRAGE Vantage 5.3",
+    "engineCodes": "40HTE",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8192",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bj3bekpiy5inhnok4rsu.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1988/01",
+    "to": "1992/12",
+    "name": "ASTON MARTIN VIRAGE Vantage 5.3",
+    "engineCodes": "40HTA, 40HTE",
+    "kw": "246",
+    "hp": "336",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_22612",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bj3bekpiy5inhnok4rsu.png"
+        }
+      }
+    },
+    "model": "5.3 FH",
+    "from": "1987/04",
+    "to": "1989/04",
+    "name": "ASTON MARTIN VIRAGE Vantage 5.3 FH",
+    "engineCodes": "40HTA",
+    "kw": "250",
+    "hp": "340",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8199",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lpbv4ue0dtdeduofmb4i.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1992/10",
+    "to": "2000/12",
+    "name": "ASTON MARTIN VIRAGE Vantage 5.3",
+    "engineCodes": "40HG4, 40HTE",
+    "kw": "410",
+    "hp": "558",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9338",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhorpx4aezfreqaxhsoh.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2011/06",
+    "to": "2012/08",
+    "name": "ASTON MARTIN VIRAGE Vantage 6.0",
+    "engineCodes": "AM4R9",
+    "kw": "365",
+    "hp": "496",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_35281",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ez3aynlbmlpkrh1fonar.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1992/09",
+    "to": "1994/12",
+    "name": "ASTON MARTIN VIRAGE Volante 5.3",
+    "engineCodes": "n/a",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8193",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ez3aynlbmlpkrh1fonar.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1990/09",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Volante 5.3",
+    "engineCodes": "40HTE",
+    "kw": "246",
+    "hp": "336",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8198",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ez3aynlbmlpkrh1fonar.png"
+        }
+      }
+    },
+    "model": "6.3",
+    "from": "1990/09",
+    "to": "1995/12",
+    "name": "ASTON MARTIN VIRAGE Volante 6.3",
+    "engineCodes": "63TK4",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "6347",
+    "liters": "6.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9347",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "VIRAGE",
+    "series": {
+      "title": "VIRAGE Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfd53fuelemrzxwqlvir.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2011/06",
+    "to": "2012/08",
+    "name": "ASTON MARTIN VIRAGE Volante 6.0",
+    "engineCodes": "AM4R9",
+    "kw": "365",
+    "hp": "496",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_8190",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "ZAGATO",
+    "series": {
+      "title": "ZAGATO Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z1ralup1elrqatkpaagb.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1986/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN ZAGATO Vantage 5.3",
+    "engineCodes": "40HCD",
+    "kw": "322",
+    "hp": "438",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21550",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "ZAGATO",
+    "series": {
+      "title": "ZAGATO Vantage",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hir0mg25tn8zhrystvyg.png"
+        }
+      }
+    },
+    "model": "6.0 V12",
+    "from": "2012/05",
+    "to": "n/a",
+    "name": "ASTON MARTIN ZAGATO Vantage 6.0 V12",
+    "engineCodes": "AM4R9",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "5935",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8191",
+    "manufacturer": {
+      "title": "ASTON MARTIN"
+    },
+    "family": "ZAGATO",
+    "series": {
+      "title": "ZAGATO Volante",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p2ofbgloh2oktotng7u4.png"
+        }
+      }
+    },
+    "model": "5.3",
+    "from": "1986/01",
+    "to": "1989/12",
+    "name": "ASTON MARTIN ZAGATO Volante 5.3",
+    "engineCodes": "40HCA",
+    "kw": "228",
+    "hp": "309",
+    "ccm": "5341",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  }
+]

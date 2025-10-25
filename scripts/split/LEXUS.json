@@ -1,0 +1,5210 @@
+[
+  {
+    "code": "CAR_53026",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "CT",
+    "series": {
+      "title": "CT (ZWA10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j2rfxbh3wzwk996imun7.png"
+        }
+      }
+    },
+    "model": "200h (ZWA10_, ZWA10R)",
+    "from": "2011/09",
+    "to": "n/a",
+    "name": "LEXUS CT (ZWA10_) 200h (ZWA10_, ZWA10R)",
+    "engineCodes": "2ZR-FXE, 5ZR-FXE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1798",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10484",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_V4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ucml5yckkuetwczbl1am.png"
+        }
+      }
+    },
+    "model": "3.5 (GSV40_, GSV40)",
+    "from": "2006/05",
+    "to": "2012/06",
+    "name": "LEXUS ES (_V4_) 3.5 (GSV40_, GSV40)",
+    "engineCodes": "2GR-FE",
+    "kw": "204",
+    "hp": "277",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58737",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_V6_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykmohxqy1m1xmqzcwwbl.png"
+        }
+      }
+    },
+    "model": "250 (AVV60_, ASV60_)",
+    "from": "2012/06",
+    "to": "2018/06",
+    "name": "LEXUS ES (_V6_) 250 (AVV60_, ASV60_)",
+    "engineCodes": "2AR-FE",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58738",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_V6_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykmohxqy1m1xmqzcwwbl.png"
+        }
+      }
+    },
+    "model": "300h (ASV60_, AVV60_, AVV60R)",
+    "from": "2012/06",
+    "to": "2018/06",
+    "name": "LEXUS ES (_V6_) 300h (ASV60_, AVV60_, AVV60R)",
+    "engineCodes": "2AR-FXE",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_114373",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_V6_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykmohxqy1m1xmqzcwwbl.png"
+        }
+      }
+    },
+    "model": "350 (GSV60_)",
+    "from": "2012/06",
+    "to": "2018/06",
+    "name": "LEXUS ES (_V6_) 350 (GSV60_)",
+    "engineCodes": "2GR-FE",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58739",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_V6_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ykmohxqy1m1xmqzcwwbl.png"
+        }
+      }
+    },
+    "model": "350 (GSV60_, GSV60R)",
+    "from": "2012/06",
+    "to": "2018/06",
+    "name": "LEXUS ES (_V6_) 350 (GSV60_, GSV60R)",
+    "engineCodes": "2GR-FE",
+    "kw": "204",
+    "hp": "277",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_137980",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_Z10_, _A10_, _H10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gg6uey4s16ki0b2bd5tu.png"
+        }
+      }
+    },
+    "model": "200 (MXZA10)",
+    "from": "2019/07",
+    "to": "n/a",
+    "name": "LEXUS ES (_Z10_, _A10_, _H10_) 200 (MXZA10)",
+    "engineCodes": "M20A-FKS",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_140357",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_Z10_, _A10_, _H10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gg6uey4s16ki0b2bd5tu.png"
+        }
+      }
+    },
+    "model": "300h (AXZH10, AXZH11)",
+    "from": "2018/07",
+    "to": "n/a",
+    "name": "LEXUS ES (_Z10_, _A10_, _H10_) 300h (AXZH10, AXZH11)",
+    "engineCodes": "A25A-FXS, A25B-FXS",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134467",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (_Z10_, _A10_, _H10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gg6uey4s16ki0b2bd5tu.png"
+        }
+      }
+    },
+    "model": "350 (GSZ10)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS ES (_Z10_, _A10_, _H10_) 350 (GSZ10)",
+    "engineCodes": "2GR-FKS",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3456",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20725",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (MCV_, VZV_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oe0caukxonohau3ely2x.png"
+        }
+      }
+    },
+    "model": "3.0 (MCV30_, MCV20_, MCV20R)",
+    "from": "1996/10",
+    "to": "2001/07",
+    "name": "LEXUS ES (MCV_, VZV_) 3.0 (MCV30_, MCV20_, MCV20R)",
+    "engineCodes": "1MZ-FE",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28846",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (MCV_, VZV_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oe0caukxonohau3ely2x.png"
+        }
+      }
+    },
+    "model": "3.0 (MCV30_, MCV30R)",
+    "from": "2001/08",
+    "to": "2006/10",
+    "name": "LEXUS ES (MCV_, VZV_) 3.0 (MCV30_, MCV30R)",
+    "engineCodes": "1MZ-FE",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28845",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (MCV_, VZV_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oe0caukxonohau3ely2x.png"
+        }
+      }
+    },
+    "model": "3.3 (MCV31_)",
+    "from": "2003/06",
+    "to": "2006/10",
+    "name": "LEXUS ES (MCV_, VZV_) 3.3 (MCV31_)",
+    "engineCodes": "3MZ-FE",
+    "kw": "168",
+    "hp": "228",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700454",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (USA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jvaq9vp4r2nsq1hsqryc.png"
+        }
+      }
+    },
+    "model": "330 DOHC 24V 3MZ-FE ",
+    "from": "2003/09",
+    "to": "2006/09",
+    "name": "LEXUS ES (USA) 330 DOHC 24V 3MZ-FE ",
+    "engineCodes": "3MZ-FE",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700455",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (USA)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/stugl2obcq0scncley0w.png"
+        }
+      }
+    },
+    "model": "350 DOHC 24V 2GR-FE",
+    "from": "2006/09",
+    "to": "2014/09",
+    "name": "LEXUS ES (USA) 350 DOHC 24V 2GR-FE",
+    "engineCodes": "n/a",
+    "kw": "204",
+    "hp": "277",
+    "ccm": "3500",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700453",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (USA) ",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/foj8ukasvxd9geaj4oqi.png"
+        }
+      }
+    },
+    "model": "300 DOHC 24V 1MZ-FE",
+    "from": "1993/09",
+    "to": "2003/09",
+    "name": "LEXUS ES (USA)  300 DOHC 24V 1MZ-FE",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700452",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (USA) ",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/foj8ukasvxd9geaj4oqi.png"
+        }
+      }
+    },
+    "model": "300 DOHC 24V 3VZ-FE",
+    "from": "1991/09",
+    "to": "1993/09",
+    "name": "LEXUS ES (USA)  300 DOHC 24V 3VZ-FE",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_13109",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (VCV10_, VZV21_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bxlat6s4lfbvz3lgobfb.png"
+        }
+      }
+    },
+    "model": "250 (VZV21_, VZV21R)",
+    "from": "1989/12",
+    "to": "1991/12",
+    "name": "LEXUS ES (VCV10_, VZV21_) 250 (VZV21_, VZV21R)",
+    "engineCodes": "2VZ-FE",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2507",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700082",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (VCV10_, VZV21_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bxlat6s4lfbvz3lgobfb.png"
+        }
+      }
+    },
+    "model": "300 (MCV20)",
+    "from": "1996/08",
+    "to": "n/a",
+    "name": "LEXUS ES (VCV10_, VZV21_) 300 (MCV20)",
+    "engineCodes": "1MZ-FE",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_3855",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "ES",
+    "series": {
+      "title": "ES (VCV10_, VZV21_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bxlat6s4lfbvz3lgobfb.png"
+        }
+      }
+    },
+    "model": "300 (VCV10_, VCV10R)",
+    "from": "1991/09",
+    "to": "1997/12",
+    "name": "LEXUS ES (VCV10_, VZV21_) 300 (VCV10_, VCV10R)",
+    "engineCodes": "3VZ-FE",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "2959",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_118135",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "200t (ARL10_, ARL10R)",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 200t (ARL10_, ARL10R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21990",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "250 (GRL11_, GRL11R)",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 250 (GRL11_, GRL11R)",
+    "engineCodes": "4GR-FSE",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_130204",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "300 (ARL10_, ARL10R)",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 300 (ARL10_, ARL10R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_100021",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "300h (AWL10_, AWL10R)",
+    "from": "2013/10",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 300h (AWL10_, AWL10R)",
+    "engineCodes": "2AR-FSE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133045",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "350 AWD (GRL15)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 350 AWD (GRL15)",
+    "engineCodes": "2GR-FSE",
+    "kw": "233",
+    "hp": "317",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15962",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "350 AWD (GRL15_, GRL16_, GRL15R)",
+    "from": "2011/12",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 350 AWD (GRL15_, GRL16_, GRL15R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "234",
+    "hp": "318",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129523",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "350 (GRL10_)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 350 (GRL10_)",
+    "engineCodes": "2GR-FSE",
+    "kw": "233",
+    "hp": "317",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15961",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "350 (GRL10_, GWL10_, GRL10R, GRL12)",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) 350 (GRL10_, GWL10_, GRL10R, GRL12)",
+    "engineCodes": "2GR-FSE",
+    "kw": "234",
+    "hp": "318",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_56458",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "450h (GWL10_, GWL10, GWL10R)",
+    "from": "2012/03",
+    "to": "2018/09",
+    "name": "LEXUS GS (_L1_) 450h (GWL10_, GWL10, GWL10R)",
+    "engineCodes": "2GR-FXE",
+    "kw": "254",
+    "hp": "345",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15963",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "450h (GWL10_, GWL10R)",
+    "from": "2012/03",
+    "to": "2018/09",
+    "name": "LEXUS GS (_L1_) 450h (GWL10_, GWL10R)",
+    "engineCodes": "2GR-FXE",
+    "kw": "254",
+    "hp": "345",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117800",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouwqijrvjpm5hvkqu7l5.png"
+        }
+      }
+    },
+    "model": "F (URL10_, URL10R)",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "LEXUS GS (_L1_) F (URL10_, URL10R)",
+    "engineCodes": "2UR-GSE",
+    "kw": "351",
+    "hp": "477",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15588",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S16_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a7rgkcb0fgs0ztwwju6n.png"
+        }
+      }
+    },
+    "model": "300 (JZS160_, JZS160R)",
+    "from": "2000/10",
+    "to": "2004/12",
+    "name": "LEXUS GS (_S16_) 300 (JZS160_, JZS160R)",
+    "engineCodes": "2JZ-GE",
+    "kw": "161",
+    "hp": "219",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9563",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S16_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a7rgkcb0fgs0ztwwju6n.png"
+        }
+      }
+    },
+    "model": "300 (JZS160_, JZS160R)",
+    "from": "1997/08",
+    "to": "2000/10",
+    "name": "LEXUS GS (_S16_) 300 (JZS160_, JZS160R)",
+    "engineCodes": "2JZ-GE",
+    "kw": "163",
+    "hp": "222",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9569",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S16_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a7rgkcb0fgs0ztwwju6n.png"
+        }
+      }
+    },
+    "model": "400 (UZS160_, UZS160R)",
+    "from": "1997/12",
+    "to": "2000/11",
+    "name": "LEXUS GS (_S16_) 400 (UZS160_, UZS160R)",
+    "engineCodes": "1UZ-FE",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15577",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S16_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a7rgkcb0fgs0ztwwju6n.png"
+        }
+      }
+    },
+    "model": "430 (UZS161_, UZS161R)",
+    "from": "2000/11",
+    "to": "2004/12",
+    "name": "LEXUS GS (_S16_) 430 (UZS161_, UZS161R)",
+    "engineCodes": "3UZ-FE",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20917",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "300 (GRS190_)",
+    "from": "2005/04",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 300 (GRS190_)",
+    "engineCodes": "3GR-FE",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "2994",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18773",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "300 (GRS190_, GRS190R)",
+    "from": "2005/04",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 300 (GRS190_, GRS190R)",
+    "engineCodes": "3GR-FSE",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5785",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "350 AWD (GRS196_, GRS196R)",
+    "from": "2006/09",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 350 AWD (GRS196_, GRS196R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "226",
+    "hp": "307",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3111",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "350 AWD (GRS196_, GRS196R)",
+    "from": "2008/05",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 350 AWD (GRS196_, GRS196R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "232",
+    "hp": "316",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5784",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "350 (GRS191_, GRS191R)",
+    "from": "2005/08",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 350 (GRS191_, GRS191R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "226",
+    "hp": "307",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133030",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "350 (GRS196)",
+    "from": "2005/04",
+    "to": "2012/12",
+    "name": "LEXUS GS (_S19_) 350 (GRS196)",
+    "engineCodes": "2GR-FSE",
+    "kw": "223",
+    "hp": "303",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18774",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "430 (UZS190_, UZS190R)",
+    "from": "2005/04",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 430 (UZS190_, UZS190R)",
+    "engineCodes": "3UZ-FE",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11998",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "450h (GRS191_, GWS191_, GRS191R, GWS191R)",
+    "from": "2006/02",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 450h (GRS191_, GWS191_, GRS191R, GWS191R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "254",
+    "hp": "345",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27554",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (_S19_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdfcpvdycnc4giixkwgr.png"
+        }
+      }
+    },
+    "model": "460 (URS190_, URS190R)",
+    "from": "2007/09",
+    "to": "2011/11",
+    "name": "LEXUS GS (_S19_) 460 (URS190_, URS190R)",
+    "engineCodes": "1UR-FSE",
+    "kw": "255",
+    "hp": "347",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9562",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GS",
+    "series": {
+      "title": "GS (JZS147_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vkdlsr5ndv2brubgzj78.png"
+        }
+      }
+    },
+    "model": "300 (JZS147_, JZS147R)",
+    "from": "1993/01",
+    "to": "1997/08",
+    "name": "LEXUS GS (JZS147_) 300 (JZS147_, JZS147R)",
+    "engineCodes": "2JZ-GE",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14627",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GX",
+    "series": {
+      "title": "GX (_J12_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nm9pilahbssxrf363zyx.png"
+        }
+      }
+    },
+    "model": "470 (UZJ120)",
+    "from": "2001/11",
+    "to": "2009/11",
+    "name": "LEXUS GX (_J12_) 470 (UZJ120)",
+    "engineCodes": "2UZ-FE",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_14615",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GX",
+    "series": {
+      "title": "GX (_J12_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nm9pilahbssxrf363zyx.png"
+        }
+      }
+    },
+    "model": "470 (UZJ120)",
+    "from": "2001/11",
+    "to": "2009/11",
+    "name": "LEXUS GX (_J12_) 470 (UZJ120)",
+    "engineCodes": "2UZ-FE",
+    "kw": "199",
+    "hp": "271",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9827",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GX",
+    "series": {
+      "title": "GX (URJ15_, GRJ15_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gojavcawc0xh8fqc91p5.png"
+        }
+      }
+    },
+    "model": "460 4WD (URJ150)",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "LEXUS GX (URJ15_, GRJ15_) 460 4WD (URJ150)",
+    "engineCodes": "1UR-FE",
+    "kw": "218",
+    "hp": "296",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12177",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "GX",
+    "series": {
+      "title": "GX (URJ15_, GRJ15_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gojavcawc0xh8fqc91p5.png"
+        }
+      }
+    },
+    "model": "460 4WD (URJ150)",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "LEXUS GX (URJ15_, GRJ15_) 460 4WD (URJ150)",
+    "engineCodes": "1UR-FE",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_50427",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "HS",
+    "series": {
+      "title": "HS (ANF10)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ji3x49qwzestviuaea14.png"
+        }
+      }
+    },
+    "model": "250h (ANF10)",
+    "from": "2009/09",
+    "to": "2012/12",
+    "name": "LEXUS HS (ANF10) 250h (ANF10)",
+    "engineCodes": "2AZ-FXE",
+    "kw": "139",
+    "hp": "189",
+    "ccm": "2362",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31715",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS C (GSE2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kf8100jsku4wtqkq3bvr.png"
+        }
+      }
+    },
+    "model": "250 (GSE20)",
+    "from": "2009/04",
+    "to": "2015/06",
+    "name": "LEXUS IS C (GSE2_) 250 (GSE20)",
+    "engineCodes": "4GR-FSE",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_10281",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS I (_E1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sturrjqlcykbpfapgkay.png"
+        }
+      }
+    },
+    "model": "200 (GXE10)",
+    "from": "1999/04",
+    "to": "2005/07",
+    "name": "LEXUS IS I (_E1_) 200 (GXE10)",
+    "engineCodes": "1G-FE",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1988",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16320",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS I (_E1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sturrjqlcykbpfapgkay.png"
+        }
+      }
+    },
+    "model": "300 (JCE10)",
+    "from": "2001/09",
+    "to": "2005/07",
+    "name": "LEXUS IS I (_E1_) 300 (JCE10)",
+    "engineCodes": "2JZ-GE",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2894",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "200d (ALE20_, ALE20R)",
+    "from": "2010/07",
+    "to": "2012/07",
+    "name": "LEXUS IS II (_E2_) 200d (ALE20_, ALE20R)",
+    "engineCodes": "2AD-FTV",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2231",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19067",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "220d (ALE20)",
+    "from": "2005/08",
+    "to": "2012/07",
+    "name": "LEXUS IS II (_E2_) 220d (ALE20)",
+    "engineCodes": "2AD-FHV",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2231",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25817",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "250 AWD (GSE25_)",
+    "from": "2005/10",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 250 AWD (GSE25_)",
+    "engineCodes": "4GR-FSE",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3082",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "250 AWD (GSE25_, GSE25R)",
+    "from": "2010/11",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 250 AWD (GSE25_, GSE25R)",
+    "engineCodes": "4GR-FSE",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134581",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "250 (GSE20)",
+    "from": "2006/01",
+    "to": "2013/04",
+    "name": "LEXUS IS II (_E2_) 250 (GSE20)",
+    "engineCodes": "4GR-FSE",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19066",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "250 (GSE20)",
+    "from": "2005/08",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 250 (GSE20)",
+    "engineCodes": "4GR-FSE",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3076",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "250 (GSE20_, GSE20R)",
+    "from": "2010/11",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 250 (GSE20_, GSE20R)",
+    "engineCodes": "4GR-FSE",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25825",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "350 AWD (GSE26)",
+    "from": "2010/09",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 350 AWD (GSE26)",
+    "engineCodes": "2GR-FSE",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3055",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "350 (GSE21)",
+    "from": "2008/01",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 350 (GSE21)",
+    "engineCodes": "2GR-FSE",
+    "kw": "234",
+    "hp": "318",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3072",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "350 (GSE21_, GSE21R)",
+    "from": "2005/08",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) 350 (GSE21_, GSE21R)",
+    "engineCodes": "2GR-FSE",
+    "kw": "228",
+    "hp": "310",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24545",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS II (_E2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zebrubwrxfh2wruitrq3.png"
+        }
+      }
+    },
+    "model": "IS F (USE20)",
+    "from": "2007/11",
+    "to": "2013/03",
+    "name": "LEXUS IS II (_E2_) IS F (USE20)",
+    "engineCodes": "2UR-GSE",
+    "kw": "311",
+    "hp": "423",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_116548",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "200t (ASE30)",
+    "from": "2015/08",
+    "to": "n/a",
+    "name": "LEXUS IS III (_E3_) 200t (ASE30)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58982",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "250 (GSE30_, GSE30R)",
+    "from": "2013/04",
+    "to": "2015/08",
+    "name": "LEXUS IS III (_E3_) 250 (GSE30_, GSE30R)",
+    "engineCodes": "4GR-FSE",
+    "kw": "153",
+    "hp": "208",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131478",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "300 (ASE30_)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "LEXUS IS III (_E3_) 300 (ASE30_)",
+    "engineCodes": "8AR-FTS",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_130800",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "300 (ASE30_, ASE30R)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "LEXUS IS III (_E3_) 300 (ASE30_, ASE30R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_126450",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "300h (AVE30_, AVE30R)",
+    "from": "2013/04",
+    "to": "2020/09",
+    "name": "LEXUS IS III (_E3_) 300h (AVE30_, AVE30R)",
+    "engineCodes": "2AR-FSE",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_58983",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS III (_E3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/opknfsf12hnruzau0tc8.png"
+        }
+      }
+    },
+    "model": "300h (AVE30_, AVE30R)",
+    "from": "2013/04",
+    "to": "2020/09",
+    "name": "LEXUS IS III (_E3_) 300h (AVE30_, AVE30R)",
+    "engineCodes": "2AR-FSE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17115",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS SportCross (_E1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wenlakaoyseza9bdcjoc.png"
+        }
+      }
+    },
+    "model": "200 (GXE10_, GXE10R)",
+    "from": "2002/10",
+    "to": "2005/10",
+    "name": "LEXUS IS SportCross (_E1_) 200 (GXE10_, GXE10R)",
+    "engineCodes": "1G-FE",
+    "kw": "114",
+    "hp": "155",
+    "ccm": "1988",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16321",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "IS",
+    "series": {
+      "title": "IS SportCross (_E1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wenlakaoyseza9bdcjoc.png"
+        }
+      }
+    },
+    "model": "300 (JCE10_, JCE10R)",
+    "from": "2001/10",
+    "to": "2005/10",
+    "name": "LEXUS IS SportCross (_E1_) 300 (JCE10_, JCE10R)",
+    "engineCodes": "2JZ-GE",
+    "kw": "157",
+    "hp": "213",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_156153",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LBX",
+    "series": {
+      "title": "LBX (_AYH1_, _AYA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xrgvuixd53yhpii8rdpn.png"
+        }
+      }
+    },
+    "model": "Hybrid AWD (MAYH15)",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "LEXUS LBX (_AYH1_, _AYA1_) Hybrid AWD (MAYH15)",
+    "engineCodes": "M15A-FXE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_156152",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LBX",
+    "series": {
+      "title": "LBX (_AYH1_, _AYA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xrgvuixd53yhpii8rdpn.png"
+        }
+      }
+    },
+    "model": "Hybrid (MAYH10)",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "LEXUS LBX (_AYH1_, _AYA1_) Hybrid (MAYH10)",
+    "engineCodes": "M15A-FXE",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "3",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147993",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LC",
+    "series": {
+      "title": "LC Convertible (_Z10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2wipzwb0aicqr9nqbnd.png"
+        }
+      }
+    },
+    "model": "500h (GWZ100)",
+    "from": "2022/03",
+    "to": "n/a",
+    "name": "LEXUS LC Convertible (_Z10_) 500h (GWZ100)",
+    "engineCodes": "8GR-FXS",
+    "kw": "264",
+    "hp": "359",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_147994",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LC",
+    "series": {
+      "title": "LC Convertible (_Z10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y2wipzwb0aicqr9nqbnd.png"
+        }
+      }
+    },
+    "model": "500 (URZ100)",
+    "from": "2020/07",
+    "to": "n/a",
+    "name": "LEXUS LC Convertible (_Z10_) 500 (URZ100)",
+    "engineCodes": "2UR-GSE",
+    "kw": "341",
+    "hp": "464",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_140360",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LC",
+    "series": {
+      "title": "LC Coupe (_Z10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u549budfha2jtippo4bq.png"
+        }
+      }
+    },
+    "model": "500h (GWZ100_, GWZ100R)",
+    "from": "2017/05",
+    "to": "n/a",
+    "name": "LEXUS LC Coupe (_Z10_) 500h (GWZ100_, GWZ100R)",
+    "engineCodes": "8GR-FXS",
+    "kw": "264",
+    "hp": "359",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_134479",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LC",
+    "series": {
+      "title": "LC Coupe (_Z10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u549budfha2jtippo4bq.png"
+        }
+      }
+    },
+    "model": "500 (URZ100)",
+    "from": "2018/11",
+    "to": "n/a",
+    "name": "LEXUS LC Coupe (_Z10_) 500 (URZ100)",
+    "engineCodes": "2UR-GSE",
+    "kw": "341",
+    "hp": "464",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_124231",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LC",
+    "series": {
+      "title": "LC Coupe (_Z10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u549budfha2jtippo4bq.png"
+        }
+      }
+    },
+    "model": "500 (URZ100_, URZ100R)",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "LEXUS LC Coupe (_Z10_) 500 (URZ100_, URZ100R)",
+    "engineCodes": "2UR-GSE",
+    "kw": "351",
+    "hp": "477",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34865",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LFA",
+    "series": {
+      "title": "LFA (LFA10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ivxuifeofhniivqtdcbb.png"
+        }
+      }
+    },
+    "model": "4.8 (LFA10_, LFA10R)",
+    "from": "2010/12",
+    "to": "2012/11",
+    "name": "LEXUS LFA (LFA10_) 4.8 (LFA10_, LFA10R)",
+    "engineCodes": "1LR-GUE",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "4805",
+    "liters": "4.8",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_20029",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LFA",
+    "series": {
+      "title": "LFA (LFA10_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ivxuifeofhniivqtdcbb.png"
+        }
+      }
+    },
+    "model": "4.8 (LFA10_, LFA10R)",
+    "from": "2011/11",
+    "to": "2012/11",
+    "name": "LEXUS LFA (LFA10_) 4.8 (LFA10_, LFA10R)",
+    "engineCodes": "1LR-GUE",
+    "kw": "420",
+    "hp": "571",
+    "ccm": "4805",
+    "liters": "4.8",
+    "cylinders": "10",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_154735",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LM",
+    "series": {
+      "title": "LM (_H1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iuo2lqx328ihkmt9mgwy.png"
+        }
+      }
+    },
+    "model": "350h E-Four (AAWH15)",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "LEXUS LM (_H1_) 350h E-Four (AAWH15)",
+    "engineCodes": "A25B-FXS",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_3623",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yytbfrixohge7oeefr7z.png"
+        }
+      }
+    },
+    "model": "400 (UCF10)",
+    "from": "1989/12",
+    "to": "1995/12",
+    "name": "LEXUS LS (_F1_) 400 (UCF10)",
+    "engineCodes": "1UZ-FE",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23719",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ecgo40hgx1ef8gdlzaq3.png"
+        }
+      }
+    },
+    "model": "400 (UCF20_)",
+    "from": "1997/10",
+    "to": "2000/12",
+    "name": "LEXUS LS (_F2_) 400 (UCF20_)",
+    "engineCodes": "1UZ-FE",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4763",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ecgo40hgx1ef8gdlzaq3.png"
+        }
+      }
+    },
+    "model": "400 (UCF20_, UCF20R)",
+    "from": "1994/12",
+    "to": "1997/08",
+    "name": "LEXUS LS (_F2_) 400 (UCF20_, UCF20R)",
+    "engineCodes": "1UZ-FE",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14482",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ecgo40hgx1ef8gdlzaq3.png"
+        }
+      }
+    },
+    "model": "400 (UCF20_, UCF20R)",
+    "from": "1998/09",
+    "to": "2000/10",
+    "name": "LEXUS LS (_F2_) 400 (UCF20_, UCF20R)",
+    "engineCodes": "1UZ-FE",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9564",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ecgo40hgx1ef8gdlzaq3.png"
+        }
+      }
+    },
+    "model": "400 (UCF20_, UCF20R)",
+    "from": "1997/09",
+    "to": "2000/10",
+    "name": "LEXUS LS (_F2_) 400 (UCF20_, UCF20R)",
+    "engineCodes": "1UZ-FE",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15578",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jryhrgxrpwmqpkesnt70.png"
+        }
+      }
+    },
+    "model": "430 (UCF30)",
+    "from": "2000/08",
+    "to": "2006/08",
+    "name": "LEXUS LS (_F3_) 430 (UCF30)",
+    "engineCodes": "3UZ-FE",
+    "kw": "207",
+    "hp": "282",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_105772",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jryhrgxrpwmqpkesnt70.png"
+        }
+      }
+    },
+    "model": "430 (UCF30)",
+    "from": "2000/10",
+    "to": "2006/08",
+    "name": "LEXUS LS (_F3_) 430 (UCF30)",
+    "engineCodes": "3UZ-FE",
+    "kw": "208",
+    "hp": "283",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_126133",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 4WD (USF45, USF46)",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 4WD (USF45, USF46)",
+    "engineCodes": "1UR-FSE",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12176",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 AWD (USF45)",
+    "from": "2009/10",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 AWD (USF45)",
+    "engineCodes": "1UR-FSE",
+    "kw": "283",
+    "hp": "385",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33013",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 AWD (USF45, USF46)",
+    "from": "2008/10",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 AWD (USF45, USF46)",
+    "engineCodes": "1UR-FSE",
+    "kw": "270",
+    "hp": "367",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57449",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 AWD (USF45, USF46)",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 AWD (USF45, USF46)",
+    "engineCodes": "1UR-FSE",
+    "kw": "272",
+    "hp": "370",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19760",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 (USF40)",
+    "from": "2006/04",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 (USF40)",
+    "engineCodes": "1UR-FSE",
+    "kw": "280",
+    "hp": "381",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28197",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 (USF40, USF41)",
+    "from": "2006/08",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 (USF40, USF41)",
+    "engineCodes": "1UR-FE",
+    "kw": "255",
+    "hp": "347",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57452",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 (USF40, USF41)",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 (USF40, USF41)",
+    "engineCodes": "1UR-FSE",
+    "kw": "285",
+    "hp": "388",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_57098",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "460 (USF40, USF41)",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 460 (USF40, USF41)",
+    "engineCodes": "1UR-FSE",
+    "kw": "288",
+    "hp": "392",
+    "ccm": "4608",
+    "liters": "4.6",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_50431",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F4_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/etji8zveyiqxuxxmk3k8.png"
+        }
+      }
+    },
+    "model": "600h AWD (UVF45, UVF46)",
+    "from": "2007/09",
+    "to": "n/a",
+    "name": "LEXUS LS (_F4_) 600h AWD (UVF45, UVF46)",
+    "engineCodes": "2UR-FSE",
+    "kw": "327",
+    "hp": "445",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134471",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "350 (GSF50)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 350 (GSF50)",
+    "engineCodes": "8GR-FKS",
+    "kw": "232",
+    "hp": "315",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131367",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "500 AWD (VXFA55_)",
+    "from": "2017/12",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 500 AWD (VXFA55_)",
+    "engineCodes": "V35A-FTS",
+    "kw": "307",
+    "hp": "417",
+    "ccm": "3445",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129637",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "500 AWD (VXFA55_, VXFA55)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 500 AWD (VXFA55_, VXFA55)",
+    "engineCodes": "V35A-FTS",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "3445",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_140365",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "500h AWD (GVF55, GVF55_)",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 500h AWD (GVF55, GVF55_)",
+    "engineCodes": "8GR-FXS",
+    "kw": "264",
+    "hp": "359",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134559",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "500h (GVF50, GVF50_, GVF50R)",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 500h (GVF50, GVF50_, GVF50R)",
+    "engineCodes": "8GR-FXS",
+    "kw": "264",
+    "hp": "359",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129638",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LS",
+    "series": {
+      "title": "LS (_F5_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q2ce1gwmojyvgrzmtp8h.png"
+        }
+      }
+    },
+    "model": "500 (VXFA50_, VXFA50R)",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "LEXUS LS (_F5_) 500 (VXFA50_, VXFA50R)",
+    "engineCodes": "V35A-FTS",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "3445",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124856",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kuvmij9vzgedwgdtno6h.png"
+        }
+      }
+    },
+    "model": "450d (VDJ201)",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "LEXUS LX (_J2_) 450d (VDJ201)",
+    "engineCodes": "1VD-FTV",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "4461",
+    "liters": "4.5",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5401",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kuvmij9vzgedwgdtno6h.png"
+        }
+      }
+    },
+    "model": "570 (URJ201)",
+    "from": "2007/11",
+    "to": "n/a",
+    "name": "LEXUS LX (_J2_) 570 (URJ201)",
+    "engineCodes": "3UR-FE",
+    "kw": "270",
+    "hp": "367",
+    "ccm": "5663",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_59330",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kuvmij9vzgedwgdtno6h.png"
+        }
+      }
+    },
+    "model": "570 (URJ201)",
+    "from": "2007/11",
+    "to": "n/a",
+    "name": "LEXUS LX (_J2_) 570 (URJ201)",
+    "engineCodes": "3UR-FE",
+    "kw": "282",
+    "hp": "384",
+    "ccm": "5663",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127722",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kuvmij9vzgedwgdtno6h.png"
+        }
+      }
+    },
+    "model": "570 (URJ201)",
+    "from": "2007/08",
+    "to": "n/a",
+    "name": "LEXUS LX (_J2_) 570 (URJ201)",
+    "engineCodes": "3UR-FE",
+    "kw": "285",
+    "hp": "387",
+    "ccm": "5663",
+    "liters": "5.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_152652",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xci3um9j6dgeo4juq1bf.png"
+        }
+      }
+    },
+    "model": "500d AWD (FJA310)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "LEXUS LX (_J3_) 500d AWD (FJA310)",
+    "engineCodes": "F33A-FTV",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "3346",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146344",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (_J3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xci3um9j6dgeo4juq1bf.png"
+        }
+      }
+    },
+    "model": "600 AWD (VJA310)",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "LEXUS LX (_J3_) 600 AWD (VJA310)",
+    "engineCodes": "V35A-FTS",
+    "kw": "305",
+    "hp": "415",
+    "ccm": "3445",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5391",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (UZJ100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbbrjbx5ka0cvyrffaaz.png"
+        }
+      }
+    },
+    "model": "470 (UZJ100)",
+    "from": "1998/05",
+    "to": "2008/03",
+    "name": "LEXUS LX (UZJ100) 470 (UZJ100)",
+    "engineCodes": "2UZ-FE",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_50845",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (UZJ100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbbrjbx5ka0cvyrffaaz.png"
+        }
+      }
+    },
+    "model": "470 (UZJ100)",
+    "from": "1998/05",
+    "to": "2008/03",
+    "name": "LEXUS LX (UZJ100) 470 (UZJ100)",
+    "engineCodes": "2UZ-FE",
+    "kw": "173",
+    "hp": "235",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_50849",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (UZJ100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbbrjbx5ka0cvyrffaaz.png"
+        }
+      }
+    },
+    "model": "470 (UZJ100)",
+    "from": "1998/05",
+    "to": "2008/03",
+    "name": "LEXUS LX (UZJ100) 470 (UZJ100)",
+    "engineCodes": "2UZ-FE",
+    "kw": "197",
+    "hp": "268",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_50847",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "LX",
+    "series": {
+      "title": "LX (UZJ100)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bbbrjbx5ka0cvyrffaaz.png"
+        }
+      }
+    },
+    "model": "470 (UZJ100)",
+    "from": "2002/08",
+    "to": "2008/03",
+    "name": "LEXUS LX (UZJ100) 470 (UZJ100)",
+    "engineCodes": "2UZ-FE",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "4664",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106908",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "200t (AGZ10_, AGZ10R)",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 200t (AGZ10_, AGZ10R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_106910",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "200t AWD (AGZ15_, AGZ15R)",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 200t AWD (AGZ15_, AGZ15R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130239",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300 (AGZ10_, AGZ10R)",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300 (AGZ10_, AGZ10R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130238",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300 AWD (AGZ15_, AGZ15R)",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300 AWD (AGZ15_, AGZ15R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134558",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300h AWD (AYZ15)",
+    "from": "2018/11",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300h AWD (AYZ15)",
+    "engineCodes": "2AR-FXE",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133468",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300h AWD (AYZ15, AYZ15_, AYZ15R)",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300h AWD (AYZ15, AYZ15_, AYZ15R)",
+    "engineCodes": "2AR-FXE",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_124790",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300h AWD (AYZ15_, AYZ15R)",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300h AWD (AYZ15_, AYZ15R)",
+    "engineCodes": "2AR-FXE",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "2493",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_124795",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300h (AYZ10_, AYZ10R)",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300h (AYZ10_, AYZ10R)",
+    "engineCodes": "2AR-FXE",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "2493",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142231",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX (_Z1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tlpfyhtvjlkqc68ejtiw.png"
+        }
+      }
+    },
+    "model": "300h (AYZ10_, AYZ10R)",
+    "from": "2014/11",
+    "to": "n/a",
+    "name": "LEXUS NX (_Z1_) 300h (AYZ10_, AYZ10R)",
+    "engineCodes": "2AR-FXE",
+    "kw": "145",
+    "hp": "197",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145727",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX II (_A2_, _H2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lv7dgxmrmlvbuwuhihnf.png"
+        }
+      }
+    },
+    "model": "350h (AAZH20)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "LEXUS NX II (_A2_, _H2_) 350h (AAZH20)",
+    "engineCodes": "A25A-FXS",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145729",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX II (_A2_, _H2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lv7dgxmrmlvbuwuhihnf.png"
+        }
+      }
+    },
+    "model": "350h E-Four (AAZH25)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "LEXUS NX II (_A2_, _H2_) 350h E-Four (AAZH25)",
+    "engineCodes": "A25A-FXS",
+    "kw": "179",
+    "hp": "243",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_145731",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "NX",
+    "series": {
+      "title": "NX II (_A2_, _H2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lv7dgxmrmlvbuwuhihnf.png"
+        }
+      }
+    },
+    "model": "450h+ E-Four (AAZH26)",
+    "from": "2021/09",
+    "to": "n/a",
+    "name": "LEXUS NX II (_A2_, _H2_) 450h+ E-Four (AAZH26)",
+    "engineCodes": "A25A-FXS",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117730",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "200t (ASC10)",
+    "from": "2015/08",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) 200t (ASC10)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_130802",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "300 (ASC10_, ASC10R)",
+    "from": "2017/11",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) 300 (ASC10_, ASC10R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_101174",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "300h (AVC10_, AVC10R)",
+    "from": "2014/09",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) 300h (AVC10_, AVC10R)",
+    "engineCodes": "2AR-FSE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2494",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_101173",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "350 (GSC10)",
+    "from": "2014/09",
+    "to": "2017/11",
+    "name": "LEXUS RC (_C1_) 350 (GSC10)",
+    "engineCodes": "2GR-FSE",
+    "kw": "234",
+    "hp": "318",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_130606",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "F (USC10_)",
+    "from": "2018/03",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) F (USC10_)",
+    "engineCodes": "2UR-GSE",
+    "kw": "341",
+    "hp": "464",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107623",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "F (USC10_)",
+    "from": "2014/08",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) F (USC10_)",
+    "engineCodes": "2UR-GSE",
+    "kw": "344",
+    "hp": "468",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107622",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "F (USC10_, USC10R)",
+    "from": "2014/08",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) F (USC10_, USC10R)",
+    "engineCodes": "2UR-GSE",
+    "kw": "330",
+    "hp": "449",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_107866",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RC",
+    "series": {
+      "title": "RC (_C1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pleqprpzelwm1tuykmzj.png"
+        }
+      }
+    },
+    "model": "F (USC10_, USC10R)",
+    "from": "2014/08",
+    "to": "n/a",
+    "name": "LEXUS RC (_C1_) F (USC10_, USC10R)",
+    "engineCodes": "2UR-GSE",
+    "kw": "351",
+    "hp": "477",
+    "ccm": "4969",
+    "liters": "5.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3087",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "270 (AGL10_, AGL10R)",
+    "from": "2008/12",
+    "to": "2015/10",
+    "name": "LEXUS RX (_L1_) 270 (AGL10_, AGL10R)",
+    "engineCodes": "1AR-FE",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "2672",
+    "liters": "2.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_32194",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "350 AWD (GGL15_, GGL15R)",
+    "from": "2008/12",
+    "to": "2015/08",
+    "name": "LEXUS RX (_L1_) 350 AWD (GGL15_, GGL15R)",
+    "engineCodes": "2GR-FE, 2GR-FXE",
+    "kw": "204",
+    "hp": "277",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700458",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "350 DOHC 24V 2GR-FE",
+    "from": "2012/09",
+    "to": "2015/01",
+    "name": "LEXUS RX (_L1_) 350 DOHC 24V 2GR-FE",
+    "engineCodes": "n/a",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700457",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "350 DOHC 24V 2GR-FE",
+    "from": "2009/09",
+    "to": "2012/08",
+    "name": "LEXUS RX (_L1_) 350 DOHC 24V 2GR-FE",
+    "engineCodes": "n/a",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_129417",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "350 (GGL10_, GGL10W)",
+    "from": "2009/01",
+    "to": "2015/09",
+    "name": "LEXUS RX (_L1_) 350 (GGL10_, GGL10W)",
+    "engineCodes": "2GR-FE",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_3085",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "350 (GYL10_, GYL10R)",
+    "from": "2008/12",
+    "to": "2015/10",
+    "name": "LEXUS RX (_L1_) 350 (GYL10_, GYL10R)",
+    "engineCodes": "2GR-FXE",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140362",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "450h AWD (GYL15, GYL15_, GYL15R)",
+    "from": "2012/09",
+    "to": "2015/10",
+    "name": "LEXUS RX (_L1_) 450h AWD (GYL15, GYL15_, GYL15R)",
+    "engineCodes": "2GR-FXE",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140361",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fzv44woyzf1xbe2xvqmv.png"
+        }
+      }
+    },
+    "model": "450h (GYL10, GYL10_, GYL10R)",
+    "from": "2012/09",
+    "to": "2015/10",
+    "name": "LEXUS RX (_L1_) 450h (GYL10, GYL10_, GYL10R)",
+    "engineCodes": "2GR-FXE",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117389",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "200t (AGL20R, AGL20_)",
+    "from": "2015/10",
+    "to": "2017/12",
+    "name": "LEXUS RX (_L2_) 200t (AGL20R, AGL20_)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117390",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "200t AWD (AGL25_)",
+    "from": "2015/10",
+    "to": "2017/12",
+    "name": "LEXUS RX (_L2_) 200t AWD (AGL25_)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130235",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "300 (AGL20_, AGL20R)",
+    "from": "2017/12",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 300 (AGL20_, AGL20R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_130236",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "300 AWD (AGL25_, AGL25R)",
+    "from": "2017/12",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 300 AWD (AGL25_, AGL25R)",
+    "engineCodes": "8AR-FTS",
+    "kw": "175",
+    "hp": "238",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134451",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "350 4WD (GGL25, GGL26)",
+    "from": "2015/10",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 350 4WD (GGL25, GGL26)",
+    "engineCodes": "2GR-FKS",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117419",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "350 4WD (GGL25_, GGL26_, GGL25R, GGL26R)",
+    "from": "2015/10",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 350 4WD (GGL25_, GGL26_, GGL25R, GGL26R)",
+    "engineCodes": "2GR-FKS",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117621",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "450h AWD (GYL25_, GYL26_, GYL25, GYL26, GYL25R, GYL26R)",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 450h AWD (GYL25_, GYL26_, GYL25, GYL26, GYL25R, GYL26R)",
+    "engineCodes": "2GR-FXS",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_125909",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_L2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jnsrxfdwmlf8p4gsvpc9.png"
+        }
+      }
+    },
+    "model": "450h (GYL20_, GYL20W)",
+    "from": "2015/10",
+    "to": "n/a",
+    "name": "LEXUS RX (_L2_) 450h (GYL20_, GYL20W)",
+    "engineCodes": "2GR-FXS",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150704",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "350h E-Four (AALH15)",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "LEXUS RX (_LA1_, _LH1_) 350h E-Four (AALH15)",
+    "engineCodes": "A25A-FXS",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "CVT automatic transmission (stepless)",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157779",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "350h E-Four (AALH15)",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "LEXUS RX (_LA1_, _LH1_) 350h E-Four (AALH15)",
+    "engineCodes": "A25A-FXS",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_152375",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "450h+ E-Four (AALH16)",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "LEXUS RX (_LA1_, _LH1_) 450h+ E-Four (AALH16)",
+    "engineCodes": "A25A-FXS, A25B-FXS, TZ215-X001, TZ215-XY001",
+    "kw": "227",
+    "hp": "309",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_150708",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "450h+ E-Four (AALH16, AALH15)",
+    "from": "2022/06",
+    "to": "2022/11",
+    "name": "LEXUS RX (_LA1_, _LH1_) 450h+ E-Four (AALH16, AALH15)",
+    "engineCodes": "A25A-FXS",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "2487",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "CVT automatic transmission (stepless)",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_152344",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "500h DIRECT4 (TALH17)",
+    "from": "2023/02",
+    "to": "n/a",
+    "name": "LEXUS RX (_LA1_, _LH1_) 500h DIRECT4 (TALH17)",
+    "engineCodes": "T24A-FTS",
+    "kw": "273",
+    "hp": "371",
+    "ccm": "2393",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700609",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_LA1_, _LH1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t49wvzpqanfn92ywbq1g.png"
+        }
+      }
+    },
+    "model": "500h E-Four (TALH17)",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "LEXUS RX (_LA1_, _LH1_) 500h E-Four (TALH17)",
+    "engineCodes": "T24A-FTS",
+    "kw": "201",
+    "hp": "273",
+    "ccm": "2393",
+    "liters": "2.4",
+    "cylinders": "n/a",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_17342",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "300 (MCU35_, MCU35R)",
+    "from": "2003/05",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 300 (MCU35_, MCU35R)",
+    "engineCodes": "1MZ-FE",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_20744",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "330 AWD (MCU38)",
+    "from": "2003/04",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 330 AWD (MCU38)",
+    "engineCodes": "3MZ-FE",
+    "kw": "171",
+    "hp": "232",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700456",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "330 DOHC 24V 3MZ-FE",
+    "from": "2003/08",
+    "to": "2006/09",
+    "name": "LEXUS RX (_U3_) 330 DOHC 24V 3MZ-FE",
+    "engineCodes": "n/a",
+    "kw": "171",
+    "hp": "232",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_30505",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "330 (MCU38_, MCU38R)",
+    "from": "2003/04",
+    "to": "2006/01",
+    "name": "LEXUS RX (_U3_) 330 (MCU38_, MCU38R)",
+    "engineCodes": "3MZ-FE",
+    "kw": "171",
+    "hp": "232",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19339",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "350 AWD (GSU35_, GSU35R)",
+    "from": "2006/02",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 350 AWD (GSU35_, GSU35R)",
+    "engineCodes": "2GR-FE",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_57212",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "350 (GSU30_)",
+    "from": "2006/01",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 350 (GSU30_)",
+    "engineCodes": "2GR-FE",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "3456",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_45232",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "400h AWD (MHU38_, MHU38R)",
+    "from": "2005/09",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 400h AWD (MHU38_, MHU38R)",
+    "engineCodes": "3MZ-FE",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_45231",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (_U3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqcdyewapqfjrzdy5o8o.png"
+        }
+      }
+    },
+    "model": "400h (MHU38_, MHU38R)",
+    "from": "2005/09",
+    "to": "2008/12",
+    "name": "LEXUS RX (_U3_) 400h (MHU38_, MHU38R)",
+    "engineCodes": "3MZ-FE",
+    "kw": "200",
+    "hp": "272",
+    "ccm": "3311",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_15576",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (MCU15)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btrhvdxlrlc6boqxat4l.png"
+        }
+      }
+    },
+    "model": "300 AWD (MCU15)",
+    "from": "2000/10",
+    "to": "2003/05",
+    "name": "LEXUS RX (MCU15) 300 AWD (MCU15)",
+    "engineCodes": "1MZ-FE",
+    "kw": "148",
+    "hp": "201",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_56014",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (MCU15)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btrhvdxlrlc6boqxat4l.png"
+        }
+      }
+    },
+    "model": "300 AWD (MCU15_)",
+    "from": "1998/01",
+    "to": "2003/02",
+    "name": "LEXUS RX (MCU15) 300 AWD (MCU15_)",
+    "engineCodes": "1MZ-FE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_45225",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (MCU15)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btrhvdxlrlc6boqxat4l.png"
+        }
+      }
+    },
+    "model": "300 (MCU10_)",
+    "from": "1999/10",
+    "to": "2003/02",
+    "name": "LEXUS RX (MCU15) 300 (MCU10_)",
+    "engineCodes": "1MZ-FE",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_24598",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RX",
+    "series": {
+      "title": "RX (MCU15)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/btrhvdxlrlc6boqxat4l.png"
+        }
+      }
+    },
+    "model": "300 (MCU10_, MCU10R)",
+    "from": "1998/01",
+    "to": "2003/02",
+    "name": "LEXUS RX (MCU15) 300 (MCU10_, MCU10R)",
+    "engineCodes": "1MZ-FE",
+    "kw": "148",
+    "hp": "201",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157001",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RZ",
+    "series": {
+      "title": "RZ (_BM1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmogof7bukvwveup6ipp.png"
+        }
+      }
+    },
+    "model": "300e (XEBM10)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "LEXUS RZ (_BM1_) 300e (XEBM10)",
+    "engineCodes": "1XM",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_152009",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "RZ",
+    "series": {
+      "title": "RZ (_BM1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pmogof7bukvwveup6ipp.png"
+        }
+      }
+    },
+    "model": "450e DIRECT4 (XEBM15)",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "LEXUS RZ (_BM1_) 450e DIRECT4 (XEBM15)",
+    "engineCodes": "1XM, 1YM",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700084",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Convertible (UZZ40_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xhf5do9iafhjceib70te.png"
+        }
+      }
+    },
+    "model": "300 (JZZ31)",
+    "from": "1991/08",
+    "to": "n/a",
+    "name": "LEXUS SC Convertible (UZZ40_) 300 (JZZ31)",
+    "engineCodes": "2JZ-GE",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700083",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Convertible (UZZ40_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xhf5do9iafhjceib70te.png"
+        }
+      }
+    },
+    "model": "400 (UZZ30)",
+    "from": "1991/04",
+    "to": "n/a",
+    "name": "LEXUS SC Convertible (UZZ40_) 400 (UZZ30)",
+    "engineCodes": "1UZ-FE",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "400",
+    "liters": "0.4",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_12170",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Convertible (UZZ40_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xhf5do9iafhjceib70te.png"
+        }
+      }
+    },
+    "model": "430 (UZZ40_)",
+    "from": "2001/01",
+    "to": "2010/07",
+    "name": "LEXUS SC Convertible (UZZ40_) 430 (UZZ40_)",
+    "engineCodes": "3UZ-FE",
+    "kw": "215",
+    "hp": "292",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15860",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Convertible (UZZ40_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xhf5do9iafhjceib70te.png"
+        }
+      }
+    },
+    "model": "430 (UZZ40_, UZZ40R)",
+    "from": "2001/05",
+    "to": "2010/07",
+    "name": "LEXUS SC Convertible (UZZ40_) 430 (UZZ40_, UZZ40R)",
+    "engineCodes": "3UZ-FE",
+    "kw": "210",
+    "hp": "286",
+    "ccm": "4293",
+    "liters": "4.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_100187",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Coupe (_ZZ3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k0v9a8bm3xikadaw7rqi.png"
+        }
+      }
+    },
+    "model": "300 (JZZ31)",
+    "from": "1995/01",
+    "to": "2000/03",
+    "name": "LEXUS SC Coupe (_ZZ3_) 300 (JZZ31)",
+    "engineCodes": "2JZ-GE",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "2997",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_100188",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Coupe (_ZZ3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k0v9a8bm3xikadaw7rqi.png"
+        }
+      }
+    },
+    "model": "400 (UZZ30)",
+    "from": "1991/09",
+    "to": "2000/07",
+    "name": "LEXUS SC Coupe (_ZZ3_) 400 (UZZ30)",
+    "engineCodes": "1UZ-FE",
+    "kw": "186",
+    "hp": "253",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_100186",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "SC",
+    "series": {
+      "title": "SC Coupe (_ZZ3_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/k0v9a8bm3xikadaw7rqi.png"
+        }
+      }
+    },
+    "model": "400 (UZZ30)",
+    "from": "1991/08",
+    "to": "1997/12",
+    "name": "LEXUS SC Coupe (_ZZ3_) 400 (UZZ30)",
+    "engineCodes": "1UZ-FE",
+    "kw": "194",
+    "hp": "264",
+    "ccm": "3969",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_134448",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "200 (MZAA10)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 200 (MZAA10)",
+    "engineCodes": "M20A-FKS",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134394",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "200 (MZAA10)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 200 (MZAA10)",
+    "engineCodes": "M20A-FKS",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137580",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "200 (MZAA10)",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 200 (MZAA10)",
+    "engineCodes": "M20A-FKS",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134396",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "250h E-Four (MZAH15)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 250h E-Four (MZAH15)",
+    "engineCodes": "M20A-FXS",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134399",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "250h E-Four (MZAH15)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 250h E-Four (MZAH15)",
+    "engineCodes": "M20A-FXS",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134439",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "250h (MZAH10)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 250h (MZAH10)",
+    "engineCodes": "M20A-FXS",
+    "kw": "131",
+    "hp": "178",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134400",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "250h (MZAH10)",
+    "from": "2018/10",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 250h (MZAH10)",
+    "engineCodes": "M20A-FXS",
+    "kw": "135",
+    "hp": "184",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_140369",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "300e (KMA10)",
+    "from": "2020/04",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 300e (KMA10)",
+    "engineCodes": "4KM",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157598",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "300h E-Four (MZAH16)",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 300h E-Four (MZAH16)",
+    "engineCodes": "M20A-FXS",
+    "kw": "146",
+    "hp": "199",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157599",
+    "manufacturer": {
+      "title": "LEXUS"
+    },
+    "family": "UX",
+    "series": {
+      "title": "UX (_AA1_, _AH1_, _MA1_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zvyj9utwsof8byf7bebh.png"
+        }
+      }
+    },
+    "model": "300h (MZAH11)",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "LEXUS UX (_AA1_, _AH1_, _MA1_) 300h (MZAH11)",
+    "engineCodes": "M20A-FXS",
+    "kw": "146",
+    "hp": "199",
+    "ccm": "1987",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

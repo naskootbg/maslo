@@ -1,0 +1,7926 @@
+[
+  {
+    "code": "CAR_55122",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "BRZ",
+    "series": {
+      "title": "BRZ (ZC6)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jm41kjgdrcnrfaojqsl8.png"
+        }
+      }
+    },
+    "model": "2.0 (ZC6)",
+    "from": "2012/06",
+    "to": "n/a",
+    "name": "SUBARU BRZ (ZC6) 2.0 (ZC6)",
+    "engineCodes": "FA20D",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_146115",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "BRZ",
+    "series": {
+      "title": "BRZ (ZD8)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vl0njrusneniv5sa0izs.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2021/12",
+    "to": "n/a",
+    "name": "SUBARU BRZ (ZD8) 2.4",
+    "engineCodes": "FA24D",
+    "kw": "172",
+    "hp": "234",
+    "ccm": "2387",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_156954",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "CROSSTREK",
+    "series": {
+      "title": "CROSSTREK (GU_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jc74petpg1hskpj0v7bf.png"
+        }
+      }
+    },
+    "model": "2.0 e-BOXER Hybrid AWD (GUE)",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "SUBARU CROSSTREK (GU_) 2.0 e-BOXER Hybrid AWD (GUE)",
+    "engineCodes": "FB20W",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_101171",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxwxw8aiqkq8gk3usk4k.png"
+        }
+      }
+    },
+    "model": "2.0 16V AWD",
+    "from": "1997/03",
+    "to": "2002/02",
+    "name": "SUBARU FORESTER (SF_) 2.0 16V AWD",
+    "engineCodes": "EJ20 (Turbo)",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_8785",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxwxw8aiqkq8gk3usk4k.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SF5)",
+    "from": "1997/08",
+    "to": "2002/09",
+    "name": "SUBARU FORESTER (SF_) 2.0 AWD (SF5)",
+    "engineCodes": "EJ202",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10160",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxwxw8aiqkq8gk3usk4k.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SF5)",
+    "from": "1998/06",
+    "to": "2002/09",
+    "name": "SUBARU FORESTER (SF_) 2.0 AWD (SF5)",
+    "engineCodes": "EJ202",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_10159",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxwxw8aiqkq8gk3usk4k.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo AWD (SF5)",
+    "from": "1998/06",
+    "to": "2001/04",
+    "name": "SUBARU FORESTER (SF_) 2.0 S Turbo AWD (SF5)",
+    "engineCodes": "EJ205",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_15990",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxwxw8aiqkq8gk3usk4k.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo AWD (SF5)",
+    "from": "2001/04",
+    "to": "2002/09",
+    "name": "SUBARU FORESTER (SF_) 2.0 S Turbo AWD (SF5)",
+    "engineCodes": "EJ205",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16998",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SG5)",
+    "from": "2002/06",
+    "to": "2005/05",
+    "name": "SUBARU FORESTER (SG_) 2.0 AWD (SG5)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16999",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo AWD (SG5)",
+    "from": "2002/02",
+    "to": "2005/05",
+    "name": "SUBARU FORESTER (SG_) 2.0 S Turbo AWD (SG5)",
+    "engineCodes": "EJ205",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19156",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.0 X AWD (SG5)",
+    "from": "2005/06",
+    "to": "2008/05",
+    "name": "SUBARU FORESTER (SG_) 2.0 X AWD (SG5)",
+    "engineCodes": "EJ204",
+    "kw": "116",
+    "hp": "158",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_29590",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SG9)",
+    "from": "2005/06",
+    "to": "2008/05",
+    "name": "SUBARU FORESTER (SG_) 2.5 AWD (SG9)",
+    "engineCodes": "EJ253",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_18429",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SG9)",
+    "from": "2003/12",
+    "to": "2005/05",
+    "name": "SUBARU FORESTER (SG_) 2.5 AWD (SG9)",
+    "engineCodes": "EJ257",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19157",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SG_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fe4cxp9dguwqcypijmws.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SG9, S11SG, S12SH)",
+    "from": "2005/06",
+    "to": "2008/05",
+    "name": "SUBARU FORESTER (SG_) 2.5 AWD (SG9, S11SG, S12SH)",
+    "engineCodes": "EJ255",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30814",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SH5)",
+    "from": "2008/01",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.0 AWD (SH5)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9777",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SHJ)",
+    "from": "2010/01",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SH_) 2.0 AWD (SHJ)",
+    "engineCodes": "FB20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30815",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (SHH, SHD, SHN)",
+    "from": "2008/09",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.0 D AWD (SHH, SHD, SHN)",
+    "engineCodes": "EE20Z",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9778",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SH9)",
+    "from": "2009/01",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.5 AWD (SH9)",
+    "engineCodes": "EJ25",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30816",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SH9)",
+    "from": "2008/06",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.5 AWD (SH9)",
+    "engineCodes": "EJ255",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_59877",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SHM)",
+    "from": "2011/03",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.5 AWD (SHM)",
+    "engineCodes": "FB25",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_56207",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SH_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x0tw3gher2io62vcgpdi.png"
+        }
+      }
+    },
+    "model": "2.5 Turbo AWD (SH9)",
+    "from": "2011/02",
+    "to": "2013/09",
+    "name": "SUBARU FORESTER (SH_) 2.5 Turbo AWD (SH9)",
+    "engineCodes": "EJ255",
+    "kw": "193",
+    "hp": "262",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_58701",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kt8obdsvpssdfumqyvha.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (SJD)",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SJ_) 2.0 D AWD (SJD)",
+    "engineCodes": "EE20Z",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_58700",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kt8obdsvpssdfumqyvha.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (SJ5)",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SJ_) 2.0 i AWD (SJ5)",
+    "engineCodes": "FB20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_58702",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kt8obdsvpssdfumqyvha.png"
+        }
+      }
+    },
+    "model": "2.0 XT AWD (SJG)",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SJ_) 2.0 XT AWD (SJG)",
+    "engineCodes": "FA20",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120784",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kt8obdsvpssdfumqyvha.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SJ9)",
+    "from": "2012/11",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SJ_) 2.5 AWD (SJ9)",
+    "engineCodes": "FB25",
+    "kw": "126",
+    "hp": "171",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_135022",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v8uhonpw76wpblpitomh.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (SK7)",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SK_) 2.0 AWD (SK7)",
+    "engineCodes": "FB20C, FB20D",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_131840",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v8uhonpw76wpblpitomh.png"
+        }
+      }
+    },
+    "model": "2.0 e-Boxer Hybrid AWD (SKE)",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SK_) 2.0 e-Boxer Hybrid AWD (SKE)",
+    "engineCodes": "FB20X",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134484",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v8uhonpw76wpblpitomh.png"
+        }
+      }
+    },
+    "model": "2.0 e-Boxer Hybrid AWD (SKE)",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SK_) 2.0 e-Boxer Hybrid AWD (SKE)",
+    "engineCodes": "FB20X",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_131841",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v8uhonpw76wpblpitomh.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (SK9)",
+    "from": "2018/04",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SK_) 2.5 AWD (SK9)",
+    "engineCodes": "FB25C, FB25D",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160331",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "FORESTER",
+    "series": {
+      "title": "FORESTER (SL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 i e-BOXER AWD (SLE)",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "SUBARU FORESTER (SL_) 2.0 i e-BOXER AWD (SLE)",
+    "engineCodes": "FB20W",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_8839",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Coupe (GFC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aofozhtyohyrot8wnkjs.png"
+        }
+      }
+    },
+    "model": "1.6 AWD (GC4)",
+    "from": "1996/12",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Coupe (GFC) 1.6 AWD (GC4)",
+    "engineCodes": "EJ161",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8838",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Coupe (GFC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aofozhtyohyrot8wnkjs.png"
+        }
+      }
+    },
+    "model": "1.6 (GC4)",
+    "from": "1996/12",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Coupe (GFC) 1.6 (GC4)",
+    "engineCodes": "EJ161, EJ16E",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_5352",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Coupe (GFC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aofozhtyohyrot8wnkjs.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (GC8)",
+    "from": "1995/12",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Coupe (GFC) 2.0 AWD (GC8)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_8840",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Coupe (GFC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/aofozhtyohyrot8wnkjs.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo AWD (GC8)",
+    "from": "1996/12",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Coupe (GFC) 2.0 Turbo AWD (GC8)",
+    "engineCodes": "EJ20G",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4435",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GF4)",
+    "from": "1992/08",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 1.6 i AWD (GF4)",
+    "engineCodes": "EJ16",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11502",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GF4)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 1.6 i AWD (GF4)",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11412",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "1.6 i (GF3)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 1.6 i (GF3)",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4438",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "1.8 i AWD (GF6)",
+    "from": "1992/08",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 1.8 i AWD (GF6)",
+    "engineCodes": "EJ18",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_27872",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "1.8 i (GF5)",
+    "from": "1995/11",
+    "to": "1996/06",
+    "name": "SUBARU IMPREZA Estate (GF) 1.8 i (GF5)",
+    "engineCodes": "EJ18E",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11500",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.0 i 16V AWD (GF8)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 2.0 i 16V AWD (GF8)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14204",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GF8)",
+    "from": "1995/12",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 2.0 i AWD (GF8)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23669",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.0 i (GF8)",
+    "from": "1998/09",
+    "to": "2000/09",
+    "name": "SUBARU IMPREZA Estate (GF) 2.0 i (GF8)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4442",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.0 i Turbo AWD (GF8)",
+    "from": "1994/03",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 2.0 i Turbo AWD (GF8)",
+    "engineCodes": "EJ20 (Turbo), EJ20G",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11501",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo GT AWD (GF8)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Estate (GF) 2.0 Turbo GT AWD (GF8)",
+    "engineCodes": "EJ205",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_49002",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.2 AWD",
+    "from": "1994/09",
+    "to": "1998/12",
+    "name": "SUBARU IMPREZA Estate (GF) 2.2 AWD",
+    "engineCodes": "EJ22E",
+    "kw": "101",
+    "hp": "137",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20617",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmnr1dbo3psbhqgvfk33.png"
+        }
+      }
+    },
+    "model": "2.2 GX AWD",
+    "from": "1995/11",
+    "to": "1998/08",
+    "name": "SUBARU IMPREZA Estate (GF) 2.2 GX AWD",
+    "engineCodes": "EJ22",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19882",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "1.5 AWD (GG3)",
+    "from": "2006/05",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Estate (GG) 1.5 AWD (GG3)",
+    "engineCodes": "EL15",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_134081",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/10",
+    "to": "2006/09",
+    "name": "SUBARU IMPREZA Estate (GG) 1.6",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15433",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "1.6 AWD",
+    "from": "2000/12",
+    "to": "2006/09",
+    "name": "SUBARU IMPREZA Estate (GG) 1.6 AWD",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15434",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (GG9)",
+    "from": "2000/12",
+    "to": "2007/12",
+    "name": "SUBARU IMPREZA Estate (GG) 2.0 AWD (GG9)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19154",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.0 i R AWD (GG9)",
+    "from": "2000/12",
+    "to": "2007/06",
+    "name": "SUBARU IMPREZA Estate (GG) 2.0 i R AWD (GG9)",
+    "engineCodes": "EJ20, EJ204",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15437",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo AWD (GGA)",
+    "from": "2000/12",
+    "to": "2005/12",
+    "name": "SUBARU IMPREZA Estate (GG) 2.0 Turbo AWD (GGA)",
+    "engineCodes": "EJ205",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17196",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.0 WRX Turbo AWD (GGA)",
+    "from": "2002/12",
+    "to": "2006/09",
+    "name": "SUBARU IMPREZA Estate (GG) 2.0 WRX Turbo AWD (GGA)",
+    "engineCodes": "EJ205",
+    "kw": "165",
+    "hp": "225",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_24627",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.5 AWD",
+    "from": "2005/10",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Estate (GG) 2.5 AWD",
+    "engineCodes": "EJ257",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19155",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Estate (GG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vxuquryi7ru3kxqbgwqp.png"
+        }
+      }
+    },
+    "model": "2.5 WRX AWD (GGG)",
+    "from": "2005/09",
+    "to": "2008/12",
+    "name": "SUBARU IMPREZA Estate (GG) 2.5 WRX AWD (GGG)",
+    "engineCodes": "EJ255",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59425",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a2bqdtrnw5icu3vkllvn.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD",
+    "from": "2012/06",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GP_) 1.6 i AWD",
+    "engineCodes": "FB16B",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124369",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a2bqdtrnw5icu3vkllvn.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GP3)",
+    "from": "2011/12",
+    "to": "2016/10",
+    "name": "SUBARU IMPREZA Hatchback (GP_) 1.6 i AWD (GP3)",
+    "engineCodes": "FB16",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1599",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_59424",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a2bqdtrnw5icu3vkllvn.png"
+        }
+      }
+    },
+    "model": "1.6 i (GP2)",
+    "from": "2012/06",
+    "to": "2016/09",
+    "name": "SUBARU IMPREZA Hatchback (GP_) 1.6 i (GP2)",
+    "engineCodes": "FB16A, FB16B",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_112816",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/a2bqdtrnw5icu3vkllvn.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (GP7)",
+    "from": "2012/01",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GP_) 2.0 AWD (GP7)",
+    "engineCodes": "FB20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31647",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "1.5 AWD",
+    "from": "2008/09",
+    "to": "2011/12",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 1.5 AWD",
+    "engineCodes": "EL154",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_30355",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "1.5 AWD (GH3)",
+    "from": "2008/02",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 1.5 AWD (GH3)",
+    "engineCodes": "EL15",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_134025",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "1.5 BiFuel AWD",
+    "from": "2010/01",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 1.5 BiFuel AWD",
+    "engineCodes": "EL154",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_28273",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "1.5 F (GH2)",
+    "from": "2007/09",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 1.5 F (GH2)",
+    "engineCodes": "EL15",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26156",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2011/01",
+    "to": "2011/12",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.0 D AWD",
+    "engineCodes": "EE20Z",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_30897",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2009/01",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.0 D AWD",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_29730",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.0 R AWD (GH7)",
+    "from": "2008/01",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.0 R AWD (GH7)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_134073",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.0 R BiFuel AWD",
+    "from": "2009/01",
+    "to": "2012/03",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.0 R BiFuel AWD",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_29731",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (GHE)",
+    "from": "2008/01",
+    "to": "2011/09",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.5 AWD (GHE)",
+    "engineCodes": "EJ255",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_55259",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.5 WRX SE AWD (GRE)",
+    "from": "2010/07",
+    "to": "2013/08",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.5 WRX SE AWD (GRE)",
+    "engineCodes": "EJ255",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_55264",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.5 WRX STI AWD",
+    "from": "2012/06",
+    "to": "2013/08",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.5 WRX STI AWD",
+    "engineCodes": "EJ257",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_29732",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GR, GH, G3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zi5f3trsco0qyl80iukg.png"
+        }
+      }
+    },
+    "model": "2.5 WRX STi AWD (GRF)",
+    "from": "2008/01",
+    "to": "2013/08",
+    "name": "SUBARU IMPREZA Hatchback (GR, GH, G3) 2.5 WRX STi AWD (GRF)",
+    "engineCodes": "EJ257",
+    "kw": "221",
+    "hp": "301",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_130294",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftrpkijad9aldp8da96y.png"
+        }
+      }
+    },
+    "model": "1.6 i (GT3)",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GT_) 1.6 i (GT3)",
+    "engineCodes": "FB16A",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_147445",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftrpkijad9aldp8da96y.png"
+        }
+      }
+    },
+    "model": "2.0 e-BOXER Hybrid (GTE)",
+    "from": "2019/10",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GT_) 2.0 e-BOXER Hybrid (GTE)",
+    "engineCodes": "FB20W",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127130",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GT_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ftrpkijad9aldp8da96y.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GT7)",
+    "from": "2016/10",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GT_) 2.0 i AWD (GT7)",
+    "engineCodes": "FB20C",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_800248",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Hatchback (GU_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 e-BOXER Hybrid AWD",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Hatchback (GU_) 2.0 e-BOXER Hybrid AWD",
+    "engineCodes": "FB20W",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4432",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GC4)",
+    "from": "1992/08",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.6 i AWD (GC4)",
+    "engineCodes": "EJ16",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11499",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GC4)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.6 i AWD (GC4)",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8837",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.6 i (GC3)",
+    "from": "1992/08",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.6 i (GC3)",
+    "engineCodes": "EJ16",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11411",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.6 i (GC3)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.6 i (GC3)",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4434",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.8 i AWD (GC6)",
+    "from": "1992/08",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.8 i AWD (GC6)",
+    "engineCodes": "EJ18, EJ18E",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_23583",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "1.8 i (GC5)",
+    "from": "1995/11",
+    "to": "1996/06",
+    "name": "SUBARU IMPREZA Saloon (GC) 1.8 i (GC5)",
+    "engineCodes": "EJ18E",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5353",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GC8)",
+    "from": "1995/10",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 2.0 i AWD (GC8)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11413",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GC8)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 2.0 i AWD (GC8)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4441",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo GT AWD (GC8)",
+    "from": "1994/03",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 2.0 Turbo GT AWD (GC8)",
+    "engineCodes": "EJ20 (Turbo), EJ20G",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11414",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9l9bskfy4busauahrcb.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo GT AWD (GC8)",
+    "from": "1998/06",
+    "to": "2000/12",
+    "name": "SUBARU IMPREZA Saloon (GC) 2.0 Turbo GT AWD (GC8)",
+    "engineCodes": "EJ205",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19880",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "1.5 AWD (GD3)",
+    "from": "2006/05",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Saloon (GD) 1.5 AWD (GD3)",
+    "engineCodes": "EL15",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15432",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "1.6 AWD (GD5)",
+    "from": "2000/12",
+    "to": "2009/06",
+    "name": "SUBARU IMPREZA Saloon (GD) 1.6 AWD (GD5)",
+    "engineCodes": "EJ161",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24621",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (GDA)",
+    "from": "2005/10",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 AWD (GDA)",
+    "engineCodes": "EJ20 (Turbo)",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15435",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GD9)",
+    "from": "2000/12",
+    "to": "2009/06",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 i AWD (GD9)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19151",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 i R AWD (GD9)",
+    "from": "2005/09",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 i R AWD (GD9)",
+    "engineCodes": "EJ204",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_29584",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 i WRX AWD (GDA)",
+    "from": "2002/12",
+    "to": "2005/09",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 i WRX AWD (GDA)",
+    "engineCodes": "EJ205",
+    "kw": "168",
+    "hp": "228",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16316",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 WRX STi AWD (GDB)",
+    "from": "2001/11",
+    "to": "2005/07",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 WRX STi AWD (GDB)",
+    "engineCodes": "EJ207",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15436",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 WRX Turbo AWD (GDA)",
+    "from": "2000/12",
+    "to": "2005/12",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 WRX Turbo AWD (GDA)",
+    "engineCodes": "EJ205",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17195",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.0 WRX Turbo AWD (GDA)",
+    "from": "2002/12",
+    "to": "2007/03",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.0 WRX Turbo AWD (GDA)",
+    "engineCodes": "EJ205",
+    "kw": "165",
+    "hp": "225",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19152",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.5 i WRX AWD (GDG)",
+    "from": "2005/09",
+    "to": "2008/12",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.5 i WRX AWD (GDG)",
+    "engineCodes": "EJ255",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19153",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yzfybhuy6mtu1m305zxh.png"
+        }
+      }
+    },
+    "model": "2.5 WRX STi AWD (GDF)",
+    "from": "2005/09",
+    "to": "2007/12",
+    "name": "SUBARU IMPREZA Saloon (GD) 2.5 WRX STi AWD (GDF)",
+    "engineCodes": "EJ257",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_55262",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GE, GV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cztiey6ozaiu8obfdpy3.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GE7)",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Saloon (GE, GV) 2.0 i AWD (GE7)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_121931",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GE, GV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cztiey6ozaiu8obfdpy3.png"
+        }
+      }
+    },
+    "model": "2.5 AWD",
+    "from": "2008/08",
+    "to": "2010/10",
+    "name": "SUBARU IMPREZA Saloon (GE, GV) 2.5 AWD",
+    "engineCodes": "EJ25",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_105613",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GE, GV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cztiey6ozaiu8obfdpy3.png"
+        }
+      }
+    },
+    "model": "2.5 AWD",
+    "from": "2007/07",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Saloon (GE, GV) 2.5 AWD",
+    "engineCodes": "EJ255, EJ257",
+    "kw": "199",
+    "hp": "270",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_56222",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GE, GV)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cztiey6ozaiu8obfdpy3.png"
+        }
+      }
+    },
+    "model": "2.5 WRX STi AWD (GVF)",
+    "from": "2011/01",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Saloon (GE, GV) 2.5 WRX STi AWD (GVF)",
+    "engineCodes": "EJ257",
+    "kw": "221",
+    "hp": "301",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_112818",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gpgefsbvnpurxekchblf.png"
+        }
+      }
+    },
+    "model": "1.6 AWD (GJ3)",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "SUBARU IMPREZA Saloon (GJ_) 1.6 AWD (GJ3)",
+    "engineCodes": "FB16",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1599",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133965",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "IMPREZA",
+    "series": {
+      "title": "IMPREZA Saloon (GJ_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gpgefsbvnpurxekchblf.png"
+        }
+      }
+    },
+    "model": "1.6 AWD (GJ3)",
+    "from": "2012/06",
+    "to": "2016/09",
+    "name": "SUBARU IMPREZA Saloon (GJ_) 1.6 AWD (GJ3)",
+    "engineCodes": "FB16A, FB16B",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4410",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1000 4WD (KAD-A)",
+    "from": "1987/05",
+    "to": "1994/11",
+    "name": "SUBARU JUSTY I (KAD) 1000 4WD (KAD-A)",
+    "engineCodes": "EF10",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "997",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4407",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1000 4WD (KAD-A)",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU JUSTY I (KAD) 1000 4WD (KAD-A)",
+    "engineCodes": "EF10",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "997",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4409",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1000 (KA5)",
+    "from": "1987/05",
+    "to": "1995/10",
+    "name": "SUBARU JUSTY I (KAD) 1000 (KA5)",
+    "engineCodes": "EF10",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "997",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4403",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1000 (KA5)",
+    "from": "1984/11",
+    "to": "1989/06",
+    "name": "SUBARU JUSTY I (KAD) 1000 (KA5)",
+    "engineCodes": "EF10",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "997",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4414",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1200 4WD (KA8)",
+    "from": "1986/10",
+    "to": "1990/12",
+    "name": "SUBARU JUSTY I (KAD) 1200 4WD (KA8)",
+    "engineCodes": "EF12",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1190",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4413",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1200 4WD (KA8)",
+    "from": "1990/10",
+    "to": "1996/04",
+    "name": "SUBARU JUSTY I (KAD) 1200 4WD (KA8)",
+    "engineCodes": "EF12E",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1190",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4412",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1200 4WD (KAD-A)",
+    "from": "1987/05",
+    "to": "1991/05",
+    "name": "SUBARU JUSTY I (KAD) 1200 4WD (KAD-A)",
+    "engineCodes": "EF12",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1190",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4411",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I (KAD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/njnuuyu7slrsiijynkoz.png"
+        }
+      }
+    },
+    "model": "1200 (KA7)",
+    "from": "1987/05",
+    "to": "1995/10",
+    "name": "SUBARU JUSTY I (KAD) 1200 (KA7)",
+    "engineCodes": "EF12",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1190",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132400",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY I Hatchback Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.2 (J12K)",
+    "from": "1986/06",
+    "to": "1994/12",
+    "name": "SUBARU JUSTY I Hatchback Van 1.2 (J12K)",
+    "engineCodes": "EF12",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1189",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback Van"
+  },
+  {
+    "code": "CAR_15954",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY II (JMA, MS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qc5vpc4simp5d0wfqy7m.png"
+        }
+      }
+    },
+    "model": "1.3 4x4",
+    "from": "2001/04",
+    "to": "2003/11",
+    "name": "SUBARU JUSTY II (JMA, MS) 1.3 4x4",
+    "engineCodes": "G13BB",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5214",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY II (JMA, MS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qc5vpc4simp5d0wfqy7m.png"
+        }
+      }
+    },
+    "model": "1.3 GX 4x4",
+    "from": "1995/10",
+    "to": "2003/11",
+    "name": "SUBARU JUSTY II (JMA, MS) 1.3 GX 4x4",
+    "engineCodes": "EF13",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17656",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY III (G3X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v4qgftzqd8x2pzi0jfso.png"
+        }
+      }
+    },
+    "model": "1.3 AWD (G3X413)",
+    "from": "2003/09",
+    "to": "n/a",
+    "name": "SUBARU JUSTY III (G3X) 1.3 AWD (G3X413)",
+    "engineCodes": "M13A",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1328",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_17657",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY III (G3X)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v4qgftzqd8x2pzi0jfso.png"
+        }
+      }
+    },
+    "model": "1.5 AWD (G3X413)",
+    "from": "2003/09",
+    "to": "n/a",
+    "name": "SUBARU JUSTY III (G3X) 1.5 AWD (G3X413)",
+    "engineCodes": "M15A",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1490",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_30436",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "JUSTY",
+    "series": {
+      "title": "JUSTY IV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ohttyv50oy2dhu0hyyx8.png"
+        }
+      }
+    },
+    "model": "1.0 (M300)",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "SUBARU JUSTY IV 1.0 (M300)",
+    "engineCodes": "1KR-FE",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_20425",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1989/05",
+    "to": "1993/12",
+    "name": "SUBARU LEGACY I (BC) 1.6",
+    "engineCodes": "EJ16",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4420",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1800 4WD (BC3)",
+    "from": "1989/01",
+    "to": "1991/09",
+    "name": "SUBARU LEGACY I (BC) 1800 4WD (BC3)",
+    "engineCodes": "EJ18 SPI",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13285",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1800 (BC2)",
+    "from": "1989/01",
+    "to": "1993/12",
+    "name": "SUBARU LEGACY I (BC) 1800 (BC2)",
+    "engineCodes": "EJ18 SPI",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4421",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2000 4WD (BC5)",
+    "from": "1991/08",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I (BC) 2000 4WD (BC5)",
+    "engineCodes": "EJ20 EMPI",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4423",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2000 Turbo 4WD (BC5)",
+    "from": "1992/05",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I (BC) 2000 Turbo 4WD (BC5)",
+    "engineCodes": "EJ20-GN",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4422",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I (BC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2200 4WD (BC7)",
+    "from": "1989/01",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I (BC) 2200 4WD (BC7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4425",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "1800 4WD (BF3)",
+    "from": "1989/01",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 1800 4WD (BF3)",
+    "engineCodes": "EJ18 SPI",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_13286",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "1800 (BF2)",
+    "from": "1989/01",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 1800 (BF2)",
+    "engineCodes": "EJ18 SPI",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1820",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4427",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "2000 4WD (BF5)",
+    "from": "1991/09",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 2000 4WD (BF5)",
+    "engineCodes": "EJ20 EMPI",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17550",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "2000 (BF5)",
+    "from": "1991/09",
+    "to": "1993/12",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 2000 (BF5)",
+    "engineCodes": "EJ20 EMPI",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4428",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "2000 Turbo Super 4WD (BF5)",
+    "from": "1992/05",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 2000 Turbo Super 4WD (BF5)",
+    "engineCodes": "EJ20-GN",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4429",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY I Estate (BC, BF, BJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ax94qauku4fvl6zd1f07.png"
+        }
+      }
+    },
+    "model": "2200 Super 4WD (BF7)",
+    "from": "1989/01",
+    "to": "1994/07",
+    "name": "SUBARU LEGACY I Estate (BC, BF, BJ) 2200 Super 4WD (BF7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4444",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II (BD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6utmgwxbeskcdmjycvk.png"
+        }
+      }
+    },
+    "model": "2.0 i 4WD (BD5)",
+    "from": "1994/09",
+    "to": "1999/03",
+    "name": "SUBARU LEGACY II (BD) 2.0 i 4WD (BD5)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4443",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II (BD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6utmgwxbeskcdmjycvk.png"
+        }
+      }
+    },
+    "model": "2.0 i (BD4)",
+    "from": "1994/09",
+    "to": "1999/03",
+    "name": "SUBARU LEGACY II (BD) 2.0 i (BD4)",
+    "engineCodes": "EJ20E",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4445",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II (BD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6utmgwxbeskcdmjycvk.png"
+        }
+      }
+    },
+    "model": "2.2 i 4WD (BD7)",
+    "from": "1994/09",
+    "to": "1999/03",
+    "name": "SUBARU LEGACY II (BD) 2.2 i 4WD (BD7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10721",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II (BD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6utmgwxbeskcdmjycvk.png"
+        }
+      }
+    },
+    "model": "2.2 i 4WD (BD7)",
+    "from": "1996/06",
+    "to": "1999/03",
+    "name": "SUBARU LEGACY II (BD) 2.2 i 4WD (BD7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9387",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II (BD)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i6utmgwxbeskcdmjycvk.png"
+        }
+      }
+    },
+    "model": "2.5 i 4WD (BD9)",
+    "from": "1996/06",
+    "to": "1999/03",
+    "name": "SUBARU LEGACY II (BD) 2.5 i 4WD (BD9)",
+    "engineCodes": "EJ25D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4447",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II Estate (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/llefxippblh624n0aldl.png"
+        }
+      }
+    },
+    "model": "2.0 i 4WD (BG5)",
+    "from": "1994/09",
+    "to": "1998/11",
+    "name": "SUBARU LEGACY II Estate (BG) 2.0 i 4WD (BG5)",
+    "engineCodes": "EJ201, EJ20E",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4446",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II Estate (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/llefxippblh624n0aldl.png"
+        }
+      }
+    },
+    "model": "2.0 i (BG4)",
+    "from": "1994/09",
+    "to": "1998/11",
+    "name": "SUBARU LEGACY II Estate (BG) 2.0 i (BG4)",
+    "engineCodes": "EJ20 EMPI",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4448",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II Estate (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/llefxippblh624n0aldl.png"
+        }
+      }
+    },
+    "model": "2.2 i 4WD (BG7)",
+    "from": "1994/02",
+    "to": "1998/12",
+    "name": "SUBARU LEGACY II Estate (BG) 2.2 i 4WD (BG7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_10722",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II Estate (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/llefxippblh624n0aldl.png"
+        }
+      }
+    },
+    "model": "2.2 i 4WD (BG7)",
+    "from": "1996/06",
+    "to": "1998/11",
+    "name": "SUBARU LEGACY II Estate (BG) 2.2 i 4WD (BG7)",
+    "engineCodes": "EJ22 EMPI",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "2212",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9388",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY II Estate (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/llefxippblh624n0aldl.png"
+        }
+      }
+    },
+    "model": "2.5 i 4WD (BG9)",
+    "from": "1996/06",
+    "to": "1998/11",
+    "name": "SUBARU LEGACY II Estate (BG) 2.5 i 4WD (BG9)",
+    "engineCodes": "EJ25D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11248",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY III (BE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzayoxuiftaagbabdzsd.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BE5)",
+    "from": "1999/04",
+    "to": "2003/08",
+    "name": "SUBARU LEGACY III (BE) 2.0 AWD (BE5)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11345",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY III (BE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzayoxuiftaagbabdzsd.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BE9)",
+    "from": "1998/10",
+    "to": "2003/08",
+    "name": "SUBARU LEGACY III (BE) 2.5 AWD (BE9)",
+    "engineCodes": "EJ25",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11246",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY III Estate (BH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fnyiklvs0olyfwcx0bzr.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BH5)",
+    "from": "1998/12",
+    "to": "2003/08",
+    "name": "SUBARU LEGACY III Estate (BH) 2.0 AWD (BH5)",
+    "engineCodes": "EJ201",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11245",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY III Estate (BH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fnyiklvs0olyfwcx0bzr.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BH9)",
+    "from": "1998/12",
+    "to": "2003/08",
+    "name": "SUBARU LEGACY III Estate (BH) 2.5 AWD (BH9)",
+    "engineCodes": "EJ25",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20701",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY III Estate (BH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fnyiklvs0olyfwcx0bzr.png"
+        }
+      }
+    },
+    "model": "3.0 H6 AWD (BHE)",
+    "from": "2000/08",
+    "to": "2003/08",
+    "name": "SUBARU LEGACY III Estate (BH) 3.0 H6 AWD (BHE)",
+    "engineCodes": "EZ30",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_126650",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.0 2WD",
+    "from": "2005/08",
+    "to": "2012/03",
+    "name": "SUBARU LEGACY IV (BL) 2.0 2WD",
+    "engineCodes": "EJ20Y",
+    "kw": "132",
+    "hp": "179",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17660",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BL5)",
+    "from": "2003/09",
+    "to": "2005/10",
+    "name": "SUBARU LEGACY IV (BL) 2.0 AWD (BL5)",
+    "engineCodes": "EJ202",
+    "kw": "101",
+    "hp": "138",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28382",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BL5)",
+    "from": "2005/06",
+    "to": "2009/04",
+    "name": "SUBARU LEGACY IV (BL) 2.0 AWD (BL5)",
+    "engineCodes": "EJ204",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30819",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BLD)",
+    "from": "2008/02",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV (BL) 2.0 D AWD (BLD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30818",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.0 R AWD (BL5)",
+    "from": "2007/09",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV (BL) 2.0 R AWD (BL5)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17663",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BL9)",
+    "from": "2003/09",
+    "to": "2009/04",
+    "name": "SUBARU LEGACY IV (BL) 2.5 AWD (BL9)",
+    "engineCodes": "EJ25",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30820",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BL9)",
+    "from": "2007/09",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV (BL) 2.5 i AWD (BL9)",
+    "engineCodes": "EJ25",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17664",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV (BL)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/p8nmxsffrzz7tppjdo95.png"
+        }
+      }
+    },
+    "model": "3.0 R AWD (BLE, B13)",
+    "from": "2003/09",
+    "to": "2009/08",
+    "name": "SUBARU LEGACY IV (BL) 3.0 R AWD (BLE, B13)",
+    "engineCodes": "EZ30",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17661",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BP5)",
+    "from": "2003/09",
+    "to": "2005/10",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.0 AWD (BP5)",
+    "engineCodes": "EJ202",
+    "kw": "101",
+    "hp": "138",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20884",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.0 AWD (BP5)",
+    "from": "2005/06",
+    "to": "2009/04",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.0 AWD (BP5)",
+    "engineCodes": "EJ204",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30435",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BPD)",
+    "from": "2008/02",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.0 D AWD (BPD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30817",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.0 R AWD (BP5)",
+    "from": "2007/09",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.0 R AWD (BP5)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17662",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BP9)",
+    "from": "2003/09",
+    "to": "2009/04",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.5 AWD (BP9)",
+    "engineCodes": "EJ25",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30432",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BP9)",
+    "from": "2008/01",
+    "to": "2009/12",
+    "name": "SUBARU LEGACY IV Estate (BP) 2.5 i AWD (BP9)",
+    "engineCodes": "EJ25",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17665",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY IV Estate (BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jyozwmrdxwl86wmik16n.png"
+        }
+      }
+    },
+    "model": "3.0 R AWD (BPE)",
+    "from": "2003/09",
+    "to": "2009/08",
+    "name": "SUBARU LEGACY IV Estate (BP) 3.0 R AWD (BPE)",
+    "engineCodes": "EZ30",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30689",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY OUTBACK (BG)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dgo33statix5aq4q2wrl.png"
+        }
+      }
+    },
+    "model": "2.5 (BG9)",
+    "from": "1996/01",
+    "to": "1999/12",
+    "name": "SUBARU LEGACY OUTBACK (BG) 2.5 (BG9)",
+    "engineCodes": "EJ25D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32126",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V (BM)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndqv4m4m4ajwlod5bvrl.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BMD)",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V (BM) 2.0 D AWD (BMD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32124",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V (BM)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndqv4m4m4ajwlod5bvrl.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (BM5)",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V (BM) 2.0 i AWD (BM5)",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_118770",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V (BM)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndqv4m4m4ajwlod5bvrl.png"
+        }
+      }
+    },
+    "model": "2.0 i LPG AWD",
+    "from": "2009/09",
+    "to": "2011/12",
+    "name": "SUBARU LEGACY V (BM) 2.0 i LPG AWD",
+    "engineCodes": "EJ204",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33693",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V (BM)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndqv4m4m4ajwlod5bvrl.png"
+        }
+      }
+    },
+    "model": "2.5 GT AWD (BM9)",
+    "from": "2010/07",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V (BM) 2.5 GT AWD (BM9)",
+    "engineCodes": "EJ255",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32125",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V (BM)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ndqv4m4m4ajwlod5bvrl.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BM9)",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V (BM) 2.5 i AWD (BM9)",
+    "engineCodes": "EJ253",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26741",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2013/01",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.0 D AWD",
+    "engineCodes": "EE20, EE20Z",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32127",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BRD)",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.0 D AWD (BRD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32128",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.0 i AWD",
+    "engineCodes": "EJ204",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_120299",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD",
+    "from": "2012/06",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.0 i AWD",
+    "engineCodes": "FB20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_33694",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.5 GT AWD (BR9)",
+    "from": "2010/07",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.5 GT AWD (BR9)",
+    "engineCodes": "EJ255",
+    "kw": "195",
+    "hp": "265",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32129",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BR9)",
+    "from": "2009/09",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.5 i AWD (BR9)",
+    "engineCodes": "EJ253",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123659",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BR9)",
+    "from": "2009/05",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.5 i AWD (BR9)",
+    "engineCodes": "EJ25",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59427",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY V Estate (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqmhdbhr4xryfe1fgh0m.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BRM)",
+    "from": "2012/07",
+    "to": "2014/12",
+    "name": "SUBARU LEGACY V Estate (BR) 2.5 i AWD (BRM)",
+    "engineCodes": "FB25",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_112809",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY VI (BN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ekasjstvzehmhsnxmuf7.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BN9)",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "SUBARU LEGACY VI (BN) 2.5 i AWD (BN9)",
+    "engineCodes": "n/a",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_120853",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEGACY",
+    "series": {
+      "title": "LEGACY VI (BN)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ekasjstvzehmhsnxmuf7.png"
+        }
+      }
+    },
+    "model": "3.6 i AWD (BNF)",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "SUBARU LEGACY VI (BN) 3.6 i AWD (BNF)",
+    "engineCodes": "EZ36D",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_48935",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1986/09",
+    "to": "1987/12",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.6",
+    "engineCodes": "EA71",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_126085",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/06",
+    "to": "1986/07",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.6",
+    "engineCodes": "EA71",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_126074",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/03",
+    "to": "1992/12",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.6",
+    "engineCodes": "EA71",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_126124",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1985/06",
+    "to": "1986/07",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.8",
+    "engineCodes": "EA82",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_126129",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.8 4WD",
+    "from": "1987/01",
+    "to": "1992/01",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.8 4WD",
+    "engineCodes": "EA82",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_126109",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE / LOYALE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uvyabpwyhaqexdorzu5f.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo 4WD",
+    "from": "1985/06",
+    "to": "1989/10",
+    "name": "SUBARU LEONE / LOYALE Coupe 1.8 Turbo 4WD",
+    "engineCodes": "EA82T",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_24185",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xkj3dipvzx0h2xuxjyvp.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1985/01",
+    "to": "1989/12",
+    "name": "SUBARU LEONE Hatchback 1800 4WD",
+    "engineCodes": "EA82",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10783",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II (AB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxvyjvrku4erck2b3vsi.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II (AB) 1300",
+    "engineCodes": "EA65",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10789",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II (AB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxvyjvrku4erck2b3vsi.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II (AB) 1600",
+    "engineCodes": "EA71",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4363",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II (AB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxvyjvrku4erck2b3vsi.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II (AB) 1800 4WD",
+    "engineCodes": "EA81",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4364",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II (AB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxvyjvrku4erck2b3vsi.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II (AB) 1800 4WD",
+    "engineCodes": "EA81",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10784",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Estate 1300",
+    "engineCodes": "EA65",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_48959",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1978/09",
+    "to": "1980/12",
+    "name": "SUBARU LEONE II Estate 1600",
+    "engineCodes": "EA71",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_10790",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Estate 1600",
+    "engineCodes": "EA71",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_13240",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1600 4WD",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Estate 1600 4WD",
+    "engineCodes": "EA71",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4370",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1800 4WD (AM)",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Estate 1800 4WD (AM)",
+    "engineCodes": "EA81",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4371",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/l21sjfv6klu5yuzkoueg.png"
+        }
+      }
+    },
+    "model": "1800 Super 4WD (AM, AJ)",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Estate 1800 Super 4WD (AM, AJ)",
+    "engineCodes": "EA81",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_10782",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6a4dmpqlgxj6tso98kq.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Hatchback 1300",
+    "engineCodes": "EA65",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10785",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6a4dmpqlgxj6tso98kq.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1979/03",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Hatchback 1600",
+    "engineCodes": "EA71",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4367",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6a4dmpqlgxj6tso98kq.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Hatchback 1800 4WD",
+    "engineCodes": "EA81",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4368",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE II Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6a4dmpqlgxj6tso98kq.png"
+        }
+      }
+    },
+    "model": "1800 Turismo 4WD",
+    "from": "1980/09",
+    "to": "1984/10",
+    "name": "SUBARU LEONE II Hatchback 1800 Turismo 4WD",
+    "engineCodes": "EA81",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_10791",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1984/11",
+    "to": "1991/09",
+    "name": "SUBARU LEONE III 1300",
+    "engineCodes": "EA65",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1298",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_10792",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1984/11",
+    "to": "1991/09",
+    "name": "SUBARU LEONE III 1600",
+    "engineCodes": "EA71",
+    "kw": "55",
+    "hp": "74",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9788",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1600 4WD",
+    "from": "1990/01",
+    "to": "1994/12",
+    "name": "SUBARU LEONE III 1600 4WD",
+    "engineCodes": "EA71",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9787",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1600 4WD",
+    "from": "1990/01",
+    "to": "1994/12",
+    "name": "SUBARU LEONE III 1600 4WD",
+    "engineCodes": "EA71",
+    "kw": "55",
+    "hp": "74",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_126114",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1984/11",
+    "to": "1989/12",
+    "name": "SUBARU LEONE III 1.8",
+    "engineCodes": "EA82",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27754",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1985/06",
+    "to": "1986/07",
+    "name": "SUBARU LEONE III 1.8",
+    "engineCodes": "EA82",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4381",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III 1800 4WD",
+    "engineCodes": "EA82",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4383",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1988/01",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III 1800 4WD",
+    "engineCodes": "EA82",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9240",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1988/01",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III 1800 4WD",
+    "engineCodes": "EA82T",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7679",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 Cat 4WD",
+    "from": "1986/07",
+    "to": "1991/09",
+    "name": "SUBARU LEONE III 1800 Cat 4WD",
+    "engineCodes": "EA82",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4384",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 Turbo 4WD",
+    "from": "1989/03",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III 1800 Turbo 4WD",
+    "engineCodes": "EA82T",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4387",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1800 Turbo 4WD",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III 1800 Turbo 4WD",
+    "engineCodes": "EA82T",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_132499",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1.8 4WD",
+    "from": "1987/03",
+    "to": "1989/12",
+    "name": "SUBARU LEONE III 1.8 4WD",
+    "engineCodes": "EA82",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20423",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwaeluqotntlq9vhr4qp.png"
+        }
+      }
+    },
+    "model": "1.8 GL",
+    "from": "1986/08",
+    "to": "1989/07",
+    "name": "SUBARU LEONE III 1.8 GL",
+    "engineCodes": "EA81",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_126073",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1985/03",
+    "to": "1992/12",
+    "name": "SUBARU LEONE III Estate 1600",
+    "engineCodes": "EA71",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9786",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1990/01",
+    "to": "1994/12",
+    "name": "SUBARU LEONE III Estate 1600",
+    "engineCodes": "EA71",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9785",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1600 4WD",
+    "from": "1987/01",
+    "to": "1989/01",
+    "name": "SUBARU LEONE III Estate 1600 4WD",
+    "engineCodes": "EA71",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9784",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1600 4WD",
+    "from": "1990/01",
+    "to": "1994/12",
+    "name": "SUBARU LEONE III Estate 1600 4WD",
+    "engineCodes": "EA71",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1595",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_126112",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800",
+    "from": "1985/06",
+    "to": "1987/07",
+    "name": "SUBARU LEONE III Estate 1800",
+    "engineCodes": "EA82",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4385",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III Estate 1800 4WD",
+    "engineCodes": "EA82",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4388",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1986/12",
+    "to": "1991/07",
+    "name": "SUBARU LEONE III Estate 1800 4WD",
+    "engineCodes": "EA82",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9241",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 4WD",
+    "from": "1986/08",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III Estate 1800 4WD",
+    "engineCodes": "EA82T",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4390",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 Super 4WD",
+    "from": "1989/03",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III Estate 1800 Super 4WD",
+    "engineCodes": "EA82T",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_7680",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 Super Catalytic-Conv 4WD",
+    "from": "1986/07",
+    "to": "1992/02",
+    "name": "SUBARU LEONE III Estate 1800 Super Catalytic-Conv 4WD",
+    "engineCodes": "EA82",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_4391",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEONE",
+    "series": {
+      "title": "LEONE III Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yyt9n04qedkslo5bkajj.png"
+        }
+      }
+    },
+    "model": "1800 Super Turbo 4WD",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU LEONE III Estate 1800 Super Turbo 4WD",
+    "engineCodes": "EA82T",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1781",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_112810",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEVORG",
+    "series": {
+      "title": "LEVORG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmsui8mrq3gmazvaulz1.png"
+        }
+      }
+    },
+    "model": "1.6 AWD (VM4)",
+    "from": "2015/09",
+    "to": "n/a",
+    "name": "SUBARU LEVORG 1.6 AWD (VM4)",
+    "engineCodes": "FB16",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1599",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_136236",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LEVORG",
+    "series": {
+      "title": "LEVORG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dmsui8mrq3gmazvaulz1.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "SUBARU LEVORG 2.0 AWD",
+    "engineCodes": "FB20A, FB20B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_700052",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LIBERO",
+    "series": {
+      "title": "LIBERO Bus (E10, E12)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqxvhvzfpwh7k3euzyhr.png"
+        }
+      }
+    },
+    "model": "0.7 (KR3)",
+    "from": "1983/10",
+    "to": "n/a",
+    "name": "SUBARU LIBERO Bus (E10, E12) 0.7 (KR3)",
+    "engineCodes": "n/a",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "665",
+    "liters": "0.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_4415",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LIBERO",
+    "series": {
+      "title": "LIBERO Bus (E10, E12)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqxvhvzfpwh7k3euzyhr.png"
+        }
+      }
+    },
+    "model": "1.0 4WD (E10, KJ6)",
+    "from": "1983/01",
+    "to": "1987/12",
+    "name": "SUBARU LIBERO Bus (E10, E12) 1.0 4WD (E10, KJ6)",
+    "engineCodes": "EF10",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "997",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_4416",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LIBERO",
+    "series": {
+      "title": "LIBERO Bus (E10, E12)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqxvhvzfpwh7k3euzyhr.png"
+        }
+      }
+    },
+    "model": "1.2 4WD (E12, KJ8)",
+    "from": "1986/08",
+    "to": "2000/02",
+    "name": "SUBARU LIBERO Bus (E10, E12) 1.2 4WD (E12, KJ8)",
+    "engineCodes": "EF12",
+    "kw": "38",
+    "hp": "52",
+    "ccm": "1190",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_4419",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "LIBERO",
+    "series": {
+      "title": "LIBERO Bus (E10, E12)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqxvhvzfpwh7k3euzyhr.png"
+        }
+      }
+    },
+    "model": "1.2 i 4WD (E12, FA)",
+    "from": "1991/08",
+    "to": "2000/02",
+    "name": "SUBARU LIBERO Bus (E10, E12) 1.2 i 4WD (E12, FA)",
+    "engineCodes": "EF12",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "1189",
+    "liters": "1.2",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Bus"
+  },
+  {
+    "code": "CAR_700053",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI JUMBO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mpguujznwed68elwn7ou.png"
+        }
+      }
+    },
+    "model": "0.8 (M80)",
+    "from": "1990/01",
+    "to": "n/a",
+    "name": "SUBARU MINI JUMBO 0.8 (M80)",
+    "engineCodes": "n/a",
+    "kw": "31",
+    "hp": "42",
+    "ccm": "758",
+    "liters": "0.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700055",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI JUMBO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mpguujznwed68elwn7ou.png"
+        }
+      }
+    },
+    "model": "700 (KF/KM)",
+    "from": "1982/01",
+    "to": "n/a",
+    "name": "SUBARU MINI JUMBO 700 (KF/KM)",
+    "engineCodes": "n/a",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "665",
+    "liters": "0.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700054",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI JUMBO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mpguujznwed68elwn7ou.png"
+        }
+      }
+    },
+    "model": "700 (M70)",
+    "from": "1987/11",
+    "to": "n/a",
+    "name": "SUBARU MINI JUMBO 700 (M70)",
+    "engineCodes": "n/a",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "665",
+    "liters": "0.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_16494",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BE, BH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tj41csh9xkkrqcelns7h.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BH9)",
+    "from": "2000/10",
+    "to": "2003/08",
+    "name": "SUBARU OUTBACK (BE, BH) 2.5 AWD (BH9)",
+    "engineCodes": "EJ25",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15502",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BE, BH)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tj41csh9xkkrqcelns7h.png"
+        }
+      }
+    },
+    "model": "3.0 H6 AWD (BHE)",
+    "from": "2000/10",
+    "to": "2003/08",
+    "name": "SUBARU OUTBACK (BE, BH) 3.0 H6 AWD (BHE)",
+    "engineCodes": "EZ30",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30719",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BL, BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q9mfv5fexfi4a95johrz.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BPD)",
+    "from": "2008/09",
+    "to": "2009/09",
+    "name": "SUBARU OUTBACK (BL, BP) 2.0 D AWD (BPD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17658",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BL, BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q9mfv5fexfi4a95johrz.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BP9)",
+    "from": "2003/11",
+    "to": "2009/09",
+    "name": "SUBARU OUTBACK (BL, BP) 2.5 AWD (BP9)",
+    "engineCodes": "EJ253",
+    "kw": "121",
+    "hp": "165",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30720",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BL, BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q9mfv5fexfi4a95johrz.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BP9)",
+    "from": "2008/09",
+    "to": "2009/09",
+    "name": "SUBARU OUTBACK (BL, BP) 2.5 AWD (BP9)",
+    "engineCodes": "EJ251, EJ253",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17659",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BL, BP)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q9mfv5fexfi4a95johrz.png"
+        }
+      }
+    },
+    "model": "3.0 AWD (BPE)",
+    "from": "2003/11",
+    "to": "2009/09",
+    "name": "SUBARU OUTBACK (BL, BP) 3.0 AWD (BPE)",
+    "engineCodes": "EZ30",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32121",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BRD)",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 2.0 D AWD (BRD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_55268",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD",
+    "from": "2012/09",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 2.5 i AWD",
+    "engineCodes": "EJ25",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_107443",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD",
+    "from": "2014/07",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 2.5 i AWD",
+    "engineCodes": "n/a",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32122",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BR9)",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 2.5 i AWD (BR9)",
+    "engineCodes": "EJ253",
+    "kw": "123",
+    "hp": "167",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59431",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "2.5 i AWD (BRM)",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 2.5 i AWD (BRM)",
+    "engineCodes": "FB25B",
+    "kw": "127",
+    "hp": "173",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_23836",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "3.6 AWD",
+    "from": "2011/06",
+    "to": "2014/12",
+    "name": "SUBARU OUTBACK (BR) 3.6 AWD",
+    "engineCodes": "EZ36D",
+    "kw": "183",
+    "hp": "249",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32123",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BR)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bo92vgkwdqmn0zrfna5z.png"
+        }
+      }
+    },
+    "model": "3.6 R AWD (BRF)",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BR) 3.6 R AWD (BRF)",
+    "engineCodes": "EZ36D",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_111688",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x4gpputxpjbgp8xvphyg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (BSD)",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BS) 2.0 D AWD (BSD)",
+    "engineCodes": "EE20Z",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_111683",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x4gpputxpjbgp8xvphyg.png"
+        }
+      }
+    },
+    "model": "2.5 AWD (BS9)",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BS) 2.5 AWD (BS9)",
+    "engineCodes": "FB25B, FB25Z",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_111686",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "OUTBACK",
+    "series": {
+      "title": "OUTBACK (BS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x4gpputxpjbgp8xvphyg.png"
+        }
+      }
+    },
+    "model": "3.6 AWD (BSF)",
+    "from": "2014/10",
+    "to": "n/a",
+    "name": "SUBARU OUTBACK (BS) 3.6 AWD (BSF)",
+    "engineCodes": "EZ36D",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14357",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "500 (K23)",
+    "from": "1976/08",
+    "to": "1977/08",
+    "name": "SUBARU REX I 500 (K23)",
+    "engineCodes": "EK22",
+    "kw": "23",
+    "hp": "31",
+    "ccm": "490",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14358",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550",
+    "from": "1981/08",
+    "to": "1987/06",
+    "name": "SUBARU REX II 550",
+    "engineCodes": "EK23",
+    "kw": "23",
+    "hp": "31",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14382",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550",
+    "from": "1987/06",
+    "to": "1989/06",
+    "name": "SUBARU REX II 550",
+    "engineCodes": "EK23 6V",
+    "kw": "26",
+    "hp": "35",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14361",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550 4WD",
+    "from": "1983/08",
+    "to": "1987/06",
+    "name": "SUBARU REX II 550 4WD",
+    "engineCodes": "EK23",
+    "kw": "23",
+    "hp": "31",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14383",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550 4WD",
+    "from": "1987/06",
+    "to": "1989/06",
+    "name": "SUBARU REX II 550 4WD",
+    "engineCodes": "EK23 6V",
+    "kw": "26",
+    "hp": "35",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14388",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550 Kompressor",
+    "from": "1988/08",
+    "to": "1989/06",
+    "name": "SUBARU REX II 550 Kompressor",
+    "engineCodes": "EK23 Super Charger",
+    "kw": "40",
+    "hp": "54",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14360",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "550 Turbo",
+    "from": "1984/07",
+    "to": "1987/06",
+    "name": "SUBARU REX II 550 Turbo",
+    "engineCodes": "n/a",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "544",
+    "liters": "0.5",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14359",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ak7feubf75desocdgpva.png"
+        }
+      }
+    },
+    "model": "700",
+    "from": "1982/08",
+    "to": "1989/06",
+    "name": "SUBARU REX II 700",
+    "engineCodes": "EK42",
+    "kw": "27",
+    "hp": "37",
+    "ccm": "665",
+    "liters": "0.7",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14389",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.5",
+    "from": "1989/06",
+    "to": "1990/07",
+    "name": "SUBARU REX III 0.5",
+    "engineCodes": "EN05",
+    "kw": "28",
+    "hp": "38",
+    "ccm": "547",
+    "liters": "0.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14390",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.5 4WD (KH2)",
+    "from": "1989/06",
+    "to": "1990/07",
+    "name": "SUBARU REX III 0.5 4WD (KH2)",
+    "engineCodes": "EN05",
+    "kw": "28",
+    "hp": "38",
+    "ccm": "547",
+    "liters": "0.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14392",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.5 Kompressor (KH1)",
+    "from": "1989/06",
+    "to": "1990/07",
+    "name": "SUBARU REX III 0.5 Kompressor (KH1)",
+    "engineCodes": "EN05",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "547",
+    "liters": "0.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14395",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.7 4WD (KH4)",
+    "from": "1990/07",
+    "to": "1992/03",
+    "name": "SUBARU REX III 0.7 4WD (KH4)",
+    "engineCodes": "EN07E",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "658",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14393",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.7 (KH3)",
+    "from": "1990/07",
+    "to": "1992/03",
+    "name": "SUBARU REX III 0.7 (KH3)",
+    "engineCodes": "EN07E",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "658",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14396",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.7 Kompressor 4WD (KH4)",
+    "from": "1990/07",
+    "to": "1992/02",
+    "name": "SUBARU REX III 0.7 Kompressor 4WD (KH4)",
+    "engineCodes": "EN07Z",
+    "kw": "47",
+    "hp": "64",
+    "ccm": "658",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14391",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "REX",
+    "series": {
+      "title": "REX III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ksblamp9e1zlqhqjpqri.png"
+        }
+      }
+    },
+    "model": "0.8 (KH5)",
+    "from": "1989/06",
+    "to": "1992/03",
+    "name": "SUBARU REX III 0.8 (KH5)",
+    "engineCodes": "EN08",
+    "kw": "31",
+    "hp": "42",
+    "ccm": "758",
+    "liters": "0.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_150178",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "SOLTERRA",
+    "series": {
+      "title": "SOLTERRA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvp6ngbwvfwor7wwhvde.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/06",
+    "to": "n/a",
+    "name": "SUBARU SOLTERRA EV",
+    "engineCodes": "n/a",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_4449",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "SVX",
+    "series": {
+      "title": "SVX (CX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zctdpoubkbpmcp6isqjg.png"
+        }
+      }
+    },
+    "model": "3.3 i 24V 4WD (CXW)",
+    "from": "1994/09",
+    "to": "1997/12",
+    "name": "SUBARU SVX (CX) 3.3 i 24V 4WD (CXW)",
+    "engineCodes": "EG33 DOHC",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "3319",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4430",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "SVX",
+    "series": {
+      "title": "SVX (CX)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zctdpoubkbpmcp6isqjg.png"
+        }
+      }
+    },
+    "model": "3.3 i 24V 4WD (CXW)",
+    "from": "1992/09",
+    "to": "1994/09",
+    "name": "SUBARU SVX (CX) 3.3 i 24V 4WD (CXW)",
+    "engineCodes": "EG33 DOHC",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "3319",
+    "liters": "3.3",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9792",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TREZIA",
+    "series": {
+      "title": "TREZIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fo0s1amzjmudabreifg7.png"
+        }
+      }
+    },
+    "model": "1.3 (NSP120X, NSP120L)",
+    "from": "2011/03",
+    "to": "n/a",
+    "name": "SUBARU TREZIA 1.3 (NSP120X, NSP120L)",
+    "engineCodes": "1NR-FE, 1NR-FKE",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1329",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9793",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TREZIA",
+    "series": {
+      "title": "TREZIA",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fo0s1amzjmudabreifg7.png"
+        }
+      }
+    },
+    "model": "1.4 D",
+    "from": "2011/03",
+    "to": "n/a",
+    "name": "SUBARU TREZIA 1.4 D",
+    "engineCodes": "1ND-TV",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1364",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18754",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TRIBECA",
+    "series": {
+      "title": "TRIBECA (B9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xk2bzrc8yqrtk9zggvtk.png"
+        }
+      }
+    },
+    "model": "3.0 (WXE)",
+    "from": "2005/01",
+    "to": "n/a",
+    "name": "SUBARU TRIBECA (B9) 3.0 (WXE)",
+    "engineCodes": "EZ30",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19878",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TRIBECA",
+    "series": {
+      "title": "TRIBECA (B9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xk2bzrc8yqrtk9zggvtk.png"
+        }
+      }
+    },
+    "model": "3.0 (WXE)",
+    "from": "2006/10",
+    "to": "n/a",
+    "name": "SUBARU TRIBECA (B9) 3.0 (WXE)",
+    "engineCodes": "EZ30",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "3000",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_55271",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TRIBECA",
+    "series": {
+      "title": "TRIBECA (B9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xk2bzrc8yqrtk9zggvtk.png"
+        }
+      }
+    },
+    "model": "3.6",
+    "from": "2009/09",
+    "to": "n/a",
+    "name": "SUBARU TRIBECA (B9) 3.6",
+    "engineCodes": "EZ36D",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_31385",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "TRIBECA",
+    "series": {
+      "title": "TRIBECA (B9)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xk2bzrc8yqrtk9zggvtk.png"
+        }
+      }
+    },
+    "model": "3.6 (WXF)",
+    "from": "2007/09",
+    "to": "n/a",
+    "name": "SUBARU TRIBECA (B9) 3.6 (WXF)",
+    "engineCodes": "EZ36D",
+    "kw": "190",
+    "hp": "258",
+    "ccm": "3630",
+    "liters": "3.6",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_9239",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "VIVIO",
+    "series": {
+      "title": "VIVIO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hwsrehpxjsuu6ubyfprj.png"
+        }
+      }
+    },
+    "model": "660 4WD (KK4, KW4)",
+    "from": "1992/03",
+    "to": "1995/10",
+    "name": "SUBARU VIVIO 660 4WD (KK4, KW4)",
+    "engineCodes": "EN07E",
+    "kw": "32",
+    "hp": "44",
+    "ccm": "658",
+    "liters": "0.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_100922",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "WRX",
+    "series": {
+      "title": "WRX Saloon (GJ)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iifyphr8y2joxelxsr7f.png"
+        }
+      }
+    },
+    "model": "STi 2.5 AWD",
+    "from": "2014/06",
+    "to": "n/a",
+    "name": "SUBARU WRX Saloon (GJ) STi 2.5 AWD",
+    "engineCodes": "EJ257",
+    "kw": "221",
+    "hp": "301",
+    "ccm": "2457",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4395",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XT",
+    "series": {
+      "title": "XT Coupe (XT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n6lrhwbxkjg91xtile6a.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo 4WD (AX7)",
+    "from": "1988/01",
+    "to": "1990/12",
+    "name": "SUBARU XT Coupe (XT) 1.8 Turbo 4WD (AX7)",
+    "engineCodes": "EA82T",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4397",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XT",
+    "series": {
+      "title": "XT Coupe (XT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n6lrhwbxkjg91xtile6a.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo 4WD (AX7)",
+    "from": "1987/01",
+    "to": "1990/12",
+    "name": "SUBARU XT Coupe (XT) 1.8 Turbo 4WD (AX7)",
+    "engineCodes": "EA82T",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4399",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XT",
+    "series": {
+      "title": "XT Coupe (XT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n6lrhwbxkjg91xtile6a.png"
+        }
+      }
+    },
+    "model": "1.8 Turbo 4WD (AX7)",
+    "from": "1984/11",
+    "to": "1990/12",
+    "name": "SUBARU XT Coupe (XT) 1.8 Turbo 4WD (AX7)",
+    "engineCodes": "EA82T",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1782",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_28121",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GP3, G33GP)",
+    "from": "2012/03",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 1.6 i AWD (GP3, G33GP)",
+    "engineCodes": "FB16A, FB16B",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133817",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "2.0 BiFuel AWD (G33GP, GP7)",
+    "from": "2012/03",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 2.0 BiFuel AWD (G33GP, GP7)",
+    "engineCodes": "FB20B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_5710",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD",
+    "from": "2012/03",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 2.0 D AWD",
+    "engineCodes": "EE20Z",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_29286",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "2.0 D AWD (GPD)",
+    "from": "2012/03",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 2.0 D AWD (GPD)",
+    "engineCodes": "EE20Z",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_112814",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "2.0 Hybrid AWD (GPE)",
+    "from": "2014/01",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 2.0 Hybrid AWD (GPE)",
+    "engineCodes": "FB20",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_28125",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (_GP_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yfuhvap9wr44kxywzklg.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GP7, G33GP)",
+    "from": "2012/03",
+    "to": "2017/12",
+    "name": "SUBARU XV (_GP_) 2.0 i AWD (GP7, G33GP)",
+    "engineCodes": "FB20B",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_129890",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (GT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ahkx4f3c1qrx4ix2wsp7.png"
+        }
+      }
+    },
+    "model": "1.6 i AWD (GT3)",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "SUBARU XV (GT) 1.6 i AWD (GT3)",
+    "engineCodes": "FB16A",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_128023",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (GT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ahkx4f3c1qrx4ix2wsp7.png"
+        }
+      }
+    },
+    "model": "2.0 i AWD (GT7)",
+    "from": "2017/04",
+    "to": "n/a",
+    "name": "SUBARU XV (GT) 2.0 i AWD (GT7)",
+    "engineCodes": "FB20C, FB20D",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_138918",
+    "manufacturer": {
+      "title": "SUBARU"
+    },
+    "family": "XV",
+    "series": {
+      "title": "XV (GT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ahkx4f3c1qrx4ix2wsp7.png"
+        }
+      }
+    },
+    "model": "2.0 i e-BOXER AWD (GTE)",
+    "from": "2019/10",
+    "to": "n/a",
+    "name": "SUBARU XV (GT) 2.0 i e-BOXER AWD (GTE)",
+    "engineCodes": "FB20W, FB20X",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

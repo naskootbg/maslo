@@ -1,0 +1,30 @@
+[
+  {
+    "code": "CAR_139781",
+    "manufacturer": {
+      "title": "BESTUNE"
+    },
+    "family": "T77",
+    "series": {
+      "title": "T77",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lydtgfuusrblfob36hzf.png"
+        }
+      }
+    },
+    "model": "PRO 280 TID",
+    "from": "2020/03",
+    "to": "n/a",
+    "name": "BESTUNE T77 PRO 280 TID",
+    "engineCodes": "CA4GB15TD-30",
+    "kw": "124",
+    "hp": "169",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

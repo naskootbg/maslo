@@ -1,0 +1,6750 @@
+[
+  {
+    "code": "CAR_32840",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "600",
+    "series": {
+      "title": "600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bgo5btrjymevybern39z.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1980/01",
+    "to": "1986/12",
+    "name": "SAAB 600 1.5",
+    "engineCodes": "831 A1.000",
+    "kw": "63",
+    "hp": "86",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9379",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1998/02",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 i",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12159",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 SE Turbo",
+    "from": "1998/02",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 SE Turbo",
+    "engineCodes": "B204R",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15818",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1999/03",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 Turbo",
+    "engineCodes": "B205E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11374",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1998/10",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 Turbo",
+    "engineCodes": "B204E",
+    "kw": "113",
+    "hp": "154",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9380",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1998/02",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 Turbo",
+    "engineCodes": "B204L, B205E, B205L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14280",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1999/10",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.0 Turbo",
+    "engineCodes": "B205R",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9382",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.2 TiD",
+    "from": "1998/02",
+    "to": "2000/11",
+    "name": "SAAB 9-3 (YS3D) 2.2 TiD",
+    "engineCodes": "D223L, X 22 DTH",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "2171",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_15702",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.2 TiD",
+    "from": "2000/11",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.2 TiD",
+    "engineCodes": "D223L",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "2171",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9381",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.3 i",
+    "from": "1998/02",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.3 i",
+    "engineCodes": "B234I",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_14279",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xvci4txnvxsrhfcfqzl5.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "1998/10",
+    "to": "2002/09",
+    "name": "SAAB 9-3 (YS3D) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18442",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.8 i",
+    "from": "2004/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.8 i",
+    "engineCodes": "Z 18 XE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16825",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1,8t",
+    "from": "2002/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1,8t",
+    "engineCodes": "B207E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31158",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1,8t BioPower",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1,8t BioPower",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18254",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2004/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.9 TiD",
+    "engineCodes": "Z 19 DT",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18258",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2004/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.9 TiD",
+    "engineCodes": "Z 19 DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9685",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9137",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26594",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 1.9 TTiD",
+    "engineCodes": "A 19 DTR, Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9957",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t",
+    "engineCodes": "B207G",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17355",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2002/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16826",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2002/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9955",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31161",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t",
+    "engineCodes": "B207R",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9954",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t Bio Power",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t Bio Power",
+    "engineCodes": "B207H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9953",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t Bio Power",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t Bio Power",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_27613",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31159",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower",
+    "engineCodes": "B207M",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31160",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2002/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9136",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2008/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower XWD",
+    "engineCodes": "B207H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9115",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2008/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9963",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2008/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t BioPower XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31168",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo XWD",
+    "from": "2008/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 Turbo XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9138",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t XWD",
+    "engineCodes": "B207G",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9962",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2008/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59283",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.0 t XWD",
+    "engineCodes": "B207R",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16827",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.2 TiD",
+    "from": "2002/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.2 TiD",
+    "engineCodes": "D223L",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "2171",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9116",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.8 Turbo V6",
+    "engineCodes": "LP9",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19057",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.8 Turbo V6",
+    "engineCodes": "LP9",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26592",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.8 Turbo V6",
+    "engineCodes": "B284L",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_128488",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2008/05",
+    "to": "2010/12",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.8 Turbo V6",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_30434",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 (YS3F, E79, D79, D75)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dnhbfdnjvxobshsj6nia.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6 XWD",
+    "from": "2008/05",
+    "to": "2011/12",
+    "name": "SAAB 9-3 (YS3F, E79, D79, D75) 2.8 Turbo V6 XWD",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9384",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1998/02",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 i",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_12161",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 SE Turbo",
+    "from": "1998/02",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 SE Turbo",
+    "engineCodes": "B204R",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_15819",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2001/01",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 Turbo",
+    "engineCodes": "B205E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_11375",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1998/10",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 Turbo",
+    "engineCodes": "B204E",
+    "kw": "113",
+    "hp": "154",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9385",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1998/02",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 Turbo",
+    "engineCodes": "B204L, B205E, B205L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_14281",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1999/10",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.0 Turbo",
+    "engineCodes": "B205R",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9386",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.3 i",
+    "from": "1998/02",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.3 i",
+    "engineCodes": "B234I",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_14282",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Cabriolet (YS3D)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ouzy0dicd9x8fgcgkkpx.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "1999/10",
+    "to": "2003/08",
+    "name": "SAAB 9-3 Cabriolet (YS3D) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_100034",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.8 i",
+    "from": "2004/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.8 i",
+    "engineCodes": "Z 18 XE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18004",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1,8t",
+    "from": "2003/08",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1,8t",
+    "engineCodes": "B207E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_100038",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2004/09",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.9 TiD",
+    "engineCodes": "Z 19 DT",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_19371",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2006/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.9 TiD",
+    "engineCodes": "Z 19 DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9686",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9132",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_26595",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 1.9 TTiD",
+    "engineCodes": "A 19 DTR, Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_48626",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2004/09",
+    "to": "2005/12",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0",
+    "engineCodes": "B207L",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9964",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t",
+    "engineCodes": "B207G",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17759",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2003/08",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_17760",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2003/08",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9966",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9965",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t BioPower",
+    "engineCodes": "B207H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_27611",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t BioPower",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_31185",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2007/06",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t BioPower",
+    "engineCodes": "B207M",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9967",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.0 t BioPower",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_9131",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2006/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.8 Turbo V6",
+    "engineCodes": "LP9",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_19272",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2006/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.8 Turbo V6",
+    "engineCodes": "LP9",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_26591",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.8 Turbo V6",
+    "engineCodes": "B284L",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_31186",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2009/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.8 Turbo V6",
+    "engineCodes": "B284R",
+    "kw": "203",
+    "hp": "276",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_31192",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Convertible (YS3F)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/manbfesm8e9zfgd0jqmf.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2009/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Convertible (YS3F) 2.8 Turbo V6",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_18565",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.8 i",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.8 i",
+    "engineCodes": "Z 18 XE",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1796",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142055",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.8 t",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.8 t",
+    "engineCodes": "B207E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31187",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.8 t",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.8 t",
+    "engineCodes": "B207E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18569",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.9 TiD",
+    "engineCodes": "Z 19 DT",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18570",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.9 TiD",
+    "engineCodes": "Z 19 DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9683",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "96",
+    "hp": "130",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9684",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.9 TTiD",
+    "engineCodes": "A 19 DTR",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_26596",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 1.9 TTiD",
+    "engineCodes": "Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18566",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9969",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207G",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18567",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31188",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2009/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207M",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18568",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9971",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59286",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t",
+    "engineCodes": "B207R",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9123",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t Bio Power",
+    "from": "2009/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t Bio Power",
+    "engineCodes": "B207M",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9970",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t BioPower",
+    "engineCodes": "B207H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_27601",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t BioPower",
+    "engineCodes": "B207L",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9973",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t BioPower",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9124",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t Bio Power XWD",
+    "from": "2008/06",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t Bio Power XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9125",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t BioPower XWD",
+    "engineCodes": "B207H",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_57478",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t BioPower XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9968",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2007/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t XWD",
+    "engineCodes": "B207G",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30844",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2008/06",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9972",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_59285",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2009/05",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.0 t XWD",
+    "engineCodes": "B207R",
+    "kw": "177",
+    "hp": "241",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9128",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.8 Turbo V6",
+    "engineCodes": "B284L",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18571",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2005/03",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.8 Turbo V6",
+    "engineCodes": "LP9",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_26593",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2007/12",
+    "to": "2015/02",
+    "name": "SAAB 9-3 Estate (E50) 2.8 Turbo V6",
+    "engineCodes": "B284L",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_128489",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6",
+    "from": "2008/05",
+    "to": "2010/12",
+    "name": "SAAB 9-3 Estate (E50) 2.8 Turbo V6",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_30433",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3",
+    "series": {
+      "title": "9-3 Estate (E50)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b20yrbng8zjlvqo5yfkb.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6 XWD",
+    "from": "2008/05",
+    "to": "2011/12",
+    "name": "SAAB 9-3 Estate (E50) 2.8 Turbo V6 XWD",
+    "engineCodes": "B284R",
+    "kw": "206",
+    "hp": "280",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_801892",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD",
+    "from": "2009/02",
+    "to": "2012/12",
+    "name": "SAAB 9-3X (YS3) 1.9 TTiD",
+    "engineCodes": "Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31182",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "1.9 TTiD AWD",
+    "from": "2009/02",
+    "to": "2012/12",
+    "name": "SAAB 9-3X (YS3) 1.9 TTiD AWD",
+    "engineCodes": "A 19 DTR, Z 19 DTR",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_139242",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "2.0 T16 XWD",
+    "from": "2011/01",
+    "to": "2015/02",
+    "name": "SAAB 9-3X (YS3) 2.0 T16 XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31180",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2009/02",
+    "to": "2012/12",
+    "name": "SAAB 9-3X (YS3) 2.0 t BioPower XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9928",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2011/01",
+    "to": "2012/12",
+    "name": "SAAB 9-3X (YS3) 2.0 t BioPower XWD",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31179",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-3X",
+    "series": {
+      "title": "9-3X (YS3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bfxmy8abh23jq16xcg0p.png"
+        }
+      }
+    },
+    "model": "2.0 t XWD",
+    "from": "2009/02",
+    "to": "2015/02",
+    "name": "SAAB 9-3X (YS3) 2.0 t XWD",
+    "engineCodes": "B207R",
+    "kw": "154",
+    "hp": "209",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19374",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2006/01",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 1.9 TiD",
+    "engineCodes": "Z 19 DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8775",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "1997/09",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.0 t",
+    "engineCodes": "B205E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20565",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2000/07",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.0 t",
+    "engineCodes": "B205L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_20566",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo SE",
+    "from": "1998/10",
+    "to": "2000/07",
+    "name": "SAAB 9-5 (YS3E) 2.0 Turbo SE",
+    "engineCodes": "B205E",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16636",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.2 TiD",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.2 TiD",
+    "engineCodes": "D223L",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2171",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8776",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 t",
+    "from": "1997/09",
+    "to": "2003/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 t",
+    "engineCodes": "B235E",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_15820",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 t",
+    "from": "2001/01",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 t",
+    "engineCodes": "B235E",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17761",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2003/07",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 Turbo",
+    "engineCodes": "B235L",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14283",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "1999/10",
+    "to": "2001/09",
+    "name": "SAAB 9-5 (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16351",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2001/09",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_29884",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2008/04",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19772",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2005/11",
+    "to": "2009/12",
+    "name": "SAAB 9-5 (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16203",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "3.0 TiD",
+    "from": "2001/07",
+    "to": "2005/08",
+    "name": "SAAB 9-5 (YS3E) 3.0 TiD",
+    "engineCodes": "D308L",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2958",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_8777",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ir5xq9gidc5g8h31ticj.png"
+        }
+      }
+    },
+    "model": "3.0 V6t",
+    "from": "1998/01",
+    "to": "2005/08",
+    "name": "SAAB 9-5 (YS3E) 3.0 V6t",
+    "engineCodes": "B308E",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2962",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33498",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "1.6 Turbo",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 1.6 Turbo",
+    "engineCodes": "A 16 LET",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33500",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 t BioPower",
+    "engineCodes": "A 20 NFT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33502",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 t BioPower XWD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 t BioPower XWD",
+    "engineCodes": "A 20 NHT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33504",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 TiD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 TiD",
+    "engineCodes": "A 20 DTH",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_418",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 TTiD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 TTiD",
+    "engineCodes": "A 20 DTR",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_79",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 TTiD XWD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 TTiD XWD",
+    "engineCodes": "A 20 DTR",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "1956",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33499",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 Turbo",
+    "engineCodes": "A 20 NHT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33501",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo XWD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.0 Turbo XWD",
+    "engineCodes": "A 20 NHT",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_33503",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 (YS3G)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ujaprnxmgcncff7vsygo.png"
+        }
+      }
+    },
+    "model": "2.8 Turbo V6 XWD",
+    "from": "2010/05",
+    "to": "2012/01",
+    "name": "SAAB 9-5 (YS3G) 2.8 Turbo V6 XWD",
+    "engineCodes": "A 28 NER",
+    "kw": "221",
+    "hp": "301",
+    "ccm": "2792",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19376",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "1.9 TiD",
+    "from": "2006/01",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 1.9 TiD",
+    "engineCodes": "Z 19 DTH",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1910",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9648",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "1998/10",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.0 t",
+    "engineCodes": "B205E",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20647",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "2000/07",
+    "to": "2001/07",
+    "name": "SAAB 9-5 Estate (YS3E) 2.0 t",
+    "engineCodes": "B205L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_10918",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.0 t",
+    "from": "1998/10",
+    "to": "2000/07",
+    "name": "SAAB 9-5 Estate (YS3E) 2.0 t",
+    "engineCodes": "B205E",
+    "kw": "141",
+    "hp": "192",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16637",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.2 TiD",
+    "from": "2002/03",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.2 TiD",
+    "engineCodes": "D223L",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2171",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9649",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 t",
+    "from": "1998/10",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 t",
+    "engineCodes": "B235E",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_15821",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 t",
+    "from": "2001/01",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 t",
+    "engineCodes": "B235E",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31190",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 t BioPower",
+    "from": "2006/11",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 t BioPower",
+    "engineCodes": "B235R",
+    "kw": "154",
+    "hp": "210",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_17762",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2003/07",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 Turbo",
+    "engineCodes": "B235L",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_14284",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "1999/10",
+    "to": "2001/09",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "169",
+    "hp": "230",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16442",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2001/09",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19436",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2006/01",
+    "to": "2009/12",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "191",
+    "hp": "260",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_20648",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "2.3 Turbo",
+    "from": "2003/06",
+    "to": "2005/08",
+    "name": "SAAB 9-5 Estate (YS3E) 2.3 Turbo",
+    "engineCodes": "B235R",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16204",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "3.0 TiD",
+    "from": "2001/07",
+    "to": "2005/08",
+    "name": "SAAB 9-5 Estate (YS3E) 3.0 TiD",
+    "engineCodes": "D308L",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2958",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_9650",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-5",
+    "series": {
+      "title": "9-5 Estate (YS3E)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hotkb5ixxpkesxlto5cq.png"
+        }
+      }
+    },
+    "model": "3.0 V6t",
+    "from": "1998/10",
+    "to": "2005/08",
+    "name": "SAAB 9-5 Estate (YS3E) 3.0 V6t",
+    "engineCodes": "B308E",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2962",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_19787",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-7X",
+    "series": {
+      "title": "9-7X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3c58lhkujx4mkpkfent.png"
+        }
+      }
+    },
+    "model": "4.2 AWD",
+    "from": "2005/12",
+    "to": "2012/07",
+    "name": "SAAB 9-7X 4.2 AWD",
+    "engineCodes": "LL8(254CUL6)",
+    "kw": "213",
+    "hp": "290",
+    "ccm": "4157",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19788",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-7X",
+    "series": {
+      "title": "9-7X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3c58lhkujx4mkpkfent.png"
+        }
+      }
+    },
+    "model": "5.3 AWD",
+    "from": "2004/06",
+    "to": "2012/07",
+    "name": "SAAB 9-7X 5.3 AWD",
+    "engineCodes": "LH6(325CUV8)",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700360",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-7X",
+    "series": {
+      "title": "9-7X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3c58lhkujx4mkpkfent.png"
+        }
+      }
+    },
+    "model": "5.3 V8 325CID",
+    "from": "2007/01",
+    "to": "n/a",
+    "name": "SAAB 9-7X 5.3 V8 325CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700361",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9-7X",
+    "series": {
+      "title": "9-7X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/r3c58lhkujx4mkpkfent.png"
+        }
+      }
+    },
+    "model": "6.0 V8 364CID",
+    "from": "2008/01",
+    "to": "n/a",
+    "name": "SAAB 9-7X 6.0 V8 364CID",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_2917",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "90",
+    "series": {
+      "title": "90",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e1ooax7benx8ud5zj4lj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/08",
+    "to": "1987/08",
+    "name": "SAAB 90 2.0",
+    "engineCodes": "B 20 I",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7342",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1989/01",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 -16",
+    "engineCodes": "B202I",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7340",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 c",
+    "from": "1982/07",
+    "to": "1988/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 c",
+    "engineCodes": "B 20, B201XC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2978",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 c",
+    "from": "1980/11",
+    "to": "1984/08",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 c",
+    "engineCodes": "B20T, BT 20",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7358",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 EMS",
+    "from": "1979/01",
+    "to": "1980/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 EMS",
+    "engineCodes": "BI 20",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3003",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1985/09",
+    "to": "1990/08",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 i",
+    "engineCodes": "B201, B201I, B201XI, B201XXI",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3004",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1980/11",
+    "to": "1990/08",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 i",
+    "engineCodes": "B201XI, BI 20",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7341",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo-16",
+    "from": "1991/07",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 S Turbo-16",
+    "engineCodes": "B202S",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7347",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo-16",
+    "from": "1992/01",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 S Turbo-16",
+    "engineCodes": "B202S",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7355",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1986/10",
+    "to": "1991/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo",
+    "engineCodes": "B201XL",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3005",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1980/10",
+    "to": "1985/07",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo",
+    "engineCodes": "B201S, BSI 20",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7357",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1986/01",
+    "to": "1988/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo",
+    "engineCodes": "B201XL",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7343",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16",
+    "from": "1985/11",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo-16",
+    "engineCodes": "B202L, B202XL",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7339",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16 S",
+    "from": "1984/01",
+    "to": "1988/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo-16 S",
+    "engineCodes": "B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7346",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16 S Cat",
+    "from": "1989/01",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.0 Turbo-16 S Cat",
+    "engineCodes": "B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7348",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I (AC4, AM4)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snrlfny1zodnzxnlazpu.png"
+        }
+      }
+    },
+    "model": "2.1 -16",
+    "from": "1990/08",
+    "to": "1993/12",
+    "name": "SAAB 900 I (AC4, AM4) 2.1 -16",
+    "engineCodes": "B212I",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2119",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2927",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1989/01",
+    "to": "1992/08",
+    "name": "SAAB 900 I Combi Coupe 2.0 -16",
+    "engineCodes": "B202I",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2920",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 c",
+    "from": "1979/09",
+    "to": "1988/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 c",
+    "engineCodes": "B 20, B201XC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2921",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 c",
+    "from": "1978/09",
+    "to": "1984/08",
+    "name": "SAAB 900 I Combi Coupe 2.0 c",
+    "engineCodes": "B20T, BT 20",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18846",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 EMS",
+    "from": "1978/09",
+    "to": "1979/08",
+    "name": "SAAB 900 I Combi Coupe 2.0 EMS",
+    "engineCodes": "BI 20",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2922",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1985/09",
+    "to": "1990/08",
+    "name": "SAAB 900 I Combi Coupe 2.0 i",
+    "engineCodes": "B201",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2923",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1980/11",
+    "to": "1988/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 i",
+    "engineCodes": "B201XI, BI 20",
+    "kw": "85",
+    "hp": "115",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2928",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo-16",
+    "from": "1991/09",
+    "to": "1993/07",
+    "name": "SAAB 900 I Combi Coupe 2.0 S Turbo-16",
+    "engineCodes": "B202S",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7354",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1986/10",
+    "to": "1991/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo",
+    "engineCodes": "B201XL",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2925",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1978/09",
+    "to": "1985/07",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo",
+    "engineCodes": "B201S, BSI 20",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7356",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1986/01",
+    "to": "1988/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo",
+    "engineCodes": "B201XL",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2924",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16",
+    "from": "1985/11",
+    "to": "1994/06",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo-16",
+    "engineCodes": "B202L, B202XL",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2929",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16",
+    "from": "1993/01",
+    "to": "1994/06",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo-16",
+    "engineCodes": "B202L",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2926",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16 S",
+    "from": "1984/02",
+    "to": "1988/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo-16 S",
+    "engineCodes": "B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7345",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16 S Cat",
+    "from": "1989/01",
+    "to": "1993/12",
+    "name": "SAAB 900 I Combi Coupe 2.0 Turbo-16 S Cat",
+    "engineCodes": "B202XL",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5083",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kn7pgrsjrsiupn20adse.png"
+        }
+      }
+    },
+    "model": "2.1 -16",
+    "from": "1990/09",
+    "to": "1993/07",
+    "name": "SAAB 900 I Combi Coupe 2.1 -16",
+    "engineCodes": "B212I",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2119",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5078",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snbgcaqhh0ecfnkqsudo.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1990/01",
+    "to": "1994/06",
+    "name": "SAAB 900 I Convertible 2.0 -16",
+    "engineCodes": "B202I",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3007",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snbgcaqhh0ecfnkqsudo.png"
+        }
+      }
+    },
+    "model": "2.0 S Turbo-16",
+    "from": "1991/09",
+    "to": "1994/06",
+    "name": "SAAB 900 I Convertible 2.0 S Turbo-16",
+    "engineCodes": "B202S",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3006",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snbgcaqhh0ecfnkqsudo.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16",
+    "from": "1986/11",
+    "to": "1994/06",
+    "name": "SAAB 900 I Convertible 2.0 Turbo-16",
+    "engineCodes": "B202XL",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_7353",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snbgcaqhh0ecfnkqsudo.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo-16 S",
+    "from": "1986/11",
+    "to": "1994/06",
+    "name": "SAAB 900 I Convertible 2.0 Turbo-16 S",
+    "engineCodes": "B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_7349",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 I Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/snbgcaqhh0ecfnkqsudo.png"
+        }
+      }
+    },
+    "model": "2.1 -16",
+    "from": "1990/08",
+    "to": "1994/06",
+    "name": "SAAB 900 I Convertible 2.1 -16",
+    "engineCodes": "B212I",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2119",
+    "liters": "2.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3969",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzi2oiqugvk32dcltqqv.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1993/07",
+    "to": "1998/02",
+    "name": "SAAB 900 II 2.0 -16 Turbo",
+    "engineCodes": "B204L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3970",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzi2oiqugvk32dcltqqv.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1994/08",
+    "to": "1998/02",
+    "name": "SAAB 900 II 2.0 i",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3967",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzi2oiqugvk32dcltqqv.png"
+        }
+      }
+    },
+    "model": "2.3 -16",
+    "from": "1993/07",
+    "to": "1998/02",
+    "name": "SAAB 900 II 2.3 -16",
+    "engineCodes": "B234I",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3968",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mzi2oiqugvk32dcltqqv.png"
+        }
+      }
+    },
+    "model": "2.5 -24 V6",
+    "from": "1993/07",
+    "to": "1998/02",
+    "name": "SAAB 900 II 2.5 -24 V6",
+    "engineCodes": "B258I",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3973",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g7nfbylf1f5to6qy5n31.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Convertible 2.0 -16 Turbo",
+    "engineCodes": "B204L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3974",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g7nfbylf1f5to6qy5n31.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Convertible 2.0 i",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3971",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g7nfbylf1f5to6qy5n31.png"
+        }
+      }
+    },
+    "model": "2.3 -16",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Convertible 2.3 -16",
+    "engineCodes": "B234I",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_3972",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/g7nfbylf1f5to6qy5n31.png"
+        }
+      }
+    },
+    "model": "2.5 -24 V6",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Convertible 2.5 -24 V6",
+    "engineCodes": "B258I",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_7364",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sn7khs2jh7wy6s6vmyl0.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Coupe 2.0 -16 Turbo",
+    "engineCodes": "B204L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7363",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sn7khs2jh7wy6s6vmyl0.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1994/08",
+    "to": "1998/02",
+    "name": "SAAB 900 II Coupe 2.0 i",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_3966",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sn7khs2jh7wy6s6vmyl0.png"
+        }
+      }
+    },
+    "model": "2.0 i",
+    "from": "1993/12",
+    "to": "1994/07",
+    "name": "SAAB 900 II Coupe 2.0 i",
+    "engineCodes": "B206I",
+    "kw": "98",
+    "hp": "133",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7365",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sn7khs2jh7wy6s6vmyl0.png"
+        }
+      }
+    },
+    "model": "2.3 -16",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Coupe 2.3 -16",
+    "engineCodes": "B234I",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7366",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "900",
+    "series": {
+      "title": "900 II Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sn7khs2jh7wy6s6vmyl0.png"
+        }
+      }
+    },
+    "model": "2.5 -24 V6",
+    "from": "1993/12",
+    "to": "1998/02",
+    "name": "SAAB 900 II Coupe 2.5 -24 V6",
+    "engineCodes": "B258I",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2498",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7338",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1989/01",
+    "to": "1993/01",
+    "name": "SAAB 9000 2.0 -16",
+    "engineCodes": "B202I",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3009",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 CD",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.0 -16 CD",
+    "engineCodes": "B202I, B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3011",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 CD",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.0 -16 CD",
+    "engineCodes": "B202S, B204E, B204S",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3008",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1988/05",
+    "to": "1993/08",
+    "name": "SAAB 9000 2.0 -16 Turbo",
+    "engineCodes": "B202XL",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_100403",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1990/03",
+    "to": "1993/09",
+    "name": "SAAB 9000 2.0 -16 Turbo",
+    "engineCodes": "B202",
+    "kw": "127",
+    "hp": "172",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7352",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1985/04",
+    "to": "1991/12",
+    "name": "SAAB 9000 2.0 -16 Turbo",
+    "engineCodes": "B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3010",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo CD",
+    "from": "1992/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.0 -16 Turbo CD",
+    "engineCodes": "B202S, B204E",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3012",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo CD",
+    "from": "1988/09",
+    "to": "1993/08",
+    "name": "SAAB 9000 2.0 -16 Turbo CD",
+    "engineCodes": "B202XL",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3013",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo CD",
+    "from": "1989/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.0 -16 Turbo CD",
+    "engineCodes": "B202L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3014",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CD",
+    "from": "1989/08",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.3 -16 CD",
+    "engineCodes": "B234I",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3015",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CDE",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.3 -16 CDE",
+    "engineCodes": "B234I",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3016",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CDE Eco-Power",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.3 -16 CDE Eco-Power",
+    "engineCodes": "B234E",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3018",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CD Turbo",
+    "from": "1990/07",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.3 -16 CD Turbo",
+    "engineCodes": "B234L",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3017",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 Turbo",
+    "from": "1990/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 2.3 -16 Turbo",
+    "engineCodes": "B234L",
+    "kw": "143",
+    "hp": "195",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3975",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/br5gwwhxogdpuku60wbw.png"
+        }
+      }
+    },
+    "model": "3.0 -24 V6 CD/CDE",
+    "from": "1994/07",
+    "to": "1998/12",
+    "name": "SAAB 9000 3.0 -24 V6 CD/CDE",
+    "engineCodes": "B308I",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2962",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2930",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1985/12",
+    "to": "1988/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16",
+    "engineCodes": "B202XI",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2931",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16",
+    "from": "1985/12",
+    "to": "1988/08",
+    "name": "SAAB 9000 Hatchback 2.0 -16",
+    "engineCodes": "B202XI",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2934",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 CS",
+    "from": "1989/01",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 CS",
+    "engineCodes": "B202I, B202XI",
+    "kw": "94",
+    "hp": "128",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3978",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 CS",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 CS",
+    "engineCodes": "B204I",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2937",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 ND Turbo",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 ND Turbo",
+    "engineCodes": "B202S, B204E, B204S",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2932",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1984/09",
+    "to": "1993/08",
+    "name": "SAAB 9000 Hatchback 2.0 -16 Turbo",
+    "engineCodes": "B202XL",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2939",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1988/05",
+    "to": "1993/08",
+    "name": "SAAB 9000 Hatchback 2.0 -16 Turbo",
+    "engineCodes": "B202XL",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7351",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1989/06",
+    "to": "1992/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 Turbo",
+    "engineCodes": "B202",
+    "kw": "127",
+    "hp": "172",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2933",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo",
+    "from": "1984/09",
+    "to": "1991/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 Turbo",
+    "engineCodes": "B202L, B202XL",
+    "kw": "129",
+    "hp": "175",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2946",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.0 -16 Turbo CS",
+    "from": "1988/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.0 -16 Turbo CS",
+    "engineCodes": "B202L",
+    "kw": "136",
+    "hp": "185",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2971",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 Aero CS",
+    "from": "1993/02",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 Aero CS",
+    "engineCodes": "B234R",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2976",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 Aero CS",
+    "from": "1993/02",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 Aero CS",
+    "engineCodes": "B234R",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2947",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CS",
+    "from": "1989/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 CS",
+    "engineCodes": "B234I",
+    "kw": "107",
+    "hp": "146",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2967",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CSE",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 CSE",
+    "engineCodes": "B234I",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2968",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 CSE Eco Power",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 CSE Eco Power",
+    "engineCodes": "B234E",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2969",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 Turbo",
+    "from": "1990/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 Turbo",
+    "engineCodes": "B234L",
+    "kw": "143",
+    "hp": "195",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_2970",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "2.3 -16 Turbo CSE",
+    "from": "1993/09",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 2.3 -16 Turbo CSE",
+    "engineCodes": "B234L",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2290",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3976",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "9000",
+    "series": {
+      "title": "9000 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zqptuzeu0sgy3xf3x8uw.png"
+        }
+      }
+    },
+    "model": "3.0 -24 V6 CS/CSE",
+    "from": "1994/07",
+    "to": "1998/12",
+    "name": "SAAB 9000 Hatchback 3.0 -24 V6 CS/CSE",
+    "engineCodes": "B308I",
+    "kw": "155",
+    "hp": "211",
+    "ccm": "2962",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_48652",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "96",
+    "series": {
+      "title": "96",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qyw3jbuwjgcmjbqxuwl1.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1960/09",
+    "to": "1968/12",
+    "name": "SAAB 96 0.8",
+    "engineCodes": "n/a",
+    "kw": "34",
+    "hp": "46",
+    "ccm": "841",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7367",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "96",
+    "series": {
+      "title": "96",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qyw3jbuwjgcmjbqxuwl1.png"
+        }
+      }
+    },
+    "model": "1.5 V4",
+    "from": "1975/11",
+    "to": "1977/07",
+    "name": "SAAB 96 1.5 V4",
+    "engineCodes": "Ford V4",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7359",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "96",
+    "series": {
+      "title": "96",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qyw3jbuwjgcmjbqxuwl1.png"
+        }
+      }
+    },
+    "model": "1.5 V4",
+    "from": "1965/10",
+    "to": "1975/10",
+    "name": "SAAB 96 1.5 V4",
+    "engineCodes": "Ford V4",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7368",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "96",
+    "series": {
+      "title": "96",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qyw3jbuwjgcmjbqxuwl1.png"
+        }
+      }
+    },
+    "model": "1.5 V4",
+    "from": "1977/08",
+    "to": "1980/08",
+    "name": "SAAB 96 1.5 V4",
+    "engineCodes": "Ford V4",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7313",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "99",
+    "series": {
+      "title": "99",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w845xko0mlpx9h8svkxc.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1972/10",
+    "to": "1974/08",
+    "name": "SAAB 99 2.0",
+    "engineCodes": "B 20 P",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7314",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "99",
+    "series": {
+      "title": "99",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w845xko0mlpx9h8svkxc.png"
+        }
+      }
+    },
+    "model": "2.0 EMS",
+    "from": "1972/04",
+    "to": "1974/08",
+    "name": "SAAB 99 2.0 EMS",
+    "engineCodes": "B201",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7309",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "99",
+    "series": {
+      "title": "99",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w845xko0mlpx9h8svkxc.png"
+        }
+      }
+    },
+    "model": "2.0 EMS",
+    "from": "1974/09",
+    "to": "1978/12",
+    "name": "SAAB 99 2.0 EMS",
+    "engineCodes": "B 20 I",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_2919",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "99",
+    "series": {
+      "title": "99",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w845xko0mlpx9h8svkxc.png"
+        }
+      }
+    },
+    "model": "2.0 GL",
+    "from": "1974/09",
+    "to": "1984/12",
+    "name": "SAAB 99 2.0 GL",
+    "engineCodes": "B 20 C, B 20 I",
+    "kw": "74",
+    "hp": "100",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7311",
+    "manufacturer": {
+      "title": "SAAB"
+    },
+    "family": "99",
+    "series": {
+      "title": "99 Combi Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/q7rwxtt0bne2jq2lvztr.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1976/03",
+    "to": "1978/05",
+    "name": "SAAB 99 Combi Coupe 2.0",
+    "engineCodes": "B20T",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1985",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

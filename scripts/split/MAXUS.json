@@ -1,0 +1,282 @@
+[
+  {
+    "code": "CAR_801058",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "DELIVER",
+    "series": {
+      "title": "DELIVER 7 Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 (SV65C)",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "MAXUS DELIVER 7 Van 2.0 (SV65C)",
+    "engineCodes": "SC20M150.1Q6",
+    "kw": "109",
+    "hp": "148",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_160052",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "eTERRON",
+    "series": {
+      "title": "eTERRON 9 Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV 102",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "MAXUS eTERRON 9 Pickup EV 102",
+    "engineCodes": "TZ230XY1301, XS0951/XY1301",
+    "kw": "325",
+    "hp": "442",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_140654",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "EUNIQ",
+    "series": {
+      "title": "EUNIQ 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/05",
+    "to": "n/a",
+    "name": "MAXUS EUNIQ 5 EV",
+    "engineCodes": "TZ220XS612B",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_150845",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "EUNIQ",
+    "series": {
+      "title": "EUNIQ 5 Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/05",
+    "to": "n/a",
+    "name": "MAXUS EUNIQ 5 Van EV",
+    "engineCodes": "n/a",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Box Body/MPV"
+  },
+  {
+    "code": "CAR_140660",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "EUNIQ",
+    "series": {
+      "title": "EUNIQ 6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j4reca0d379tll1lm8rs.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2020/05",
+    "to": "n/a",
+    "name": "MAXUS EUNIQ 6 EV",
+    "engineCodes": "TZ220XS612B",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_142111",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "EUNIQ",
+    "series": {
+      "title": "EUNIQ 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "Hydrogen",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "MAXUS EUNIQ 7 Hydrogen",
+    "engineCodes": "n/a",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Hydrogen",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_156078",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "MIFA",
+    "series": {
+      "title": "MIFA 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjulbpvmebu7pou4h2my.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "MAXUS MIFA 7 EV",
+    "engineCodes": "TZ204XS1351",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_145981",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "MIFA",
+    "series": {
+      "title": "MIFA 9",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kdyw5aviwzqgalusog62.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "MAXUS MIFA 9 EV",
+    "engineCodes": "TZ204XS1351",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_801299",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "T60",
+    "series": {
+      "title": "T60",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/lzzosyouk0bw73k0w6tc.png"
+        }
+      }
+    },
+    "model": "2.0 D 4x4",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "MAXUS T60 2.0 D 4x4",
+    "engineCodes": "SC20M218",
+    "kw": "159",
+    "hp": "216",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_143943",
+    "manufacturer": {
+      "title": "MAXUS"
+    },
+    "family": "T90",
+    "series": {
+      "title": "T90",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/emdxspxjzqx5v3lg41sv.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "MAXUS T90 EV",
+    "engineCodes": "TZ220XS612B1",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  }
+]

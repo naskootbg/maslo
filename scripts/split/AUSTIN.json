@@ -1,0 +1,842 @@
+[
+  {
+    "code": "CAR_127710",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "A60",
+    "series": {
+      "title": "A60 CAMBRIDGE Saloon (YAHS8, HS9, AD09)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1959/08",
+    "to": "1969/12",
+    "name": "AUSTIN A60 CAMBRIDGE Saloon (YAHS8, HS9, AD09) 1.6",
+    "engineCodes": "16AMW",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1622",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_144552",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "ALLEGRO",
+    "series": {
+      "title": "ALLEGRO I Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbvda7onu4ftqzabbh7d.png"
+        }
+      }
+    },
+    "model": "1.1",
+    "from": "1980/01",
+    "to": "1981/12",
+    "name": "AUSTIN ALLEGRO I Saloon 1.1",
+    "engineCodes": "10 H",
+    "kw": "36",
+    "hp": "49",
+    "ccm": "1098",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_144652",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Estate Van (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdnbjcydwwryzcrlpio0.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1986/01",
+    "to": "1992/09",
+    "name": "AUSTIN MAESTRO Estate Van (XC) 1.6",
+    "engineCodes": "16 H",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_144653",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Estate Van (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdnbjcydwwryzcrlpio0.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1986/01",
+    "to": "1992/09",
+    "name": "AUSTIN MAESTRO Estate Van (XC) 2.0",
+    "engineCodes": "BA20",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_3122",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "1.3 LS",
+    "from": "1983/03",
+    "to": "1990/08",
+    "name": "AUSTIN MAESTRO Fastback (XC) 1.3 LS",
+    "engineCodes": "12 H",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3123",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1983/03",
+    "to": "1984/10",
+    "name": "AUSTIN MAESTRO Fastback (XC) 1.6",
+    "engineCodes": "16 H956AK",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3124",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "1.6 Mayfair HLS",
+    "from": "1983/03",
+    "to": "1990/08",
+    "name": "AUSTIN MAESTRO Fastback (XC) 1.6 Mayfair HLS",
+    "engineCodes": "16 HC37",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3125",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "1.6 MG",
+    "from": "1983/03",
+    "to": "1985/08",
+    "name": "AUSTIN MAESTRO Fastback (XC) 1.6 MG",
+    "engineCodes": "16 HA03AL",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3126",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "1.6 MG",
+    "from": "1983/03",
+    "to": "1990/08",
+    "name": "AUSTIN MAESTRO Fastback (XC) 1.6 MG",
+    "engineCodes": "16 HA35AL",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3127",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MAESTRO",
+    "series": {
+      "title": "MAESTRO Fastback (XC)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rhd2mdhmnn0chqqa9105.png"
+        }
+      }
+    },
+    "model": "2.0 EFi",
+    "from": "1984/10",
+    "to": "1990/08",
+    "name": "AUSTIN MAESTRO Fastback (XC) 2.0 EFi",
+    "engineCodes": "20 HA50AA, 20 HC51AA, 20 HC81",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3098",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1980/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.0",
+    "engineCodes": "99 H",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3099",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "1980/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.0",
+    "engineCodes": "99 H",
+    "kw": "33",
+    "hp": "45",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3100",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.0 Surf HLE",
+    "from": "1980/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.0 Surf HLE",
+    "engineCodes": "99 H, 99 HA65P",
+    "kw": "35",
+    "hp": "48",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3102",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1980/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.3",
+    "engineCodes": "12 HA83AA",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3103",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1980/10",
+    "to": "1985/12",
+    "name": "AUSTIN METRO I Fastback (XF) 1.3",
+    "engineCodes": "12 H996AA",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3101",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.3 L, HLE, S",
+    "from": "1980/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.3 L, HLE, S",
+    "engineCodes": "12 H",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3105",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.3 Surf",
+    "from": "1985/11",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.3 Surf",
+    "engineCodes": "12 HC21AA",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1273",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3104",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "METRO",
+    "series": {
+      "title": "METRO I Fastback (XF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y35jrxncnkcallsmnne7.png"
+        }
+      }
+    },
+    "model": "1.3 Turbo",
+    "from": "1983/10",
+    "to": "1990/04",
+    "name": "AUSTIN METRO I Fastback (XF) 1.3 Turbo",
+    "engineCodes": "12 HA85AA",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3091",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y6ebpxsdyjezkeavz2al.png"
+        }
+      }
+    },
+    "model": "1000 Mayfair",
+    "from": "1982/08",
+    "to": "1993/06",
+    "name": "AUSTIN MINI II 1000 Mayfair",
+    "engineCodes": "99 H997P, 99 HA53P, 99 HC20P",
+    "kw": "31",
+    "hp": "42",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3090",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y6ebpxsdyjezkeavz2al.png"
+        }
+      }
+    },
+    "model": "1000 Mayfair Sport",
+    "from": "1988/09",
+    "to": "1993/06",
+    "name": "AUSTIN MINI II 1000 Mayfair Sport",
+    "engineCodes": "99 HD81",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "998",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_143342",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MINI",
+    "series": {
+      "title": "MINI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y6ebpxsdyjezkeavz2al.png"
+        }
+      }
+    },
+    "model": "850",
+    "from": "1969/09",
+    "to": "1985/10",
+    "name": "AUSTIN MINI II 850",
+    "engineCodes": "85H",
+    "kw": "25",
+    "hp": "34",
+    "ccm": "848",
+    "liters": "0.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_13987",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1984/10",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO (XE) 1.3",
+    "engineCodes": "12 HL",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1275",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3130",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "1.6 LS, HL",
+    "from": "1984/04",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO (XE) 1.6 LS, HL",
+    "engineCodes": "16 HC37",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3131",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/04",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO (XE) 2.0",
+    "engineCodes": "20 H, 20 HSC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127241",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1988/01",
+    "to": "1993/12",
+    "name": "AUSTIN MONTEGO (XE) 2.0",
+    "engineCodes": "20HL",
+    "kw": "76",
+    "hp": "103",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3132",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "2.0 Mayfair",
+    "from": "1984/04",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO (XE) 2.0 Mayfair",
+    "engineCodes": "20 H(EFI)",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3133",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ozuukxlu3x6jrtjvfkfj.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1984/04",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO (XE) 2.0 Turbo",
+    "engineCodes": "20 HC85",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3134",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxouvsztg5l2gwrweequ.png"
+        }
+      }
+    },
+    "model": "1.6 LS",
+    "from": "1984/10",
+    "to": "1988/08",
+    "name": "AUSTIN MONTEGO Estate (XE) 1.6 LS",
+    "engineCodes": "16 HC37",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_13989",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxouvsztg5l2gwrweequ.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1984/10",
+    "to": "1991/08",
+    "name": "AUSTIN MONTEGO Estate (XE) 2.0",
+    "engineCodes": "20 H, 20 HSC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3135",
+    "manufacturer": {
+      "title": "AUSTIN"
+    },
+    "family": "MONTEGO",
+    "series": {
+      "title": "MONTEGO Estate (XE)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fxouvsztg5l2gwrweequ.png"
+        }
+      }
+    },
+    "model": "2.0 HLI",
+    "from": "1984/10",
+    "to": "1992/09",
+    "name": "AUSTIN MONTEGO Estate (XE) 2.0 HLI",
+    "engineCodes": "20 H",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  }
+]

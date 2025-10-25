@@ -1,0 +1,2186 @@
+[
+  {
+    "code": "CAR_9426",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "ARNAGE",
+    "series": {
+      "title": "ARNAGE (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tm0hh157rcfvlhf26pz5.png"
+        }
+      }
+    },
+    "model": "4.4 V8",
+    "from": "1998/03",
+    "to": "2013/12",
+    "name": "BENTLEY ARNAGE (RBS_) 4.4 V8",
+    "engineCodes": "M62448S3",
+    "kw": "260",
+    "hp": "354",
+    "ccm": "4398",
+    "liters": "4.4",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_13876",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "ARNAGE",
+    "series": {
+      "title": "ARNAGE (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tm0hh157rcfvlhf26pz5.png"
+        }
+      }
+    },
+    "model": "6.7 V8",
+    "from": "1999/09",
+    "to": "2003/08",
+    "name": "BENTLEY ARNAGE (RBS_) 6.7 V8",
+    "engineCodes": "L 410 IT",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131906",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "ARNAGE",
+    "series": {
+      "title": "ARNAGE (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tm0hh157rcfvlhf26pz5.png"
+        }
+      }
+    },
+    "model": "6.7 V8 T",
+    "from": "2002/02",
+    "to": "2005/08",
+    "name": "BENTLEY ARNAGE (RBS_) 6.7 V8 T",
+    "engineCodes": "n/a",
+    "kw": "336",
+    "hp": "457",
+    "ccm": "6747",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16607",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "ARNAGE",
+    "series": {
+      "title": "ARNAGE (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tm0hh157rcfvlhf26pz5.png"
+        }
+      }
+    },
+    "model": "6.8 V8 T",
+    "from": "2002/02",
+    "to": "2009/10",
+    "name": "BENTLEY ARNAGE (RBS_) 6.8 V8 T",
+    "engineCodes": "L 410 M1T5",
+    "kw": "336",
+    "hp": "457",
+    "ccm": "6761",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31669",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "ARNAGE",
+    "series": {
+      "title": "ARNAGE (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tm0hh157rcfvlhf26pz5.png"
+        }
+      }
+    },
+    "model": "6.8 V8 T",
+    "from": "2002/02",
+    "to": "2009/10",
+    "name": "BENTLEY ARNAGE (RBS_) 6.8 V8 T",
+    "engineCodes": "L 410 M1T4",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "6761",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16850",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "AZURE",
+    "series": {
+      "title": "AZURE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gbcyf6gjumazskx6d7fq.png"
+        }
+      }
+    },
+    "model": "6.75 V8",
+    "from": "1995/09",
+    "to": "1999/08",
+    "name": "BENTLEY AZURE 6.75 V8",
+    "engineCodes": "L 410 M1T",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16852",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "AZURE",
+    "series": {
+      "title": "AZURE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gbcyf6gjumazskx6d7fq.png"
+        }
+      }
+    },
+    "model": "6.75 V8",
+    "from": "1999/08",
+    "to": "2006/06",
+    "name": "BENTLEY AZURE 6.75 V8",
+    "engineCodes": "L 410 M1T2",
+    "kw": "300",
+    "hp": "408",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_16851",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "AZURE",
+    "series": {
+      "title": "AZURE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gbcyf6gjumazskx6d7fq.png"
+        }
+      }
+    },
+    "model": "6.75 V8 Mulliner",
+    "from": "1999/08",
+    "to": "2006/06",
+    "name": "BENTLEY AZURE 6.75 V8 Mulliner",
+    "engineCodes": "L 410 M1T3",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_19613",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "AZURE",
+    "series": {
+      "title": "AZURE II (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwndk9aexu2hwuq5tbbx.png"
+        }
+      }
+    },
+    "model": "6.8",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "BENTLEY AZURE II (RBS_) 6.8",
+    "engineCodes": "L 410 M1T5",
+    "kw": "336",
+    "hp": "456",
+    "ccm": "6761",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34869",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "AZURE",
+    "series": {
+      "title": "AZURE II (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iwndk9aexu2hwuq5tbbx.png"
+        }
+      }
+    },
+    "model": "6.8",
+    "from": "2006/06",
+    "to": "n/a",
+    "name": "BENTLEY AZURE II (RBS_) 6.8",
+    "engineCodes": "L 410 M1T4",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "6761",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_137036",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "3.0 Hybrid",
+    "from": "2019/01",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 3.0 Hybrid",
+    "engineCodes": "DCBE",
+    "kw": "330",
+    "hp": "449",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151616",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "3.0 Hybrid",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 3.0 Hybrid",
+    "engineCodes": "DCBE",
+    "kw": "340",
+    "hp": "462",
+    "ccm": "2995",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_124751",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "4.0 D",
+    "from": "2017/01",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 4.0 D",
+    "engineCodes": "CZAC",
+    "kw": "320",
+    "hp": "435",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134071",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "4.0 TDI",
+    "from": "2016/11",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 4.0 TDI",
+    "engineCodes": "CZAA",
+    "kw": "310",
+    "hp": "421",
+    "ccm": "3956",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_136146",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2019/03",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 6.0",
+    "engineCodes": "DDBD",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5950",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117494",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BENTAYGA",
+    "series": {
+      "title": "BENTAYGA (4V1)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gs2fk6tcmmnwziwqxgi0.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2015/10",
+    "to": "n/a",
+    "name": "BENTLEY BENTAYGA (4V1) 6.0",
+    "engineCodes": "DDBB",
+    "kw": "447",
+    "hp": "608",
+    "ccm": "5952",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_100706",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BROOKLANDS",
+    "series": {
+      "title": "BROOKLANDS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qaxwnkem4itunkbpiyuy.png"
+        }
+      }
+    },
+    "model": "6.7 R",
+    "from": "1992/10",
+    "to": "1997/09",
+    "name": "BENTLEY BROOKLANDS 6.7 R",
+    "engineCodes": "L 410 IT",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_34870",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "BROOKLANDS",
+    "series": {
+      "title": "BROOKLANDS Coupe (RBS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yto1kgadmlhbtbwbzfdc.png"
+        }
+      }
+    },
+    "model": "6.8",
+    "from": "2008/03",
+    "to": "n/a",
+    "name": "BENTLEY BROOKLANDS Coupe (RBS_) 6.8",
+    "engineCodes": "L 410 M1T4",
+    "kw": "395",
+    "hp": "537",
+    "ccm": "6761",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16856",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdrlsmcyrnkmortzkgsw.png"
+        }
+      }
+    },
+    "model": "6.75 V8 R",
+    "from": "1999/08",
+    "to": "2002/10",
+    "name": "BENTLEY CONTINENTAL 6.75 V8 R",
+    "engineCodes": "L 410 M1T2",
+    "kw": "300",
+    "hp": "408",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16853",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdrlsmcyrnkmortzkgsw.png"
+        }
+      }
+    },
+    "model": "6.75 V8 R",
+    "from": "1991/10",
+    "to": "1999/08",
+    "name": "BENTLEY CONTINENTAL 6.75 V8 R",
+    "engineCodes": "L 410 IT",
+    "kw": "265",
+    "hp": "360",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16854",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdrlsmcyrnkmortzkgsw.png"
+        }
+      }
+    },
+    "model": "6.75 V8 S",
+    "from": "1994/05",
+    "to": "1995/12",
+    "name": "BENTLEY CONTINENTAL 6.75 V8 S",
+    "engineCodes": "L 410 M1T",
+    "kw": "286",
+    "hp": "389",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16855",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xdrlsmcyrnkmortzkgsw.png"
+        }
+      }
+    },
+    "model": "6.75 V8 T Mulliner",
+    "from": "1999/08",
+    "to": "2002/10",
+    "name": "BENTLEY CONTINENTAL 6.75 V8 T Mulliner",
+    "engineCodes": "L 410 M1T3",
+    "kw": "313",
+    "hp": "426",
+    "ccm": "6747",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21922",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ctw87debfkqza7xrvcw3.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1984/07",
+    "to": "1986/09",
+    "name": "BENTLEY CONTINENTAL Convertible 6.7",
+    "engineCodes": "L 410 A",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "6747",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_21923",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ctw87debfkqza7xrvcw3.png"
+        }
+      }
+    },
+    "model": "6.75 (SCBZD)",
+    "from": "1986/01",
+    "to": "1990/12",
+    "name": "BENTLEY CONTINENTAL Convertible 6.75 (SCBZD)",
+    "engineCodes": "L 410 I",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_21924",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b3amwxewwgcopivl5rnf.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1989/10",
+    "to": "1995/04",
+    "name": "BENTLEY CONTINENTAL Convertible 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_131116",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b3amwxewwgcopivl5rnf.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1991/01",
+    "to": "1995/12",
+    "name": "BENTLEY CONTINENTAL Convertible 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_139829",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cs2chxriwgdbi4mmg5kv.png"
+        }
+      }
+    },
+    "model": "4.0 V8 AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Convertible (3S_) 4.0 V8 AWD",
+    "engineCodes": "CVDA",
+    "kw": "404",
+    "hp": "549",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_135656",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cs2chxriwgdbi4mmg5kv.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2018/12",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Convertible (3S_) 6.0 AWD",
+    "engineCodes": "DDBD",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5950",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800961",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3S_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cs2chxriwgdbi4mmg5kv.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Convertible (3S_) PHEV",
+    "engineCodes": "n/a",
+    "kw": "575",
+    "hp": "782",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_20892",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "4.0 FLEX AWD",
+    "from": "2012/02",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 4.0 FLEX AWD",
+    "engineCodes": "CMMC, CYCB",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_141525",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "4.0 GTC AWD",
+    "from": "2012/02",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 4.0 GTC AWD",
+    "engineCodes": "CMMC, CYCB",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_23287",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2006/06",
+    "to": "2011/04",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 AWD",
+    "engineCodes": "BEB, BWR, CKHD",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_11928",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2011/11",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 AWD",
+    "engineCodes": "CKHB, CVAB",
+    "kw": "423",
+    "hp": "575",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_11945",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 CS ISR",
+    "from": "2011/03",
+    "to": "2014/06",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 CS ISR",
+    "engineCodes": "CKHE, CVAC",
+    "kw": "471",
+    "hp": "641",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_34872",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 FLEX AWD",
+    "from": "2010/03",
+    "to": "2013/12",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 FLEX AWD",
+    "engineCodes": "CKHA",
+    "kw": "463",
+    "hp": "630",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_107057",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 FLEX AWD",
+    "from": "2014/05",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 FLEX AWD",
+    "engineCodes": "CVAC",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_58832",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 GTC Speed AWD",
+    "from": "2012/09",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 GTC Speed AWD",
+    "engineCodes": "CVAA",
+    "kw": "460",
+    "hp": "626",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_106277",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 GTC Speed AWD",
+    "from": "2014/05",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 GTC Speed AWD",
+    "engineCodes": "CVAC, DBDE",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_800223",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (3W_, 394)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tbduotqnlqecdlwcwvwd.png"
+        }
+      }
+    },
+    "model": "6.0 GTC Speed FLEX AWD",
+    "from": "2007/08",
+    "to": "2011/04",
+    "name": "BENTLEY CONTINENTAL Convertible (3W_, 394) 6.0 GTC Speed FLEX AWD",
+    "engineCodes": "CKHC",
+    "kw": "448",
+    "hp": "610",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_160823",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Convertible (Z24)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "PHEV (Z243BB, Z244BB)",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Convertible (Z24) PHEV (Z243BB, Z244BB)",
+    "engineCodes": "DVTC",
+    "kw": "575",
+    "hp": "782",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_139830",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3S3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcq6h24oz35t6xxkntz3.png"
+        }
+      }
+    },
+    "model": "4.0 V8 AWD",
+    "from": "2019/06",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Coupe (3S3) 4.0 V8 AWD",
+    "engineCodes": "CVDA",
+    "kw": "404",
+    "hp": "549",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128569",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3S3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcq6h24oz35t6xxkntz3.png"
+        }
+      }
+    },
+    "model": "6.0 W12 AWD",
+    "from": "2017/09",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Coupe (3S3) 6.0 W12 AWD",
+    "engineCodes": "DDBD",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5950",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_144433",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3S3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcq6h24oz35t6xxkntz3.png"
+        }
+      }
+    },
+    "model": "6.0 W12 AWD",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Coupe (3S3) 6.0 W12 AWD",
+    "engineCodes": "DDBA",
+    "kw": "485",
+    "hp": "659",
+    "ccm": "5950",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_800960",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3S3)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcq6h24oz35t6xxkntz3.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Coupe (3S3) PHEV",
+    "engineCodes": "n/a",
+    "kw": "575",
+    "hp": "782",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21253",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "4.0",
+    "from": "2011/09",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 4.0",
+    "engineCodes": "CMMC, CYCB",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_108356",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "4.0 FLEX",
+    "from": "2014/10",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 4.0 FLEX",
+    "engineCodes": "DCCA",
+    "kw": "426",
+    "hp": "579",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129520",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2011/01",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0",
+    "engineCodes": "CKHB, CVAB",
+    "kw": "423",
+    "hp": "575",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_57514",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2012/09",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0",
+    "engineCodes": "CVAA",
+    "kw": "460",
+    "hp": "626",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132107",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 AWD",
+    "from": "2015/05",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 AWD",
+    "engineCodes": "DBDA",
+    "kw": "434",
+    "hp": "590",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_9261",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 FLEX",
+    "from": "2010/11",
+    "to": "2013/12",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 FLEX",
+    "engineCodes": "CKHB",
+    "kw": "423",
+    "hp": "575",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_17827",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 GT",
+    "from": "2003/06",
+    "to": "2011/12",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 GT",
+    "engineCodes": "BEB, BWR",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_23304",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 GT Speed",
+    "from": "2007/09",
+    "to": "2011/12",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 GT Speed",
+    "engineCodes": "BWRA",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129223",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 GT Speed",
+    "from": "2014/05",
+    "to": "2016/05",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 GT Speed",
+    "engineCodes": "CVAC, DBDE",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_129206",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 GT Speed",
+    "from": "2016/05",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 GT Speed",
+    "engineCodes": "DBDD",
+    "kw": "472",
+    "hp": "642",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_34873",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 Supersports",
+    "from": "2009/10",
+    "to": "2011/12",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 Supersports",
+    "engineCodes": "BWRB, CKHA",
+    "kw": "463",
+    "hp": "630",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132108",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (3W_, 393)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/spmnkv695edutprllc8t.png"
+        }
+      }
+    },
+    "model": "6.0 Supersports AWD",
+    "from": "2017/01",
+    "to": "2018/07",
+    "name": "BENTLEY CONTINENTAL Coupe (3W_, 393) 6.0 Supersports AWD",
+    "engineCodes": "DJLA",
+    "kw": "522",
+    "hp": "710",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_160310",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL Coupe (Z23)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "PHEV (Z233BB, Z234BB)",
+    "from": "2024/11",
+    "to": "n/a",
+    "name": "BENTLEY CONTINENTAL Coupe (Z23) PHEV (Z233BB, Z234BB)",
+    "engineCodes": "n/a",
+    "kw": "575",
+    "hp": "782",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18595",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL FLYING SPUR (3W_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tdk5wxnxwl6gzv77ymql.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2005/03",
+    "to": "2010/12",
+    "name": "BENTLEY CONTINENTAL FLYING SPUR (3W_) 6.0",
+    "engineCodes": "BEB, BWR",
+    "kw": "412",
+    "hp": "560",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28260",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CONTINENTAL",
+    "series": {
+      "title": "CONTINENTAL FLYING SPUR (3W_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tdk5wxnxwl6gzv77ymql.png"
+        }
+      }
+    },
+    "model": "6.0 FLEX",
+    "from": "2008/09",
+    "to": "2013/02",
+    "name": "BENTLEY CONTINENTAL FLYING SPUR (3W_) 6.0 FLEX",
+    "engineCodes": "BWRA, CKHC",
+    "kw": "449",
+    "hp": "610",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131171",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xwy9dlpi8xznrermywyk.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1971/03",
+    "to": "1984/06",
+    "name": "BENTLEY CORNICHE Convertible 6.75",
+    "engineCodes": "J5D",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_125271",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "CORNICHE",
+    "series": {
+      "title": "CORNICHE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gi1eryb2165sqmthrafm.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1971/03",
+    "to": "1984/06",
+    "name": "BENTLEY CORNICHE Coupe 6.75",
+    "engineCodes": "J5D",
+    "kw": "156",
+    "hp": "212",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_21985",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "EIGHT",
+    "series": {
+      "title": "EIGHT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wzxmlgtp8fsnzsldk8pr.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1989/10",
+    "to": "1992/09",
+    "name": "BENTLEY EIGHT 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "166",
+    "hp": "226",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21983",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "EIGHT",
+    "series": {
+      "title": "EIGHT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wzxmlgtp8fsnzsldk8pr.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BENTLEY EIGHT 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "176",
+    "hp": "239",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_21984",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "EIGHT",
+    "series": {
+      "title": "EIGHT",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wzxmlgtp8fsnzsldk8pr.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1986/10",
+    "to": "1989/09",
+    "name": "BENTLEY EIGHT 6.75",
+    "engineCodes": "L 410 I",
+    "kw": "221",
+    "hp": "301",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_105576",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (4W_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qcxfjdmcqfojm3iw2zom.png"
+        }
+      }
+    },
+    "model": "4.0 FLEX",
+    "from": "2013/03",
+    "to": "n/a",
+    "name": "BENTLEY FLYING SPUR (4W_) 4.0 FLEX",
+    "engineCodes": "CMMC, CYCB",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Ethanol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129483",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (4W_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qcxfjdmcqfojm3iw2zom.png"
+        }
+      }
+    },
+    "model": "4.0 V8",
+    "from": "2013/03",
+    "to": "2020/10",
+    "name": "BENTLEY FLYING SPUR (4W_) 4.0 V8",
+    "engineCodes": "CMMC, CYCB",
+    "kw": "373",
+    "hp": "507",
+    "ccm": "3993",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26936",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (4W_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qcxfjdmcqfojm3iw2zom.png"
+        }
+      }
+    },
+    "model": "6.0 W12",
+    "from": "2013/03",
+    "to": "2020/10",
+    "name": "BENTLEY FLYING SPUR (4W_) 6.0 W12",
+    "engineCodes": "CVAA, DBDB",
+    "kw": "460",
+    "hp": "626",
+    "ccm": "5998",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_146534",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (ZG2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uc2wwcpxwtkiwfvvaz3t.png"
+        }
+      }
+    },
+    "model": "2.9 TFSi PHEV",
+    "from": "2021/11",
+    "to": "n/a",
+    "name": "BENTLEY FLYING SPUR (ZG2_) 2.9 TFSi PHEV",
+    "engineCodes": "DGPF",
+    "kw": "400",
+    "hp": "544",
+    "ccm": "2894",
+    "liters": "2.9",
+    "cylinders": "6",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143420",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (ZG2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uc2wwcpxwtkiwfvvaz3t.png"
+        }
+      }
+    },
+    "model": "4.0 V8 FSI",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "BENTLEY FLYING SPUR (ZG2_) 4.0 V8 FSI",
+    "engineCodes": "CVDA",
+    "kw": "404",
+    "hp": "550",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_138905",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (ZG2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uc2wwcpxwtkiwfvvaz3t.png"
+        }
+      }
+    },
+    "model": "6.0 W12 TSI 4WD (ZG21BB)",
+    "from": "2019/04",
+    "to": "n/a",
+    "name": "BENTLEY FLYING SPUR (ZG2_) 6.0 W12 TSI 4WD (ZG21BB)",
+    "engineCodes": "DDBD",
+    "kw": "467",
+    "hp": "635",
+    "ccm": "5950",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_800959",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "FLYING",
+    "series": {
+      "title": "FLYING SPUR (ZG2_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/uc2wwcpxwtkiwfvvaz3t.png"
+        }
+      }
+    },
+    "model": "V8 PHEV",
+    "from": "2024/10",
+    "to": "n/a",
+    "name": "BENTLEY FLYING SPUR (ZG2_) V8 PHEV",
+    "engineCodes": "n/a",
+    "kw": "575",
+    "hp": "782",
+    "ccm": "3996",
+    "liters": "4.0",
+    "cylinders": "8",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_22174",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "MULSANNE",
+    "series": {
+      "title": "MULSANNE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j94e4fgtndbq8ybjja81.png"
+        }
+      }
+    },
+    "model": "6.75 S",
+    "from": "1989/10",
+    "to": "1992/09",
+    "name": "BENTLEY MULSANNE 6.75 S",
+    "engineCodes": "L 410 I",
+    "kw": "166",
+    "hp": "226",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_34838",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "MULSANNE",
+    "series": {
+      "title": "MULSANNE (3Y_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pkaq7iisvpkff64twn1d.png"
+        }
+      }
+    },
+    "model": "6.8",
+    "from": "2009/09",
+    "to": "2020/07",
+    "name": "BENTLEY MULSANNE (3Y_) 6.8",
+    "engineCodes": "CKBB, CZMB",
+    "kw": "377",
+    "hp": "513",
+    "ccm": "6752",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_108354",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "MULSANNE",
+    "series": {
+      "title": "MULSANNE (3Y_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pkaq7iisvpkff64twn1d.png"
+        }
+      }
+    },
+    "model": "6.8 Speed",
+    "from": "2014/09",
+    "to": "2020/12",
+    "name": "BENTLEY MULSANNE (3Y_) 6.8 Speed",
+    "engineCodes": "CZMA",
+    "kw": "395",
+    "hp": "537",
+    "ccm": "6752",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_125155",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "T1",
+    "series": {
+      "title": "T1 SERIES Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kx7ycgqua3w37leahg0e.png"
+        }
+      }
+    },
+    "model": "6.2",
+    "from": "1965/09",
+    "to": "1971/02",
+    "name": "BENTLEY T1 SERIES Saloon 6.2",
+    "engineCodes": "n/a",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "6230",
+    "liters": "6.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_35592",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "T1",
+    "series": {
+      "title": "T1 SERIES Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kx7ycgqua3w37leahg0e.png"
+        }
+      }
+    },
+    "model": "6.8",
+    "from": "1974/09",
+    "to": "1976/12",
+    "name": "BENTLEY T1 SERIES Saloon 6.8",
+    "engineCodes": "n/a",
+    "kw": "149",
+    "hp": "203",
+    "ccm": "6750",
+    "liters": "6.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_131173",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "T2",
+    "series": {
+      "title": "T2 SERIES Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vge5yu7trhcdj5cpecca.png"
+        }
+      }
+    },
+    "model": "6.75",
+    "from": "1977/10",
+    "to": "1981/02",
+    "name": "BENTLEY T2 SERIES Saloon 6.75",
+    "engineCodes": "J5D",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "6750",
+    "liters": "6.75",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59176",
+    "manufacturer": {
+      "title": "BENTLEY"
+    },
+    "family": "TURBO",
+    "series": {
+      "title": "TURBO R",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sbsvhskynpb7fl9svlom.png"
+        }
+      }
+    },
+    "model": "6.7",
+    "from": "1994/09",
+    "to": "1998/02",
+    "name": "BENTLEY TURBO R 6.7",
+    "engineCodes": "L 410 IT",
+    "kw": "287",
+    "hp": "390",
+    "ccm": "6750",
+    "liters": "6.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  }
+]

@@ -1,0 +1,450 @@
+[
+  {
+    "code": "CAR_154496",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "e-JS4",
+    "series": {
+      "title": "e-JS4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "JAC e-JS4 EV",
+    "engineCodes": "n/a",
+    "kw": "142",
+    "hp": "193",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801444",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "E30X",
+    "series": {
+      "title": "E30X",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/03",
+    "to": "n/a",
+    "name": "JAC E30X EV",
+    "engineCodes": "n/a",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127454",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "iEV6E",
+    "series": {
+      "title": "iEV6E",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2017/05",
+    "to": "n/a",
+    "name": "JAC iEV6E EV",
+    "engineCodes": "TZ210XJH5",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_132213",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "iEV7S",
+    "series": {
+      "title": "iEV7S",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2017/10",
+    "to": "n/a",
+    "name": "JAC iEV7S EV",
+    "engineCodes": "TZ200XSJH6",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154559",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "J7",
+    "series": {
+      "title": "J7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "JAC J7 1.5 T",
+    "engineCodes": "n/a",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_144463",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "J7",
+    "series": {
+      "title": "J7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "JAC J7 1.5 T",
+    "engineCodes": "n/a",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_154493",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "JS2",
+    "series": {
+      "title": "JS2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 VVT",
+    "from": "2022/12",
+    "to": "n/a",
+    "name": "JAC JS2 1.5 VVT",
+    "engineCodes": "n/a",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_152733",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "JS2",
+    "series": {
+      "title": "JS2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 VVT",
+    "from": "2022/05",
+    "to": "n/a",
+    "name": "JAC JS2 1.5 VVT",
+    "engineCodes": "n/a",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154555",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "JS3",
+    "series": {
+      "title": "JS3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6 VVT",
+    "from": "2022/01",
+    "to": "n/a",
+    "name": "JAC JS3 1.6 VVT",
+    "engineCodes": "n/a",
+    "kw": "79",
+    "hp": "107",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801529",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "M3",
+    "series": {
+      "title": "M3 Van",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "JAC M3 Van EV",
+    "engineCodes": "TZ220XSJHL",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Van"
+  },
+  {
+    "code": "CAR_123524",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "REFINE",
+    "series": {
+      "title": "REFINE S3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2016/09",
+    "to": "n/a",
+    "name": "JAC REFINE S3 1.6",
+    "engineCodes": "HFC4GB3-3D",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1590",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_151053",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "REFINE",
+    "series": {
+      "title": "REFINE S5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2015/01",
+    "to": "n/a",
+    "name": "JAC REFINE S5 2.0",
+    "engineCodes": "HFC4GA3.3D",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_154558",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "S4",
+    "series": {
+      "title": "S4",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T",
+    "from": "2022/01",
+    "to": "n/a",
+    "name": "JAC S4 1.5 T",
+    "engineCodes": "HFC4GB2.4D",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_134477",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "SHUAILING",
+    "series": {
+      "title": "SHUAILING T6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 CTI All-wheel Drive",
+    "from": "2018/01",
+    "to": "n/a",
+    "name": "JAC SHUAILING T6 2.0 CTI All-wheel Drive",
+    "engineCodes": "HFC4DB2-1D1",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1999",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_157040",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "T8",
+    "series": {
+      "title": "T8 PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.4 4WD (HFC1037)",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "JAC T8 PRO 2.4 4WD (HFC1037)",
+    "engineCodes": "4K22D4T",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_157041",
+    "manufacturer": {
+      "title": "JAC"
+    },
+    "family": "T8",
+    "series": {
+      "title": "T8 PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.4 LPG 4WD (HFC1037)",
+    "from": "2023/11",
+    "to": "n/a",
+    "name": "JAC T8 PRO 2.4 LPG 4WD (HFC1037)",
+    "engineCodes": "4K22D4T",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "2378",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  }
+]

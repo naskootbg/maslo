@@ -1,0 +1,1094 @@
+[
+  {
+    "code": "CAR_25382",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A1",
+    "series": {
+      "title": "A1",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/dporyccs7lx9kmkyiu78.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2007/04",
+    "to": "2014/12",
+    "name": "CHERY A1 1.3",
+    "engineCodes": "SQR473F",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12396",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A3",
+    "series": {
+      "title": "A3 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ek187iezfix0ygxyo2ah.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2010/08",
+    "to": "2014/12",
+    "name": "CHERY A3 Hatchback 1.6",
+    "engineCodes": "SQRD4S13, SQRE4G16",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31323",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A3",
+    "series": {
+      "title": "A3 Hatchback",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ek187iezfix0ygxyo2ah.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2009/01",
+    "to": "2010/08",
+    "name": "CHERY A3 Hatchback 1.8",
+    "engineCodes": "SQR481FC",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1845",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12395",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A3",
+    "series": {
+      "title": "A3 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9pekdglf3y5ppfvpuq9.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2010/08",
+    "to": "2014/12",
+    "name": "CHERY A3 Saloon 1.6",
+    "engineCodes": "SQRE4G16",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31324",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A3",
+    "series": {
+      "title": "A3 Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o9pekdglf3y5ppfvpuq9.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2008/11",
+    "to": "2014/12",
+    "name": "CHERY A3 Saloon 1.8",
+    "engineCodes": "SQR481FC",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1845",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_114197",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "A5",
+    "series": {
+      "title": "A5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/attnzhrdi2vu7datmj2u.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2007/09",
+    "to": "2012/12",
+    "name": "CHERY A5 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26348",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "ARRIZO",
+    "series": {
+      "title": "ARRIZO 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ludavzthdqh2oozejik8.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2013/07",
+    "to": "n/a",
+    "name": "CHERY ARRIZO 7 1.6",
+    "engineCodes": "SQRE4G16",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25383",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7bw6pagmiroywuzmm4a.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "2006/09",
+    "to": "2010/12",
+    "name": "CHERY COWIN 1.3",
+    "engineCodes": "n/a",
+    "kw": "60",
+    "hp": "80",
+    "ccm": "1349",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31330",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7bw6pagmiroywuzmm4a.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2008/07",
+    "to": "2010/05",
+    "name": "CHERY COWIN 1.5",
+    "engineCodes": "SQR477F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_117492",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7bw6pagmiroywuzmm4a.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2007/01",
+    "to": "2010/05",
+    "name": "CHERY COWIN 1.6",
+    "engineCodes": "SQR480ED",
+    "kw": "69",
+    "hp": "94",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_12376",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rfli5bvleulpg6ihxwhy.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2010/05",
+    "to": "2014/12",
+    "name": "CHERY COWIN 3 1.5",
+    "engineCodes": "SQR477F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12377",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rfli5bvleulpg6ihxwhy.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2010/05",
+    "to": "2012/12",
+    "name": "CHERY COWIN 3 1.8",
+    "engineCodes": "SQR481FC",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1845",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_12378",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rfli5bvleulpg6ihxwhy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2010/05",
+    "to": "2012/12",
+    "name": "CHERY COWIN 3 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14321",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "COWIN",
+    "series": {
+      "title": "COWIN 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arwfynifzjbt358z4xh4.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2012/03",
+    "to": "2015/12",
+    "name": "CHERY COWIN 5 1.8",
+    "engineCodes": "SQR481FC",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1845",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_25847",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "EASTAR",
+    "series": {
+      "title": "EASTAR",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/azrmykianeqogpzsnczp.png"
+        }
+      }
+    },
+    "model": "2.0 CNG",
+    "from": "2004/03",
+    "to": "2008/12",
+    "name": "CHERY EASTAR 2.0 CNG",
+    "engineCodes": "4G63-S4M",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Compressed Natural Gas (CNG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_31329",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "EASTAR",
+    "series": {
+      "title": "EASTAR CROSS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pw6ikznjgtgrdcklu5hs.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2007/06",
+    "to": "2010/12",
+    "name": "CHERY EASTAR CROSS 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_123692",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "FENGYUN",
+    "series": {
+      "title": "FENGYUN Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nqv5rmifuhozrkaqsyre.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2001/03",
+    "to": "2008/07",
+    "name": "CHERY FENGYUN Saloon 1.6",
+    "engineCodes": "SQR480ED",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_157156",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "OMODA",
+    "series": {
+      "title": "OMODA 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/txcwlhmnu7c0ola3uj2s.png"
+        }
+      }
+    },
+    "model": "1.6 (SQR7160)",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "CHERY OMODA 5 1.6 (SQR7160)",
+    "engineCodes": "SQRF4J16",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_800478",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "OMODA",
+    "series": {
+      "title": "OMODA 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/txcwlhmnu7c0ola3uj2s.png"
+        }
+      }
+    },
+    "model": "Pro",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "CHERY OMODA 5 Pro",
+    "engineCodes": "SQRF4J16",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_25396",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "QQ3",
+    "series": {
+      "title": "QQ3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u5lquehv3ytingp6okaw.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "2004/03",
+    "to": "2012/12",
+    "name": "CHERY QQ3 0.8",
+    "engineCodes": "SQR372",
+    "kw": "38",
+    "hp": "51",
+    "ccm": "812",
+    "liters": "0.8",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_113816",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "QQ3",
+    "series": {
+      "title": "QQ3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u5lquehv3ytingp6okaw.png"
+        }
+      }
+    },
+    "model": "1.0",
+    "from": "2009/12",
+    "to": "2014/12",
+    "name": "CHERY QQ3 1.0",
+    "engineCodes": "SQR472FB",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_30773",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2006/07",
+    "to": "2010/12",
+    "name": "CHERY TIGGO 1.6",
+    "engineCodes": "SQR481F",
+    "kw": "80",
+    "hp": "109",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_56081",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2006/09",
+    "to": "2008/12",
+    "name": "CHERY TIGGO 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_30775",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2006/09",
+    "to": "2009/12",
+    "name": "CHERY TIGGO 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "102",
+    "hp": "139",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22353",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2005/03",
+    "to": "2008/12",
+    "name": "CHERY TIGGO 2.0",
+    "engineCodes": "4G63-S4M",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12265",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "2.4",
+    "from": "2005/03",
+    "to": "2008/12",
+    "name": "CHERY TIGGO 2.4",
+    "engineCodes": "4G64-S4M",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "2350",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_22354",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jsduaygndmuslzdyz2pj.png"
+        }
+      }
+    },
+    "model": "2.4 All-wheel Drive",
+    "from": "2005/11",
+    "to": "2008/12",
+    "name": "CHERY TIGGO 2.4 All-wheel Drive",
+    "engineCodes": "4G64-S4M",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "2350",
+    "liters": "2.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12366",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ui3tcswyquzjgltlghka.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2010/09",
+    "to": "2014/12",
+    "name": "CHERY TIGGO 1.6",
+    "engineCodes": "SQR481F",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12370",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ui3tcswyquzjgltlghka.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2011/06",
+    "to": "2014/12",
+    "name": "CHERY TIGGO 1.6",
+    "engineCodes": "SQRE4G16",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_12367",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ui3tcswyquzjgltlghka.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "2010/04",
+    "to": "2014/12",
+    "name": "CHERY TIGGO 1.8",
+    "engineCodes": "SQR481FC",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1845",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146734",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 5x",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/edzziuih5ffpvvuvbaq5.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2021/06",
+    "to": "n/a",
+    "name": "CHERY TIGGO 5x 1.5",
+    "engineCodes": "SQRE4G15B, SQRE4G15C",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_127447",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pulqgd9t3q2jaxu8e82b.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2016/09",
+    "to": "n/a",
+    "name": "CHERY TIGGO 7 1.5",
+    "engineCodes": "SQRE4T15B",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_123416",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pulqgd9t3q2jaxu8e82b.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2016/09",
+    "to": "n/a",
+    "name": "CHERY TIGGO 7 2.0",
+    "engineCodes": "SQRD4G20",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700708",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 7 PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 TGDI (SQRE4T15C)",
+    "from": "2022/10",
+    "to": "n/a",
+    "name": "CHERY TIGGO 7 PRO 1.5 TGDI (SQRE4T15C)",
+    "engineCodes": "n/a",
+    "kw": "108",
+    "hp": "147",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_146416",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 8 PLUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wpcxtha90aeolwaj1hvi.png"
+        }
+      }
+    },
+    "model": "1.6 TGDI",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CHERY TIGGO 8 PLUS 1.6 TGDI",
+    "engineCodes": "F4J16",
+    "kw": "137",
+    "hp": "186",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146418",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 8 PLUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wpcxtha90aeolwaj1hvi.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "2021/03",
+    "to": "n/a",
+    "name": "CHERY TIGGO 8 PLUS 2.0 Turbo",
+    "engineCodes": "D4T20",
+    "kw": "125",
+    "hp": "170",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700709",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO 8 PRO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "2.0 TGDI (Kunpeng F4J20)",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "CHERY TIGGO 8 PRO 2.0 TGDI (Kunpeng F4J20)",
+    "engineCodes": "n/a",
+    "kw": "187",
+    "hp": "254",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_113953",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "TIGGO",
+    "series": {
+      "title": "TIGGO FL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qw5rogv7rcoodpan0gap.png"
+        }
+      }
+    },
+    "model": "2.0 AWD",
+    "from": "2013/10",
+    "to": "n/a",
+    "name": "CHERY TIGGO FL 2.0 AWD",
+    "engineCodes": "SQR484F",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_27015",
+    "manufacturer": {
+      "title": "CHERY"
+    },
+    "family": "V5",
+    "series": {
+      "title": "V5 MPV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/t8hffu1doij3qsoq2il2.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2006/06",
+    "to": "2007/06",
+    "name": "CHERY V5 MPV 2.0",
+    "engineCodes": "SQR484F",
+    "kw": "95",
+    "hp": "129",
+    "ccm": "1971",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  }
+]

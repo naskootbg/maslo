@@ -1,0 +1,4342 @@
+[
+  {
+    "code": "CAR_125808",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "117",
+    "series": {
+      "title": "117",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zyusqrpdppesw7ejsfqf.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1972/11",
+    "to": "1976/02",
+    "name": "ISUZU 117 1.8",
+    "engineCodes": "G180, G180-Z",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1817",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_700225",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "AMIGO",
+    "series": {
+      "title": "AMIGO (UCS_, UES_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/un2f6wyxndayknrqdnad.png"
+        }
+      }
+    },
+    "model": "3.2 (UES7)",
+    "from": "1998/01",
+    "to": "n/a",
+    "name": "ISUZU AMIGO (UCS_, UES_) 3.2 (UES7)",
+    "engineCodes": "6VD1",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_44619",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "ASCENDER",
+    "series": {
+      "title": "ASCENDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u3ztxymhk4ch8wdvuzuh.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2003/09",
+    "to": "2008/12",
+    "name": "ISUZU ASCENDER 4.2",
+    "engineCodes": "LL8(254CUL6)",
+    "kw": "205",
+    "hp": "279",
+    "ccm": "4157",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19202",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "ASCENDER",
+    "series": {
+      "title": "ASCENDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u3ztxymhk4ch8wdvuzuh.png"
+        }
+      }
+    },
+    "model": "4.2 4WD",
+    "from": "2003/03",
+    "to": "n/a",
+    "name": "ISUZU ASCENDER 4.2 4WD",
+    "engineCodes": "LL8(254CUL6)",
+    "kw": "217",
+    "hp": "295",
+    "ccm": "4157",
+    "liters": "4.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_132999",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "ASCENDER",
+    "series": {
+      "title": "ASCENDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u3ztxymhk4ch8wdvuzuh.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2002/06",
+    "to": "2007/09",
+    "name": "ISUZU ASCENDER 5.3 4WD",
+    "engineCodes": "LM4",
+    "kw": "220",
+    "hp": "299",
+    "ccm": "5327",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_133000",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "ASCENDER",
+    "series": {
+      "title": "ASCENDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u3ztxymhk4ch8wdvuzuh.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2003/03",
+    "to": "2009/07",
+    "name": "ISUZU ASCENDER 5.3 4WD",
+    "engineCodes": "LH6(325CUV8)",
+    "kw": "216",
+    "hp": "294",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_19204",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "ASCENDER",
+    "series": {
+      "title": "ASCENDER",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u3ztxymhk4ch8wdvuzuh.png"
+        }
+      }
+    },
+    "model": "5.3 4WD",
+    "from": "2003/03",
+    "to": "n/a",
+    "name": "ISUZU ASCENDER 5.3 4WD",
+    "engineCodes": "LH6(325CUV8)",
+    "kw": "224",
+    "hp": "305",
+    "ccm": "5328",
+    "liters": "5.3",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_44624",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "AXIOM",
+    "series": {
+      "title": "AXIOM SUV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.5 4WD",
+    "from": "2001/09",
+    "to": "2003/12",
+    "name": "ISUZU AXIOM SUV 3.5 4WD",
+    "engineCodes": "6VE1",
+    "kw": "172",
+    "hp": "234",
+    "ccm": "3494",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_16782",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.0 4WD (KB43, KB48)",
+    "from": "1983/01",
+    "to": "1988/03",
+    "name": "ISUZU CAMPO (KB) 2.0 4WD (KB43, KB48)",
+    "engineCodes": "4ZC1",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_9194",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.0 4WD (KB48)",
+    "from": "1985/06",
+    "to": "1988/12",
+    "name": "ISUZU CAMPO (KB) 2.0 4WD (KB48)",
+    "engineCodes": "G200Z",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_9195",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.0 (KB28)",
+    "from": "1985/06",
+    "to": "1988/12",
+    "name": "ISUZU CAMPO (KB) 2.0 (KB28)",
+    "engineCodes": "G200Z",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_128426",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.2 4WD",
+    "from": "1988/04",
+    "to": "1988/12",
+    "name": "ISUZU CAMPO (KB) 2.2 4WD",
+    "engineCodes": "4ZD1",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2254",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_14246",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.2 D 4WD (KBD42, KBD47)",
+    "from": "1983/01",
+    "to": "1990/12",
+    "name": "ISUZU CAMPO (KB) 2.2 D 4WD (KBD42, KBD47)",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_14245",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.2 D (KBD27)",
+    "from": "1986/04",
+    "to": "1990/12",
+    "name": "ISUZU CAMPO (KB) 2.2 D (KBD27)",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_127361",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.2 D (KDB23, KDB28)",
+    "from": "1978/08",
+    "to": "1982/12",
+    "name": "ISUZU CAMPO (KB) 2.2 D (KDB23, KDB28)",
+    "engineCodes": "C220",
+    "kw": "36",
+    "hp": "49",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_6109",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.2 (TFS)",
+    "from": "1989/01",
+    "to": "1990/12",
+    "name": "ISUZU CAMPO (KB) 2.2 (TFS)",
+    "engineCodes": "4ZD1",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2254",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_9197",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.5 D 4WD (KBD47)",
+    "from": "1983/01",
+    "to": "1990/12",
+    "name": "ISUZU CAMPO (KB) 2.5 D 4WD (KBD47)",
+    "engineCodes": "4JA1",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_9196",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (KB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bvqk35thaqijmhvhh7fg.png"
+        }
+      }
+    },
+    "model": "2.5 D (KB27)",
+    "from": "1983/01",
+    "to": "1990/12",
+    "name": "ISUZU CAMPO (KB) 2.5 D (KB27)",
+    "engineCodes": "4JA1",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700224",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (TFR_, TFS))",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyv5au7bpevvzf9dfmzd.png"
+        }
+      }
+    },
+    "model": "2.2 D (TFR52)",
+    "from": "1988/08",
+    "to": "n/a",
+    "name": "ISUZU CAMPO (TFR_, TFS)) 2.2 D (TFR52)",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700223",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (TFR_, TFS))",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyv5au7bpevvzf9dfmzd.png"
+        }
+      }
+    },
+    "model": "2.3 (TFR16)",
+    "from": "1988/08",
+    "to": "n/a",
+    "name": "ISUZU CAMPO (TFR_, TFS)) 2.3 (TFR16)",
+    "engineCodes": "4ZD1",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2300",
+    "liters": "2.3",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700222",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (TFR_, TFS))",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyv5au7bpevvzf9dfmzd.png"
+        }
+      }
+    },
+    "model": "2.5 D (TFR54)",
+    "from": "1991/09",
+    "to": "n/a",
+    "name": "ISUZU CAMPO (TFR_, TFS)) 2.5 D (TFR54)",
+    "engineCodes": "4JA1",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700031",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (TFR_, TFS))",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyv5au7bpevvzf9dfmzd.png"
+        }
+      }
+    },
+    "model": "3.1 TD 4WD (TFS69)",
+    "from": "1991/09",
+    "to": "n/a",
+    "name": "ISUZU CAMPO (TFR_, TFS)) 3.1 TD 4WD (TFS69)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3100",
+    "liters": "3.1",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700221",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "CAMPO",
+    "series": {
+      "title": "CAMPO (TFR_, TFS))",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pyv5au7bpevvzf9dfmzd.png"
+        }
+      }
+    },
+    "model": "3.1 TD (TFR69)",
+    "from": "1991/09",
+    "to": "n/a",
+    "name": "ISUZU CAMPO (TFR_, TFS)) 3.1 TD (TFR69)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3100",
+    "liters": "3.1",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_19198",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD 4x4 (TFS54)",
+    "from": "2002/05",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 2.5 DiTD 4x4 (TFS54)",
+    "engineCodes": "4JA1-TC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_22498",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD 4x4 (TFS86_)",
+    "from": "2007/01",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 2.5 DiTD 4x4 (TFS86_)",
+    "engineCodes": "4JK1-TC",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_30514",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD (TFR86_)",
+    "from": "2006/10",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 2.5 DiTD (TFR86_)",
+    "engineCodes": "4JK1-TC",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_23083",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD (TFR86_, TFR54_)",
+    "from": "2002/10",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 2.5 DiTD (TFR86_, TFR54_)",
+    "engineCodes": "4JA1-TC",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_128422",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "3.0 D 4WD (TFS77H)",
+    "from": "2003/06",
+    "to": "2004/10",
+    "name": "ISUZU D-MAX I (TFR, TFS) 3.0 D 4WD (TFS77H)",
+    "engineCodes": "4JH1-T",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_19199",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "3.0 DiTD 4x4 (TFS77H)",
+    "from": "2002/05",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 3.0 DiTD 4x4 (TFS77H)",
+    "engineCodes": "4JH1-TC",
+    "kw": "96",
+    "hp": "131",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_22499",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "3.0 DiTD 4x4 (TFS85_)",
+    "from": "2007/01",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 3.0 DiTD 4x4 (TFS85_)",
+    "engineCodes": "4JJ1-TC, 4JJ1E4C-L",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_34518",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gczfghhqyvjo8ragxlbq.png"
+        }
+      }
+    },
+    "model": "3.0 DiTD (TFR85_)",
+    "from": "2007/01",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I (TFR, TFS) 3.0 DiTD (TFR85_)",
+    "engineCodes": "4JJ1-TC, 4JJ1E4C-L",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_130307",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ma2pyhgl8vlatyavfbgb.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD",
+    "from": "2006/10",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I Platform/Chassis (TFR, TFS) 2.5 DiTD",
+    "engineCodes": "4JK1-TC",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_138829",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ma2pyhgl8vlatyavfbgb.png"
+        }
+      }
+    },
+    "model": "2.5 DiTD 4x4",
+    "from": "2006/10",
+    "to": "2012/10",
+    "name": "ISUZU D-MAX I Platform/Chassis (TFR, TFS) 2.5 DiTD 4x4",
+    "engineCodes": "4JK1-TC",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_34517",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX I Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ma2pyhgl8vlatyavfbgb.png"
+        }
+      }
+    },
+    "model": "3.0 D 4x4",
+    "from": "2007/01",
+    "to": "2012/06",
+    "name": "ISUZU D-MAX I Platform/Chassis (TFR, TFS) 3.0 D 4x4",
+    "engineCodes": "4JJ1-TC",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_126055",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y8fcphpv9uulmwcboupa.png"
+        }
+      }
+    },
+    "model": "1.9 Ddi 4x4 (TFS87J)",
+    "from": "2017/03",
+    "to": "2022/12",
+    "name": "ISUZU D-MAX II (TFR, TFS) 1.9 Ddi 4x4 (TFS87J)",
+    "engineCodes": "RZ4E-TC",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_126051",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y8fcphpv9uulmwcboupa.png"
+        }
+      }
+    },
+    "model": "1.9 Ddi (TFR87J)",
+    "from": "2017/03",
+    "to": "2022/12",
+    "name": "ISUZU D-MAX II (TFR, TFS) 1.9 Ddi (TFR87J)",
+    "engineCodes": "RZ4E-TC",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_55091",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y8fcphpv9uulmwcboupa.png"
+        }
+      }
+    },
+    "model": "2.5 CRDi 4x4 (TFS86J)",
+    "from": "2012/06",
+    "to": "2018/12",
+    "name": "ISUZU D-MAX II (TFR, TFS) 2.5 CRDi 4x4 (TFS86J)",
+    "engineCodes": "4JK-1E5-TC, 4JK1E5S-L",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_55099",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/y8fcphpv9uulmwcboupa.png"
+        }
+      }
+    },
+    "model": "2.5 CRDi (TFR86J)",
+    "from": "2012/06",
+    "to": "2018/12",
+    "name": "ISUZU D-MAX II (TFR, TFS) 2.5 CRDi (TFR86J)",
+    "engineCodes": "4JK-1E5-TC, 4JK1E5S-L",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_113463",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlklbbrsdhwnvyklnbsc.png"
+        }
+      }
+    },
+    "model": "2.5 CRDi",
+    "from": "2012/06",
+    "to": "n/a",
+    "name": "ISUZU D-MAX II Platform/Chassis (TFR, TFS) 2.5 CRDi",
+    "engineCodes": "4JK1-TCY",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_113464",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX II Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jlklbbrsdhwnvyklnbsc.png"
+        }
+      }
+    },
+    "model": "2.5 CRDi 4WD",
+    "from": "2012/06",
+    "to": "n/a",
+    "name": "ISUZU D-MAX II Platform/Chassis (TFR, TFS) 2.5 CRDi 4WD",
+    "engineCodes": "4JK1-TCY",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_146715",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iajkwamhccewuk97rm4v.png"
+        }
+      }
+    },
+    "model": "1.9 DDI 4x4 (TFS87)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III (TFR, TFS) 1.9 DDI 4x4 (TFS87)",
+    "engineCodes": "RZ4E-TCX",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_146714",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iajkwamhccewuk97rm4v.png"
+        }
+      }
+    },
+    "model": "1.9 DDI (TFR87)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III (TFR, TFS) 1.9 DDI (TFR87)",
+    "engineCodes": "RZ4E-TCX",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_141767",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iajkwamhccewuk97rm4v.png"
+        }
+      }
+    },
+    "model": "1.9 DDI (TFR87J, TFR87)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III (TFR, TFS) 1.9 DDI (TFR87J, TFR87)",
+    "engineCodes": "RZ4E-TC",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_140381",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iajkwamhccewuk97rm4v.png"
+        }
+      }
+    },
+    "model": "3.0 DDI 4x4 (TFS40J)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III (TFR, TFS) 3.0 DDI 4x4 (TFS40J)",
+    "engineCodes": "4JJ1-TC",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_801987",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/iajkwamhccewuk97rm4v.png"
+        }
+      }
+    },
+    "model": "BEV 4x4",
+    "from": "2025/05",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III (TFR, TFS) BEV 4x4",
+    "engineCodes": "n/a",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_157597",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "D-MAX",
+    "series": {
+      "title": "D-MAX III Platform/Chassis (TFR, TFS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.9 DDI 4x4",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "ISUZU D-MAX III Platform/Chassis (TFR, TFS) 1.9 DDI 4x4",
+    "engineCodes": "RZ4E-TCX",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1898",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Platform/Chassis"
+  },
+  {
+    "code": "CAR_125806",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "FLORIAN",
+    "series": {
+      "title": "FLORIAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cegq8apo5rnswpf1dpts.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1967/04",
+    "to": "1975/12",
+    "name": "ISUZU FLORIAN 1.6",
+    "engineCodes": "G161-A",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1584",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_125805",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "FLORIAN",
+    "series": {
+      "title": "FLORIAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cegq8apo5rnswpf1dpts.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1976/01",
+    "to": "1983/03",
+    "name": "ISUZU FLORIAN 1.6",
+    "engineCodes": "G161-D",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1584",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_125807",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "FLORIAN",
+    "series": {
+      "title": "FLORIAN Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/khotksr74m5veivptaae.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1967/04",
+    "to": "1975/12",
+    "name": "ISUZU FLORIAN Estate 1.6",
+    "engineCodes": "G161-A",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1584",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_18647",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI 1.5",
+    "engineCodes": "4XC1",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_700218",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.5 T (JT151)",
+    "from": "1990/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI 1.5 T (JT151)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_18648",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI 1.6",
+    "engineCodes": "4XE1-WU",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18649",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI 1.6",
+    "engineCodes": "4XE1-WUT",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_700213",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.7 D (JT641)",
+    "from": "1990/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI 1.7 D (JT641)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1700",
+    "liters": "1.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_18651",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.7 TD",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI 1.7 TD",
+    "engineCodes": "4EE1",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1686",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_18650",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qdzbptg2woad3cnfttwp.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI 1.8",
+    "engineCodes": "4XF1",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1809",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128431",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1984/10",
+    "to": "1990/06",
+    "name": "ISUZU GEMINI (JT) 1.3",
+    "engineCodes": "4XB1",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_9192",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1988/02",
+    "to": "1990/12",
+    "name": "ISUZU GEMINI (JT) 1.5",
+    "engineCodes": "4XC1U Kat.",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_125793",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1985/01",
+    "to": "1987/12",
+    "name": "ISUZU GEMINI (JT) 1.5",
+    "engineCodes": "4XC1U",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_27740",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1988/02",
+    "to": "1990/06",
+    "name": "ISUZU GEMINI (JT) 1.5",
+    "engineCodes": "4XC1UT",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4464",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5 D",
+    "from": "1988/02",
+    "to": "1990/12",
+    "name": "ISUZU GEMINI (JT) 1.5 D",
+    "engineCodes": "4EC1",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4468",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5 TD",
+    "from": "1988/02",
+    "to": "1990/12",
+    "name": "ISUZU GEMINI (JT) 1.5 TD",
+    "engineCodes": "4EC1T",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_700219",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.5 T (JT150)",
+    "from": "1986/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI (JT) 1.5 T (JT150)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_125799",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.6 GTi 16V",
+    "from": "1988/03",
+    "to": "1990/06",
+    "name": "ISUZU GEMINI (JT) 1.6 GTi 16V",
+    "engineCodes": "4XE1",
+    "kw": "92",
+    "hp": "125",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4469",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/giubzq2vhysdjtzifboi.png"
+        }
+      }
+    },
+    "model": "1.6 GTI 16V",
+    "from": "1988/08",
+    "to": "1990/12",
+    "name": "ISUZU GEMINI (JT) 1.6 GTI 16V",
+    "engineCodes": "4XE1",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_700212",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI (PFD_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kjsyir45n7u8af74wp6t.png"
+        }
+      }
+    },
+    "model": "1.8 D (PFD60)",
+    "from": "1980/01",
+    "to": "n/a",
+    "name": "ISUZU GEMINI (PFD_) 1.8 D (PFD60)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1800",
+    "liters": "1.8",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_128435",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Coupe (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xsb8mekwk2hzltdp1tn6.png"
+        }
+      }
+    },
+    "model": "1.6 i Turbo",
+    "from": "1990/07",
+    "to": "1993/09",
+    "name": "ISUZU GEMINI Coupe (JT) 1.6 i Turbo",
+    "engineCodes": "4XE1-WUT",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_132050",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Coupe (PF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e7lxo9vmd6fkjyobpla2.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1974/06",
+    "to": "1984/09",
+    "name": "ISUZU GEMINI Coupe (PF_) 1.5",
+    "engineCodes": "n/a",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_22039",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qkvardysmnvjhzhm582e.png"
+        }
+      }
+    },
+    "model": "1.5 D",
+    "from": "1980/09",
+    "to": "1984/09",
+    "name": "ISUZU GEMINI Saloon 1.5 D",
+    "engineCodes": "4EC1",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_125792",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qkvardysmnvjhzhm582e.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1977/09",
+    "to": "1985/12",
+    "name": "ISUZU GEMINI Saloon 1.8",
+    "engineCodes": "G180-Z",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1817",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18653",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.5 i",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.5 i",
+    "engineCodes": "4XC1",
+    "kw": "73",
+    "hp": "99",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700217",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.5 T (JT151)",
+    "from": "1990/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI Saloon 1.5 T (JT151)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_115939",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.6 i",
+    "engineCodes": "4XE1-V",
+    "kw": "71",
+    "hp": "96",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18654",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.6 i",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.6 i",
+    "engineCodes": "4XE1-WU",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18655",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.6 i Turbo",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.6 i Turbo",
+    "engineCodes": "4XE1-WUT",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_128434",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.6 i Turbo",
+    "from": "1990/07",
+    "to": "1993/09",
+    "name": "ISUZU GEMINI Saloon 1.6 i Turbo",
+    "engineCodes": "4XE1-WUT",
+    "kw": "132",
+    "hp": "180",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700214",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.7 D (JT641)",
+    "from": "1990/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI Saloon 1.7 D (JT641)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1700",
+    "liters": "1.7",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_18652",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.7 TD",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.7 TD",
+    "engineCodes": "4EE1",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1686",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18656",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jzm7lgfe11uasj1c0ucg.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU GEMINI Saloon 1.8",
+    "engineCodes": "4XF1",
+    "kw": "105",
+    "hp": "143",
+    "ccm": "1809",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_128433",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.3",
+    "from": "1984/10",
+    "to": "1990/06",
+    "name": "ISUZU GEMINI Saloon (JT) 1.3",
+    "engineCodes": "4XB1",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1297",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_9193",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1988/02",
+    "to": "1989/12",
+    "name": "ISUZU GEMINI Saloon (JT) 1.5",
+    "engineCodes": "4XC1U Kat.",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1471",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4461",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.5 D",
+    "from": "1988/02",
+    "to": "1989/12",
+    "name": "ISUZU GEMINI Saloon (JT) 1.5 D",
+    "engineCodes": "4EC1",
+    "kw": "37",
+    "hp": "50",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4463",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.5 TD",
+    "from": "1988/02",
+    "to": "1989/12",
+    "name": "ISUZU GEMINI Saloon (JT) 1.5 TD",
+    "engineCodes": "4EC1T",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1488",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700220",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.5 T (JT150)",
+    "from": "1986/04",
+    "to": "n/a",
+    "name": "ISUZU GEMINI Saloon (JT) 1.5 T (JT150)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1500",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_44663",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1988/09",
+    "to": "1989/12",
+    "name": "ISUZU GEMINI Saloon (JT) 1.6",
+    "engineCodes": "4XE1",
+    "kw": "93",
+    "hp": "126",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_700216",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "GEMINI",
+    "series": {
+      "title": "GEMINI Saloon (JT)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/m2kftdib9aubsr0u6stu.png"
+        }
+      }
+    },
+    "model": "1.6 12V (JT190)",
+    "from": "1988/12",
+    "to": "n/a",
+    "name": "ISUZU GEMINI Saloon (JT) 1.6 12V (JT190)",
+    "engineCodes": "n/a",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_18657",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "IMPULSE",
+    "series": {
+      "title": "IMPULSE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6fcegssaldtksmajk2s.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU IMPULSE 1.6",
+    "engineCodes": "4XE1-V",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_44664",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "IMPULSE",
+    "series": {
+      "title": "IMPULSE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6fcegssaldtksmajk2s.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/01",
+    "to": "1993/11",
+    "name": "ISUZU IMPULSE 1.6",
+    "engineCodes": "4XE1",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_18658",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "IMPULSE",
+    "series": {
+      "title": "IMPULSE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6fcegssaldtksmajk2s.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1990/01",
+    "to": "1993/12",
+    "name": "ISUZU IMPULSE 1.6",
+    "engineCodes": "4XE1-XUT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_128438",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "IMPULSE",
+    "series": {
+      "title": "IMPULSE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w6fcegssaldtksmajk2s.png"
+        }
+      }
+    },
+    "model": "1.6 4WD",
+    "from": "1990/07",
+    "to": "1993/11",
+    "name": "ISUZU IMPULSE 1.6 4WD",
+    "engineCodes": "4XE1-XUT",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1588",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_59750",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e86ys1vyw3wwvhnnyjem.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "1983/01",
+    "to": "1988/03",
+    "name": "ISUZU KB 2.0 4WD",
+    "engineCodes": "G200Z",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59751",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e86ys1vyw3wwvhnnyjem.png"
+        }
+      }
+    },
+    "model": "2.0 4WD",
+    "from": "1983/01",
+    "to": "1988/03",
+    "name": "ISUZU KB 2.0 4WD",
+    "engineCodes": "4ZC1",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_125802",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e86ys1vyw3wwvhnnyjem.png"
+        }
+      }
+    },
+    "model": "2.2 D 4WD",
+    "from": "1983/01",
+    "to": "1988/03",
+    "name": "ISUZU KB 2.2 D 4WD",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59748",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e86ys1vyw3wwvhnnyjem.png"
+        }
+      }
+    },
+    "model": "2.3 4WD",
+    "from": "1988/04",
+    "to": "1990/12",
+    "name": "ISUZU KB 2.3 4WD",
+    "engineCodes": "4ZD1",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59747",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e86ys1vyw3wwvhnnyjem.png"
+        }
+      }
+    },
+    "model": "2.5 D 4WD (KB27)",
+    "from": "1983/01",
+    "to": "1990/11",
+    "name": "ISUZU KB 2.5 D 4WD (KB27)",
+    "engineCodes": "4JA1",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_55782",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vfmvyuolo9ap0x9t8njv.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1990/12",
+    "to": "2003/09",
+    "name": "ISUZU KB 2.8 TD",
+    "engineCodes": "4JB1-TC",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_55781",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vfmvyuolo9ap0x9t8njv.png"
+        }
+      }
+    },
+    "model": "2.8 TD 4WD",
+    "from": "1990/12",
+    "to": "2000/04",
+    "name": "ISUZU KB 2.8 TD 4WD",
+    "engineCodes": "4JB1-TC",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59854",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kiw29ayxgyfven6be048.png"
+        }
+      }
+    },
+    "model": "1.6 4WD (KB40)",
+    "from": "1977/04",
+    "to": "1980/12",
+    "name": "ISUZU KB Pickup 1.6 4WD (KB40)",
+    "engineCodes": "G161",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1584",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_59852",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "KB",
+    "series": {
+      "title": "KB Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/kiw29ayxgyfven6be048.png"
+        }
+      }
+    },
+    "model": "1.6 (KB20, KB25)",
+    "from": "1977/04",
+    "to": "1980/12",
+    "name": "ISUZU KB Pickup 1.6 (KB20, KB25)",
+    "engineCodes": "G161",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1584",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_125804",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PIAZZA",
+    "series": {
+      "title": "PIAZZA (JR_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u2q81kcfo5ijub0d6oik.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1981/06",
+    "to": "1985/08",
+    "name": "ISUZU PIAZZA (JR_) 2.0",
+    "engineCodes": "n/a",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1950",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_7420",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PIAZZA",
+    "series": {
+      "title": "PIAZZA (JR_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/u2q81kcfo5ijub0d6oik.png"
+        }
+      }
+    },
+    "model": "2.0 Turbo",
+    "from": "1985/06",
+    "to": "1990/12",
+    "name": "ISUZU PIAZZA (JR_) 2.0 Turbo",
+    "engineCodes": "4ZC1-T",
+    "kw": "104",
+    "hp": "141",
+    "ccm": "1994",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_700211",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "1.6 (KB26/41)",
+    "from": "1983/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 1.6 (KB26/41)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "1600",
+    "liters": "1.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700210",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "2.0 D (KBD26)",
+    "from": "1983/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 2.0 D (KBD26)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700209",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "2.0 D (KBD41)",
+    "from": "1983/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 2.0 D (KBD41)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700018",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "2.0 (KB28/43)",
+    "from": "1984/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 2.0 (KB28/43)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2000",
+    "liters": "2.0",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700017",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "2.2 D 4WD (KBD37)",
+    "from": "1984/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 2.2 D 4WD (KBD37)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2200",
+    "liters": "2.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700208",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICK-UP",
+    "series": {
+      "title": "PICK-UP (KB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/w10e1amjgwnrn9ta9rsv.png"
+        }
+      }
+    },
+    "model": "2.2 D (KBD27)",
+    "from": "1984/01",
+    "to": "n/a",
+    "name": "ISUZU PICK-UP (KB_) 2.2 D (KBD27)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2200",
+    "liters": "2.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_24885",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1987/10",
+    "to": "1996/08",
+    "name": "ISUZU PICKUP 2.3",
+    "engineCodes": "4ZD1",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_25185",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.3 4x4",
+    "from": "1987/10",
+    "to": "1996/08",
+    "name": "ISUZU PICKUP 2.3 4x4",
+    "engineCodes": "4ZD1",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_10718",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1992/06",
+    "to": "1996/08",
+    "name": "ISUZU PICKUP 2.5 TD",
+    "engineCodes": "4JA1T",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_25186",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.6 4x4",
+    "from": "1989/10",
+    "to": "1996/08",
+    "name": "ISUZU PICKUP 2.6 4x4",
+    "engineCodes": "4ZE1",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_24886",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.6 LS",
+    "from": "1989/10",
+    "to": "1996/08",
+    "name": "ISUZU PICKUP 2.6 LS",
+    "engineCodes": "4ZE1",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_24887",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/b2tuznyvg8whdj9upxrh.png"
+        }
+      }
+    },
+    "model": "2.6 LS",
+    "from": "1987/10",
+    "to": "1990/08",
+    "name": "ISUZU PICKUP 2.6 LS",
+    "engineCodes": "4ZE1",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_10731",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP (TF)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqucb0hfbpw5bpiperqi.png"
+        }
+      }
+    },
+    "model": "2.5 TD",
+    "from": "1996/07",
+    "to": "2002/12",
+    "name": "ISUZU PICKUP (TF) 2.5 TD",
+    "engineCodes": "4JA1T",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_121667",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "PICKUP",
+    "series": {
+      "title": "PICKUP Standard Cab Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/qqucb0hfbpw5bpiperqi.png"
+        }
+      }
+    },
+    "model": "2.5 TD 4WD",
+    "from": "1992/06",
+    "to": "2002/12",
+    "name": "ISUZU PICKUP Standard Cab Pickup 2.5 TD 4WD",
+    "engineCodes": "4JA1T",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_700016",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "RODEO",
+    "series": {
+      "title": "RODEO (UCS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmola6eht0yesibbzaax.png"
+        }
+      }
+    },
+    "model": "2.6 i (UCS17)",
+    "from": "1991/01",
+    "to": "n/a",
+    "name": "ISUZU RODEO (UCS_) 2.6 i (UCS17)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "2600",
+    "liters": "2.6",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700207",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "RODEO",
+    "series": {
+      "title": "RODEO (UCS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmola6eht0yesibbzaax.png"
+        }
+      }
+    },
+    "model": "3.1 TD (UCS69)",
+    "from": "1991/10",
+    "to": "n/a",
+    "name": "ISUZU RODEO (UCS_) 3.1 TD (UCS69)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3100",
+    "liters": "3.1",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700206",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "RODEO",
+    "series": {
+      "title": "RODEO (UCS_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nmola6eht0yesibbzaax.png"
+        }
+      }
+    },
+    "model": "3.2 i 24V (UCS25)",
+    "from": "1991/10",
+    "to": "n/a",
+    "name": "ISUZU RODEO (UCS_) 3.2 i 24V (UCS25)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_44707",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "RODEO",
+    "series": {
+      "title": "RODEO Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xfcc7l2lclsd7zzzdetf.png"
+        }
+      }
+    },
+    "model": "2.2 4WD",
+    "from": "1997/09",
+    "to": "2003/12",
+    "name": "ISUZU RODEO Closed Off-Road Vehicle 2.2 4WD",
+    "engineCodes": "X 22 SE",
+    "kw": "97",
+    "hp": "132",
+    "ccm": "2198",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_44712",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "RODEO",
+    "series": {
+      "title": "RODEO Closed Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xfcc7l2lclsd7zzzdetf.png"
+        }
+      }
+    },
+    "model": "3.2 V6 4WD",
+    "from": "1997/09",
+    "to": "2004/08",
+    "name": "ISUZU RODEO Closed Off-Road Vehicle 3.2 V6 4WD",
+    "engineCodes": "6VD1 (DOHC)",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "3165",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_29277",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TF",
+    "series": {
+      "title": "TF Pickup",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wqu0jqm2pijltybft6xb.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "2000/05",
+    "to": "2003/09",
+    "name": "ISUZU TF Pickup 2.8 TD",
+    "engineCodes": "4JB1-T",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_27445",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TFR/TFS",
+    "series": {
+      "title": "TFR/TFS Pickup (TF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z94mua8ozgcxlwroxoqx.png"
+        }
+      }
+    },
+    "model": "2.3",
+    "from": "1994/09",
+    "to": "1999/08",
+    "name": "ISUZU TFR/TFS Pickup (TF_) 2.3",
+    "engineCodes": "F23A7",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_27446",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TFR/TFS",
+    "series": {
+      "title": "TFR/TFS Pickup (TF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z94mua8ozgcxlwroxoqx.png"
+        }
+      }
+    },
+    "model": "2.5 TD 4WD",
+    "from": "1988/09",
+    "to": "1991/08",
+    "name": "ISUZU TFR/TFS Pickup (TF_) 2.5 TD 4WD",
+    "engineCodes": "4JA1T",
+    "kw": "86",
+    "hp": "117",
+    "ccm": "2499",
+    "liters": "2.5",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_113309",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TFR/TFS",
+    "series": {
+      "title": "TFR/TFS Pickup (TF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z94mua8ozgcxlwroxoqx.png"
+        }
+      }
+    },
+    "model": "3.0 TDi 4WD (TFS)",
+    "from": "1999/09",
+    "to": "2002/12",
+    "name": "ISUZU TFR/TFS Pickup (TF_) 3.0 TDi 4WD (TFS)",
+    "engineCodes": "30TD",
+    "kw": "117",
+    "hp": "159",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_113312",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TFR/TFS",
+    "series": {
+      "title": "TFR/TFS Pickup (TF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z94mua8ozgcxlwroxoqx.png"
+        }
+      }
+    },
+    "model": "3.5 4WD (TFS)",
+    "from": "1995/09",
+    "to": "2002/12",
+    "name": "ISUZU TFR/TFS Pickup (TF_) 3.5 4WD (TFS)",
+    "engineCodes": "6VE1",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "3494",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_113311",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TFR/TFS",
+    "series": {
+      "title": "TFR/TFS Pickup (TF_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z94mua8ozgcxlwroxoqx.png"
+        }
+      }
+    },
+    "model": "3.5 (TFR)",
+    "from": "1995/09",
+    "to": "2002/12",
+    "name": "ISUZU TFR/TFS Pickup (TF_) 3.5 (TFR)",
+    "engineCodes": "6VE1",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "3494",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Pickup"
+  },
+  {
+    "code": "CAR_128423",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "1.9",
+    "from": "1983/07",
+    "to": "1986/10",
+    "name": "ISUZU TROOPER I (UBS) 1.9",
+    "engineCodes": "4ZD0",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_53526",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "1.9 4WD",
+    "from": "1983/01",
+    "to": "1985/12",
+    "name": "ISUZU TROOPER I (UBS) 1.9 4WD",
+    "engineCodes": "4ZD0",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_128425",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.2 D",
+    "from": "1983/01",
+    "to": "1983/12",
+    "name": "ISUZU TROOPER I (UBS) 2.2 D",
+    "engineCodes": "C223-T",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17437",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.2 D 4WD",
+    "from": "1984/05",
+    "to": "1989/12",
+    "name": "ISUZU TROOPER I (UBS) 2.2 D 4WD",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_128424",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.2 TD 4WD",
+    "from": "1984/03",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I (UBS) 2.2 TD 4WD",
+    "engineCodes": "C223-T",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_122122",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.3 4WD",
+    "from": "1984/09",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I (UBS) 2.3 4WD",
+    "engineCodes": "4ZD1",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23576",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.6 4WD",
+    "from": "1986/11",
+    "to": "1991/07",
+    "name": "ISUZU TROOPER I (UBS) 2.6 4WD",
+    "engineCodes": "4ZE1",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_56835",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.8 TD",
+    "from": "1987/10",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I (UBS) 2.8 TD",
+    "engineCodes": "4JB1-T",
+    "kw": "74",
+    "hp": "101",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4472",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.8 TD (UBS55)",
+    "from": "1987/10",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I (UBS) 2.8 TD (UBS55)",
+    "engineCodes": "4JB1-T",
+    "kw": "71",
+    "hp": "97",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4473",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gezj1hjv7xmopaitktai.png"
+        }
+      }
+    },
+    "model": "2.8 TD (UBS55)",
+    "from": "1988/10",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I (UBS) 2.8 TD (UBS55)",
+    "engineCodes": "4JB1-TC",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "2771",
+    "liters": "2.8",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700201",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.0 (UBS13)",
+    "from": "1983/01",
+    "to": "n/a",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.0 (UBS13)",
+    "engineCodes": "n/a",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "1.9",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_17070",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.0 (UBS13)",
+    "from": "1983/01",
+    "to": "1985/12",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.0 (UBS13)",
+    "engineCodes": "G200Z",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1949",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17457",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.2 D 4x4",
+    "from": "1984/05",
+    "to": "1989/07",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.2 D 4x4",
+    "engineCodes": "C223",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17071",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.2 D (UBS52)",
+    "from": "1983/01",
+    "to": "1983/12",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.2 D (UBS52)",
+    "engineCodes": "C223-T",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4476",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.2 TD (UBS52)",
+    "from": "1984/03",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.2 TD (UBS52)",
+    "engineCodes": "C223-T",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "2238",
+    "liters": "2.2",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4474",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.3 (UBS16)",
+    "from": "1985/11",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.3 (UBS16)",
+    "engineCodes": "4ZD1",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "2254",
+    "liters": "2.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_4475",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "2.6 i (UBS17)",
+    "from": "1987/10",
+    "to": "1991/12",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 2.6 i (UBS17)",
+    "engineCodes": "4ZE1",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_700200",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER I Open Off-Road Vehicle (UBS)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jmau2746okxhybdug6xx.png"
+        }
+      }
+    },
+    "model": "3.2 i 24V (UBS25)",
+    "from": "1991/10",
+    "to": "n/a",
+    "name": "ISUZU TROOPER I Open Off-Road Vehicle (UBS) 3.2 i 24V (UBS25)",
+    "engineCodes": "n/a",
+    "kw": "n/a",
+    "hp": "n/a",
+    "ccm": "3200",
+    "liters": "3.2",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_23725",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cov9vvhilcrtooloiohh.png"
+        }
+      }
+    },
+    "model": "2.6 4x4",
+    "from": "1991/08",
+    "to": "1996/04",
+    "name": "ISUZU TROOPER II (UB) 2.6 4x4",
+    "engineCodes": "4ZE1",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17438",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cov9vvhilcrtooloiohh.png"
+        }
+      }
+    },
+    "model": "3.1 TD",
+    "from": "1991/08",
+    "to": "1998/07",
+    "name": "ISUZU TROOPER II (UB) 3.1 TD",
+    "engineCodes": "4JG2 T",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "3059",
+    "liters": "3.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17446",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cov9vvhilcrtooloiohh.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1991/08",
+    "to": "1998/07",
+    "name": "ISUZU TROOPER II (UB) 3.2",
+    "engineCodes": "6VD1 (SOHC)",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3165",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_23726",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II Open Off-Road Vehicle (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vqlvwb6pebdm9pst6jbu.png"
+        }
+      }
+    },
+    "model": "2.6 4x4",
+    "from": "1991/08",
+    "to": "1996/04",
+    "name": "ISUZU TROOPER II Open Off-Road Vehicle (UB) 2.6 4x4",
+    "engineCodes": "4ZE1",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "2559",
+    "liters": "2.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17448",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II Open Off-Road Vehicle (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vqlvwb6pebdm9pst6jbu.png"
+        }
+      }
+    },
+    "model": "3.1 TD",
+    "from": "1991/08",
+    "to": "1998/07",
+    "name": "ISUZU TROOPER II Open Off-Road Vehicle (UB) 3.1 TD",
+    "engineCodes": "4JG2 T",
+    "kw": "84",
+    "hp": "114",
+    "ccm": "3059",
+    "liters": "3.1",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17447",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER II Open Off-Road Vehicle (UB)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/vqlvwb6pebdm9pst6jbu.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1991/08",
+    "to": "1998/07",
+    "name": "ISUZU TROOPER II Open Off-Road Vehicle (UB) 3.2",
+    "engineCodes": "6VD1 (SOHC)",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "3165",
+    "liters": "3.2",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14859",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0 DTI",
+    "from": "1998/05",
+    "to": "2004/08",
+    "name": "ISUZU TROOPER III 3.0 DTI",
+    "engineCodes": "4JX1",
+    "kw": "117",
+    "hp": "159",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_121922",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.0 Tdi",
+    "from": "2000/10",
+    "to": "2002/06",
+    "name": "ISUZU TROOPER III 3.0 Tdi",
+    "engineCodes": "4JX1",
+    "kw": "117",
+    "hp": "160",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_14860",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER III",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "3.5 V6 24V AWD",
+    "from": "2000/04",
+    "to": "2004/08",
+    "name": "ISUZU TROOPER III 3.5 V6 24V AWD",
+    "engineCodes": "6VE1",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "3494",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17455",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER III Open Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/muxo03zeakfonzlq6kyt.png"
+        }
+      }
+    },
+    "model": "3.0 DTI",
+    "from": "2000/04",
+    "to": "2004/08",
+    "name": "ISUZU TROOPER III Open Off-Road Vehicle 3.0 DTI",
+    "engineCodes": "4JX1T",
+    "kw": "118",
+    "hp": "160",
+    "ccm": "2999",
+    "liters": "3.0",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17454",
+    "manufacturer": {
+      "title": "ISUZU"
+    },
+    "family": "TROOPER",
+    "series": {
+      "title": "TROOPER III Open Off-Road Vehicle",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/muxo03zeakfonzlq6kyt.png"
+        }
+      }
+    },
+    "model": "3.5 V6 24V",
+    "from": "2000/04",
+    "to": "2004/08",
+    "name": "ISUZU TROOPER III Open Off-Road Vehicle 3.5 V6 24V",
+    "engineCodes": "6VE1",
+    "kw": "158",
+    "hp": "215",
+    "ccm": "3494",
+    "liters": "3.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Open Off-Road Vehicle"
+  }
+]

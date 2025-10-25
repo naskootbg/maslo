@@ -1,0 +1,702 @@
+[
+  {
+    "code": "CAR_158145",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "ATTO",
+    "series": {
+      "title": "ATTO 2",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nosvpqzs8zetapwb4fei.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "BYD ATTO 2 EV",
+    "engineCodes": "TZ200XSW",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700705",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "ATTO",
+    "series": {
+      "title": "ATTO 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/10",
+    "to": "n/a",
+    "name": "BYD ATTO 3 EV",
+    "engineCodes": "n/a",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_145263",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "DOLPHIN",
+    "series": {
+      "title": "DOLPHIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o0vknyimumd6l3ixihzl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "BYD DOLPHIN EV",
+    "engineCodes": "TZ180XSF",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_145265",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "DOLPHIN",
+    "series": {
+      "title": "DOLPHIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o0vknyimumd6l3ixihzl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2021/08",
+    "to": "n/a",
+    "name": "BYD DOLPHIN EV",
+    "engineCodes": "TZ200XSW",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_154585",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "DOLPHIN",
+    "series": {
+      "title": "DOLPHIN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o0vknyimumd6l3ixihzl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/05",
+    "to": "n/a",
+    "name": "BYD DOLPHIN EV",
+    "engineCodes": "TZ200XSQ",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_161784",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "DOLPHIN",
+    "series": {
+      "title": "DOLPHIN SURF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "BYD DOLPHIN SURF EV",
+    "engineCodes": "TZ180XSX",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_161785",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "DOLPHIN",
+    "series": {
+      "title": "DOLPHIN SURF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2025/06",
+    "to": "n/a",
+    "name": "BYD DOLPHIN SURF EV",
+    "engineCodes": "TZ200XSAU",
+    "kw": "115",
+    "hp": "156",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_147361",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "HAN",
+    "series": {
+      "title": "HAN",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n9u6asx2gbcll70gyrpo.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "BYD HAN EV All-wheel Drive",
+    "engineCodes": "TZ200XSE, TZ200XSU",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32470",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "S8",
+    "series": {
+      "title": "S8",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/n8fiyhiygn24tcy32cen.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "2009/07",
+    "to": "2013/12",
+    "name": "BYD S8 2.0",
+    "engineCodes": "BYD483QB",
+    "kw": "103",
+    "hp": "140",
+    "ccm": "1991",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_158700",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEA",
+    "series": {
+      "title": "SEA LION 07",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yedj54x1h2svnzvewivw.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "BYD SEA LION 07 EV",
+    "engineCodes": "TZ200XYT",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158701",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEA",
+    "series": {
+      "title": "SEA LION 07",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yedj54x1h2svnzvewivw.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2024/05",
+    "to": "n/a",
+    "name": "BYD SEA LION 07 EV AWD",
+    "engineCodes": "TZ200XYT, YS210XYA",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700706",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAGULL",
+    "series": {
+      "title": "SEAGULL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/axz3mwprwoydgpmblome.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "BYD SEAGULL EV",
+    "engineCodes": "n/a",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700707",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAGULL",
+    "series": {
+      "title": "SEAGULL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/axz3mwprwoydgpmblome.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/04",
+    "to": "n/a",
+    "name": "BYD SEAGULL EV",
+    "engineCodes": "n/a",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_148272",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtyfzddl36dh9b1n1xxl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "BYD SEAL EV",
+    "engineCodes": "TZ200XYL",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_154522",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtyfzddl36dh9b1n1xxl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2023/05",
+    "to": "n/a",
+    "name": "BYD SEAL EV",
+    "engineCodes": "TZ200XYN, TZ200XYS",
+    "kw": "170",
+    "hp": "231",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_148273",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtyfzddl36dh9b1n1xxl.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "BYD SEAL EV",
+    "engineCodes": "TZ200XYC, TZ200XYT",
+    "kw": "230",
+    "hp": "313",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_148274",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtyfzddl36dh9b1n1xxl.png"
+        }
+      }
+    },
+    "model": "EV AWD",
+    "from": "2022/07",
+    "to": "n/a",
+    "name": "BYD SEAL EV AWD",
+    "engineCodes": "TZ200XYC, TZ200XYT, YS210XYA",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_156138",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gtyfzddl36dh9b1n1xxl.png"
+        }
+      }
+    },
+    "model": "PHEV",
+    "from": "2023/09",
+    "to": "n/a",
+    "name": "BYD SEAL PHEV",
+    "engineCodes": "BYD476ZQC, TZ220XYH",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_158714",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL U",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmxxlqossv6xxjuvekod.png"
+        }
+      }
+    },
+    "model": "1.5 Plug-in Hybrid AWD (BYD7150)",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "BYD SEAL U 1.5 Plug-in Hybrid AWD (BYD7150)",
+    "engineCodes": "BYD-2015TZ-XS-D, BYD476ZQC, TZ220XYS",
+    "kw": "238",
+    "hp": "324",
+    "ccm": "1497",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_158713",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL U",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmxxlqossv6xxjuvekod.png"
+        }
+      }
+    },
+    "model": "1.5 Plug-in Hybrid Front-Wheel Drive",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "BYD SEAL U 1.5 Plug-in Hybrid Front-Wheel Drive",
+    "engineCodes": "BYD472QA, TZ220XYE",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157589",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL U",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmxxlqossv6xxjuvekod.png"
+        }
+      }
+    },
+    "model": "EV Front-Wheel Drive",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "BYD SEAL U EV Front-Wheel Drive",
+    "engineCodes": "TZ200XSAC",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157590",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "SEAL",
+    "series": {
+      "title": "SEAL U",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zmxxlqossv6xxjuvekod.png"
+        }
+      }
+    },
+    "model": "EV Front-Wheel Drive",
+    "from": "2024/02",
+    "to": "n/a",
+    "name": "BYD SEAL U EV Front-Wheel Drive",
+    "engineCodes": "TZ200XYM",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157588",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "TANG",
+    "series": {
+      "title": "TANG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/elkcbibfwt8unkuyssmf.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BYD TANG EV All-wheel Drive",
+    "engineCodes": "TZ200XSE, TZ200XSU",
+    "kw": "300",
+    "hp": "408",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_143298",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "TANG",
+    "series": {
+      "title": "TANG",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/elkcbibfwt8unkuyssmf.png"
+        }
+      }
+    },
+    "model": "EV All-wheel Drive",
+    "from": "2020/08",
+    "to": "n/a",
+    "name": "BYD TANG EV All-wheel Drive",
+    "engineCodes": "TZ200XSE, TZ200XSN, TZ200XSU",
+    "kw": "380",
+    "hp": "517",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_146771",
+    "manufacturer": {
+      "title": "BYD"
+    },
+    "family": "YUAN",
+    "series": {
+      "title": "YUAN PLUS",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nbcljihvzmvy6aegn1ro.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/02",
+    "to": "n/a",
+    "name": "BYD YUAN PLUS EV",
+    "engineCodes": "TZ200XSQ",
+    "kw": "150",
+    "hp": "204",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

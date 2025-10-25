@@ -1,0 +1,30 @@
+[
+  {
+    "code": "CAR_150630",
+    "manufacturer": {
+      "title": "AIWAYS"
+    },
+    "family": "U6",
+    "series": {
+      "title": "U6",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/okm54xnbmrq7sbgxwoki.png"
+        }
+      }
+    },
+    "model": "EV",
+    "from": "2022/10",
+    "to": "n/a",
+    "name": "AIWAYS U6 EV",
+    "engineCodes": "TZ220XS004",
+    "kw": "160",
+    "hp": "218",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

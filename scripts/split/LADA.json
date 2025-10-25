@@ -1,0 +1,3642 @@
+[
+  {
+    "code": "CAR_11632",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2005/12",
+    "name": "LADA 110 (2110) 1.5",
+    "engineCodes": "2110",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16479",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2000/10",
+    "to": "2005/12",
+    "name": "LADA 110 (2110) 1.5",
+    "engineCodes": "2111",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11633",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2005/12",
+    "name": "LADA 110 (2110) 1.5",
+    "engineCodes": "2111",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16480",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "2000/10",
+    "to": "2010/12",
+    "name": "LADA 110 (2110) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11634",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1995/01",
+    "to": "2005/12",
+    "name": "LADA 110 (2110) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24668",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/01",
+    "to": "2012/12",
+    "name": "LADA 110 (2110) 1.6",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_24669",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2000/01",
+    "to": "2008/12",
+    "name": "LADA 110 (2110) 1.6",
+    "engineCodes": "21124",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_113254",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2004/10",
+    "to": "2007/03",
+    "name": "LADA 110 (2110) 1.6 LPG",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11641",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "2.0 i (21106)",
+    "from": "1996/08",
+    "to": "2000/07",
+    "name": "LADA 110 (2110) 2.0 i (21106)",
+    "engineCodes": "C 20 XE",
+    "kw": "110",
+    "hp": "150",
+    "ccm": "1998",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_11642",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "110",
+    "series": {
+      "title": "110 (2110)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nwtvn63eez7oeczuphwf.png"
+        }
+      }
+    },
+    "model": "Wankel",
+    "from": "1997/06",
+    "to": "2004/09",
+    "name": "LADA 110 (2110) Wankel",
+    "engineCodes": "415",
+    "kw": "88",
+    "hp": "120",
+    "ccm": "1308",
+    "liters": "1.3",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_16481",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2000/10",
+    "to": "2009/02",
+    "name": "LADA 111 (2111) 1.5",
+    "engineCodes": "2111",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11638",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1996/01",
+    "to": "2005/12",
+    "name": "LADA 111 (2111) 1.5",
+    "engineCodes": "2111",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16482",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "2000/10",
+    "to": "2005/12",
+    "name": "LADA 111 (2111) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11639",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1995/01",
+    "to": "2002/08",
+    "name": "LADA 111 (2111) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31242",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/09",
+    "to": "2009/02",
+    "name": "LADA 111 (2111) 1.6",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31244",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "111",
+    "series": {
+      "title": "111 (2111)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tfacwlyhd3g0gx2asnfg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/09",
+    "to": "2007/12",
+    "name": "LADA 111 (2111) 1.6",
+    "engineCodes": "21124",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_16484",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2000/10",
+    "to": "2005/12",
+    "name": "LADA 112 (2112) 1.5",
+    "engineCodes": "2111",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11636",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "1995/01",
+    "to": "2004/09",
+    "name": "LADA 112 (2112) 1.5",
+    "engineCodes": "2111",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_16483",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "2000/10",
+    "to": "2005/12",
+    "name": "LADA 112 (2112) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_11637",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.5 16V",
+    "from": "1995/01",
+    "to": "2000/09",
+    "name": "LADA 112 (2112) 1.5 16V",
+    "engineCodes": "2112",
+    "kw": "70",
+    "hp": "95",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31250",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2005/01",
+    "to": "2011/12",
+    "name": "LADA 112 (2112) 1.6",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31249",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "112",
+    "series": {
+      "title": "112 (2112)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wsepy2ox3oapfxaebzhc.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2006/03",
+    "to": "2008/12",
+    "name": "LADA 112 (2112) 1.6",
+    "engineCodes": "21124",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3042",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1500",
+    "series": {
+      "title": "1200-1500 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbsda14yqun07roalqbi.png"
+        }
+      }
+    },
+    "model": "1200 (2102)",
+    "from": "1973/09",
+    "to": "1984/08",
+    "name": "LADA 1200-1500 Estate 1200 (2102)",
+    "engineCodes": "2101",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_128009",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1500",
+    "series": {
+      "title": "1200-1500 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbsda14yqun07roalqbi.png"
+        }
+      }
+    },
+    "model": "1.3 1300",
+    "from": "1974/10",
+    "to": "1979/10",
+    "name": "LADA 1200-1500 Estate 1.3 1300",
+    "engineCodes": "BA3 2105",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3046",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1500",
+    "series": {
+      "title": "1200-1500 Estate",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pbsda14yqun07roalqbi.png"
+        }
+      }
+    },
+    "model": "1500 (2102)",
+    "from": "1973/09",
+    "to": "1985/06",
+    "name": "LADA 1200-1500 Estate 1500 (2102)",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3041",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1200 L/S (2101)",
+    "from": "1970/01",
+    "to": "1986/06",
+    "name": "LADA 1200-1600 1200 L/S (2101)",
+    "engineCodes": "2101",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6629",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1300 (VAZ2101)",
+    "from": "1978/05",
+    "to": "1987/01",
+    "name": "LADA 1200-1600 1300 (VAZ2101)",
+    "engineCodes": "BA3 21011, VAZ-21011",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3043",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1300 (WAS21011)",
+    "from": "1974/08",
+    "to": "1984/08",
+    "name": "LADA 1200-1600 1300 (WAS21011)",
+    "engineCodes": "BA3 2105",
+    "kw": "51",
+    "hp": "69",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127969",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1.3 2106",
+    "from": "1976/04",
+    "to": "2005/12",
+    "name": "LADA 1200-1600 1.3 2106",
+    "engineCodes": "BA3 2105",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6627",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1500 N/S (VAZ2103)",
+    "from": "1975/11",
+    "to": "1986/10",
+    "name": "LADA 1200-1600 1500 N/S (VAZ2103)",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3045",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1500 (WAS2103, WAS2106)",
+    "from": "1972/09",
+    "to": "1984/08",
+    "name": "LADA 1200-1600 1500 (WAS2103, WAS2106)",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1458",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3047",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1600 (2106)",
+    "from": "1972/09",
+    "to": "1984/08",
+    "name": "LADA 1200-1600 1600 (2106)",
+    "engineCodes": "BA3 2106",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6630",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "1200-1600",
+    "series": {
+      "title": "1200-1600",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/avlv4nzjujv7u9eoow3e.png"
+        }
+      }
+    },
+    "model": "1600 N/L (VAZ2106, VAZ2103)",
+    "from": "1979/03",
+    "to": "2005/12",
+    "name": "LADA 1200-1600 1600 N/L (VAZ2106, VAZ2103)",
+    "engineCodes": "BA3 2106",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_144423",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "GRANTA",
+    "series": {
+      "title": "GRANTA (2190_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tmtgc0hfo6gtvuhbtzri.png"
+        }
+      }
+    },
+    "model": "1.6 (21904)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA GRANTA (2190_) 1.6 (21904)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_146518",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "GRANTA",
+    "series": {
+      "title": "GRANTA Estate (2194_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v4qszooa7hid6ifrje4l.png"
+        }
+      }
+    },
+    "model": "1.6 (21944)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA GRANTA Estate (2194_) 1.6 (21944)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_146519",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "GRANTA",
+    "series": {
+      "title": "GRANTA Estate (2194_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v4qszooa7hid6ifrje4l.png"
+        }
+      }
+    },
+    "model": "1.6 Cross (21944)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA GRANTA Estate (2194_) 1.6 Cross (21944)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_146514",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "GRANTA",
+    "series": {
+      "title": "GRANTA Hatchback (2192_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zf1nypt8s27jroto8j76.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA GRANTA Hatchback (2192_) 1.6",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_146515",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "GRANTA",
+    "series": {
+      "title": "GRANTA Liftback (2191_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nffyhxl7ze0uvwckzmmw.png"
+        }
+      }
+    },
+    "model": "1.6 (21914)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA GRANTA Liftback (2191_) 1.6 (21914)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_31253",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Estate (1117)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rq8hwrqdeva2thewmdos.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "2008/11",
+    "to": "2013/12",
+    "name": "LADA KALINA Estate (1117) 1.4 16V",
+    "engineCodes": "11194",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_32057",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Estate (1117)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rq8hwrqdeva2thewmdos.png"
+        }
+      }
+    },
+    "model": "1.4 16V LPG",
+    "from": "2008/11",
+    "to": "2013/12",
+    "name": "LADA KALINA Estate (1117) 1.4 16V LPG",
+    "engineCodes": "11194",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_26658",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Estate (1117)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rq8hwrqdeva2thewmdos.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2007/10",
+    "to": "2013/12",
+    "name": "LADA KALINA Estate (1117) 1.6",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_122294",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Estate (1117)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rq8hwrqdeva2thewmdos.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/10",
+    "to": "2013/12",
+    "name": "LADA KALINA Estate (1117) 1.6",
+    "engineCodes": "21126",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31252",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Hatchback (1119)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gthdjjh9k93onjglqbpy.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "2008/11",
+    "to": "2013/12",
+    "name": "LADA KALINA Hatchback (1119) 1.4 16V",
+    "engineCodes": "11194",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_32059",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Hatchback (1119)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gthdjjh9k93onjglqbpy.png"
+        }
+      }
+    },
+    "model": "1.4 16V LPG",
+    "from": "2008/11",
+    "to": "2013/12",
+    "name": "LADA KALINA Hatchback (1119) 1.4 16V LPG",
+    "engineCodes": "11194",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_19889",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Hatchback (1119)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gthdjjh9k93onjglqbpy.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/10",
+    "to": "2013/12",
+    "name": "LADA KALINA Hatchback (1119) 1.6",
+    "engineCodes": "21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127972",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Hatchback (1119)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gthdjjh9k93onjglqbpy.png"
+        }
+      }
+    },
+    "model": "1.6 Sport",
+    "from": "2013/06",
+    "to": "2013/12",
+    "name": "LADA KALINA Hatchback (1119) 1.6 Sport",
+    "engineCodes": "21126-77",
+    "kw": "87",
+    "hp": "118",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_105760",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA II Estate (2194_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atosrqfowx24uw3nnkzt.png"
+        }
+      }
+    },
+    "model": "1.6 (21941)",
+    "from": "2013/11",
+    "to": "2018/09",
+    "name": "LADA KALINA II Estate (2194_) 1.6 (21941)",
+    "engineCodes": "11186",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1596",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_105761",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA II Estate (2194_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/atosrqfowx24uw3nnkzt.png"
+        }
+      }
+    },
+    "model": "1.6 (21942, 21947)",
+    "from": "2013/11",
+    "to": "2018/09",
+    "name": "LADA KALINA II Estate (2194_) 1.6 (21942, 21947)",
+    "engineCodes": "21126",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_31251",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Saloon (1118)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvgdituqrcalqmxqqicl.png"
+        }
+      }
+    },
+    "model": "1.4 16V",
+    "from": "2006/09",
+    "to": "2013/12",
+    "name": "LADA KALINA Saloon (1118) 1.4 16V",
+    "engineCodes": "11194",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32058",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Saloon (1118)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvgdituqrcalqmxqqicl.png"
+        }
+      }
+    },
+    "model": "1.4 16V LPG",
+    "from": "2008/11",
+    "to": "2013/12",
+    "name": "LADA KALINA Saloon (1118) 1.4 16V LPG",
+    "engineCodes": "11194",
+    "kw": "65",
+    "hp": "88",
+    "ccm": "1390",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_19891",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINA",
+    "series": {
+      "title": "KALINA Saloon (1118)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fvgdituqrcalqmxqqicl.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2004/10",
+    "to": "2013/12",
+    "name": "LADA KALINA Saloon (1118) 1.6",
+    "engineCodes": "11183, 21114",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_148243",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "KALINKA",
+    "series": {
+      "title": "KALINKA Estate Van (21043)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ae6odeqkd4ltprxeoffw.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1985/05",
+    "to": "1998/04",
+    "name": "LADA KALINKA Estate Van (21043) 1500",
+    "engineCodes": "2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate Van"
+  },
+  {
+    "code": "CAR_146540",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "LARGUS",
+    "series": {
+      "title": "LARGUS (KS0_, RS0_, KSA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcfva4t6d4hankmhkrhu.png"
+        }
+      }
+    },
+    "model": "1.6 (KS025)",
+    "from": "2021/04",
+    "to": "n/a",
+    "name": "LADA LARGUS (KS0_, RS0_, KSA_) 1.6 (KS025)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142289",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "LARGUS",
+    "series": {
+      "title": "LARGUS (KS0_, RS0_, KSA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcfva4t6d4hankmhkrhu.png"
+        }
+      }
+    },
+    "model": "1.6 (KS035, RS035)",
+    "from": "2016/04",
+    "to": "2021/03",
+    "name": "LADA LARGUS (KS0_, RS0_, KSA_) 1.6 (KS035, RS035)",
+    "engineCodes": "11189",
+    "kw": "64",
+    "hp": "87",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142291",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "LARGUS",
+    "series": {
+      "title": "LARGUS (KS0_, RS0_, KSA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcfva4t6d4hankmhkrhu.png"
+        }
+      }
+    },
+    "model": "1.6 (KS0Y5, RS0Y5)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "LADA LARGUS (KS0_, RS0_, KSA_) 1.6 (KS0Y5, RS0Y5)",
+    "engineCodes": "K4M",
+    "kw": "77",
+    "hp": "105",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_142288",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "LARGUS",
+    "series": {
+      "title": "LARGUS (KS0_, RS0_, KSA_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jcfva4t6d4hankmhkrhu.png"
+        }
+      }
+    },
+    "model": "1.6 (RS0Y5, KS0Y5)",
+    "from": "2012/03",
+    "to": "n/a",
+    "name": "LADA LARGUS (KS0_, RS0_, KSA_) 1.6 (RS0Y5, KS0Y5)",
+    "engineCodes": "K7M",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_11646",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NADESCHDA",
+    "series": {
+      "title": "NADESCHDA (2120)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rprmfsgxv3vu5p0mfxxh.png"
+        }
+      }
+    },
+    "model": "1.7",
+    "from": "1997/12",
+    "to": "2006/12",
+    "name": "LADA NADESCHDA (2120) 1.7",
+    "engineCodes": "21213",
+    "kw": "58",
+    "hp": "79",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11648",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NADESCHDA",
+    "series": {
+      "title": "NADESCHDA (2120)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rprmfsgxv3vu5p0mfxxh.png"
+        }
+      }
+    },
+    "model": "1.7 i",
+    "from": "1997/12",
+    "to": "2006/12",
+    "name": "LADA NADESCHDA (2120) 1.7 i",
+    "engineCodes": "21214-27",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11650",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NADESCHDA",
+    "series": {
+      "title": "NADESCHDA (2120)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rprmfsgxv3vu5p0mfxxh.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1997/12",
+    "to": "2006/12",
+    "name": "LADA NADESCHDA (2120) 1.8",
+    "engineCodes": "2130",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1774",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_11649",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NADESCHDA",
+    "series": {
+      "title": "NADESCHDA (2120)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/rprmfsgxv3vu5p0mfxxh.png"
+        }
+      }
+    },
+    "model": "1.8 i",
+    "from": "1997/12",
+    "to": "2006/12",
+    "name": "LADA NADESCHDA (2120) 1.8 i",
+    "engineCodes": "VAZ-2130.1",
+    "kw": "67",
+    "hp": "91",
+    "ccm": "1774",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "MPV"
+  },
+  {
+    "code": "CAR_3064",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1600",
+    "from": "1976/12",
+    "to": "1993/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1600",
+    "engineCodes": "2121",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_3063",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1600 4x4",
+    "from": "1987/01",
+    "to": "1995/03",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1600 4x4",
+    "engineCodes": "2121",
+    "kw": "54",
+    "hp": "73",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5701",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1700 i",
+    "from": "1996/06",
+    "to": "2006/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1700 i",
+    "engineCodes": "21213, 21214",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_16485",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1700 i 4x4",
+    "from": "2000/10",
+    "to": "2015/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1700 i 4x4",
+    "engineCodes": "21213, 21214",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_12008",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1700 i 4x4 (21213, 21214)",
+    "from": "2004/05",
+    "to": "n/a",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1700 i 4x4 (21213, 21214)",
+    "engineCodes": "21214",
+    "kw": "61",
+    "hp": "83",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_32054",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1.7 LPG",
+    "from": "2002/09",
+    "to": "2015/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1.7 LPG",
+    "engineCodes": "21214",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_127967",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1.8",
+    "from": "1987/01",
+    "to": "2011/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1.8",
+    "engineCodes": "2130",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1774",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_5702",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1900 Diesel (21215)",
+    "from": "1993/01",
+    "to": "1999/08",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1900 Diesel (21215)",
+    "engineCodes": "XUD9SD",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_17944",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA Closed Off-Road Vehicle (2121, 2131)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cksqlywxgibdey7eutm7.png"
+        }
+      }
+    },
+    "model": "1900 Diesel (21215)",
+    "from": "1999/01",
+    "to": "2006/12",
+    "name": "LADA NIVA Closed Off-Road Vehicle (2121, 2131) 1900 Diesel (21215)",
+    "engineCodes": "XUD9SD",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1905",
+    "liters": "1.9",
+    "cylinders": "4",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_145610",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NIVA",
+    "series": {
+      "title": "NIVA TRAVEL Closed Off-Road Vehicle (21230)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yhi3vpzvji7fhkunubkn.png"
+        }
+      }
+    },
+    "model": "1.7 4x4 (21230)",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "LADA NIVA TRAVEL Closed Off-Road Vehicle (21230) 1.7 4x4 (21230)",
+    "engineCodes": "2123",
+    "kw": "59",
+    "hp": "80",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Closed Off-Road Vehicle"
+  },
+  {
+    "code": "CAR_3048",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1200 Junior/L (2105)",
+    "from": "1981/09",
+    "to": "2012/04",
+    "name": "LADA NOVA (2105) 1200 Junior/L (2105)",
+    "engineCodes": "2101",
+    "kw": "44",
+    "hp": "60",
+    "ccm": "1198",
+    "liters": "1.2",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_123770",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1983/09",
+    "to": "1997/12",
+    "name": "LADA NOVA (2105) 1300",
+    "engineCodes": "BA3 2105",
+    "kw": "49",
+    "hp": "66",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3049",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1300 Spezial/L (2105)",
+    "from": "1981/05",
+    "to": "2012/04",
+    "name": "LADA NOVA (2105) 1300 Spezial/L (2105)",
+    "engineCodes": "BA3 2105",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3050",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1500 Special (VAZ2105, WAS21053)",
+    "from": "1985/03",
+    "to": "2012/04",
+    "name": "LADA NOVA (2105) 1500 Special (VAZ2105, WAS21053)",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6658",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1500 S (WAS21093)",
+    "from": "1989/06",
+    "to": "2012/04",
+    "name": "LADA NOVA (2105) 1500 S (WAS21093)",
+    "engineCodes": "21083",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127970",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1986/10",
+    "to": "1994/05",
+    "name": "LADA NOVA (2105) 1.6",
+    "engineCodes": "BA3 2106",
+    "kw": "57",
+    "hp": "77",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7447",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1600 (WAS21074)",
+    "from": "1988/01",
+    "to": "2001/10",
+    "name": "LADA NOVA (2105) 1600 (WAS21074)",
+    "engineCodes": "BA3 2106",
+    "kw": "56",
+    "hp": "76",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_5700",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA (2105)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/o4htut96bmgzprmly7ns.png"
+        }
+      }
+    },
+    "model": "1700 i Classic (VAZ2107)",
+    "from": "1996/06",
+    "to": "2012/04",
+    "name": "LADA NOVA (2105) 1700 i Classic (VAZ2107)",
+    "engineCodes": "B032123",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3051",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA Estate (2104)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shnbwpqbk8rvmre762o2.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1985/09",
+    "to": "1994/12",
+    "name": "LADA NOVA Estate (2104) 1300",
+    "engineCodes": "BA3 2105",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3995",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA Estate (2104)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shnbwpqbk8rvmre762o2.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1994/08",
+    "to": "2012/04",
+    "name": "LADA NOVA Estate (2104) 1500",
+    "engineCodes": "BA3 2103",
+    "kw": "49",
+    "hp": "67",
+    "ccm": "1452",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3052",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA Estate (2104)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shnbwpqbk8rvmre762o2.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1985/09",
+    "to": "1998/04",
+    "name": "LADA NOVA Estate (2104) 1500",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_3996",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "NOVA",
+    "series": {
+      "title": "NOVA Estate (2104)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/shnbwpqbk8rvmre762o2.png"
+        }
+      }
+    },
+    "model": "1700 (21044)",
+    "from": "1994/08",
+    "to": "2012/04",
+    "name": "LADA NOVA Estate (2104) 1700 (21044)",
+    "engineCodes": "B032123",
+    "kw": "62",
+    "hp": "84",
+    "ccm": "1690",
+    "liters": "1.7",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_127236",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1996/08",
+    "to": "2007/09",
+    "name": "LADA OKA (1111_) 0.8",
+    "engineCodes": "B6113E",
+    "kw": "24",
+    "hp": "33",
+    "ccm": "750",
+    "liters": "0.8",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5923",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1988/02",
+    "to": "2008/12",
+    "name": "LADA OKA (1111_) 0.8",
+    "engineCodes": "B6113E",
+    "kw": "26",
+    "hp": "35",
+    "ccm": "750",
+    "liters": "0.8",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127968",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "0.8",
+    "from": "1996/08",
+    "to": "2007/09",
+    "name": "LADA OKA (1111_) 0.8",
+    "engineCodes": "B6113E",
+    "kw": "30",
+    "hp": "41",
+    "ccm": "750",
+    "liters": "0.8",
+    "cylinders": "2",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_123070",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "1.0 (11116)",
+    "from": "2004/10",
+    "to": "2008/12",
+    "name": "LADA OKA (1111_) 1.0 (11116)",
+    "engineCodes": "TJ376QE1",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "993",
+    "liters": "1.0",
+    "cylinders": "3",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128949",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "1.1 ASTRO (11301)",
+    "from": "2002/10",
+    "to": "2006/12",
+    "name": "LADA OKA (1111_) 1.1 ASTRO (11301)",
+    "engineCodes": "MeMZ-245",
+    "kw": "36",
+    "hp": "49",
+    "ccm": "1091",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_128955",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "OKA",
+    "series": {
+      "title": "OKA (1111_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/igdlhhu9qrns6nfjazlk.png"
+        }
+      }
+    },
+    "model": "1.1 ASTRO (113011)",
+    "from": "2006/09",
+    "to": "2007/12",
+    "name": "LADA OKA (1111_) 1.1 ASTRO (113011)",
+    "engineCodes": "MeMZ-2471",
+    "kw": "42",
+    "hp": "57",
+    "ccm": "1091",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5207",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Estate (2171)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gwknhrbbu9pvxdmn4dif.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2009/10",
+    "to": "2015/12",
+    "name": "LADA PRIORA Estate (2171) 1.6",
+    "engineCodes": "21126",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_123949",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Hatchback (2172)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pov7dvudt9vypcv3npt6.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2011/01",
+    "to": "2013/12",
+    "name": "LADA PRIORA Hatchback (2172) 1.6",
+    "engineCodes": "21116",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_26657",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Hatchback (2172)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pov7dvudt9vypcv3npt6.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2008/12",
+    "to": "2015/12",
+    "name": "LADA PRIORA Hatchback (2172) 1.6",
+    "engineCodes": "21126",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_32056",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Hatchback (2172)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/pov7dvudt9vypcv3npt6.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2008/12",
+    "to": "2013/12",
+    "name": "LADA PRIORA Hatchback (2172) 1.6 LPG",
+    "engineCodes": "21126",
+    "kw": "71",
+    "hp": "96",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_122277",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Saloon (2170_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j4qm9mix2ni1qbnagwpb.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2011/01",
+    "to": "2013/12",
+    "name": "LADA PRIORA Saloon (2170_) 1.6",
+    "engineCodes": "21116",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_26656",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Saloon (2170_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j4qm9mix2ni1qbnagwpb.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2007/04",
+    "to": "2018/07",
+    "name": "LADA PRIORA Saloon (2170_) 1.6",
+    "engineCodes": "21126",
+    "kw": "72",
+    "hp": "98",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_137654",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Saloon (2170_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j4qm9mix2ni1qbnagwpb.png"
+        }
+      }
+    },
+    "model": "1.6 (21703-28)",
+    "from": "2014/10",
+    "to": "2016/08",
+    "name": "LADA PRIORA Saloon (2170_) 1.6 (21703-28)",
+    "engineCodes": "21128",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1774",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_32055",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "PRIORA",
+    "series": {
+      "title": "PRIORA Saloon (2170_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/j4qm9mix2ni1qbnagwpb.png"
+        }
+      }
+    },
+    "model": "1.6 LPG",
+    "from": "2009/03",
+    "to": "2016/09",
+    "name": "LADA PRIORA Saloon (2170_) 1.6 LPG",
+    "engineCodes": "21126",
+    "kw": "71",
+    "hp": "96",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3057",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1100",
+    "from": "1988/02",
+    "to": "1994/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1100",
+    "engineCodes": "BA3 21081",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "1099",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7445",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1100",
+    "from": "1996/02",
+    "to": "1999/08",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1100",
+    "engineCodes": "BA3 21081",
+    "kw": "43",
+    "hp": "58",
+    "ccm": "1099",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3060",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1991/09",
+    "to": "1999/08",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3053",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1987/06",
+    "to": "1996/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3054",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1986/01",
+    "to": "1994/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_5699",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1996/02",
+    "to": "1999/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1300",
+    "engineCodes": "BA3 21115",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3061",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1991/09",
+    "to": "1996/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1500",
+    "engineCodes": "21083",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_4831",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1995/02",
+    "to": "2006/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1500",
+    "engineCodes": "2111",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_3056",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1987/09",
+    "to": "1996/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1500",
+    "engineCodes": "21083",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_105664",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1986/01",
+    "to": "1996/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1500",
+    "engineCodes": "21083",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_124031",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA (2108, 2109, 2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ev7oguejsnnxehbbfccg.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2009/02",
+    "to": "2013/12",
+    "name": "LADA SAMARA (2108, 2109, 2113, 2114) 1.6",
+    "engineCodes": "11183",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_127296",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Hatchback (2113, 2114)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/itaounetbrjuiqyq4aqn.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2003/08",
+    "to": "2013/12",
+    "name": "LADA SAMARA Hatchback (2113, 2114) 1.5",
+    "engineCodes": "21083",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_7448",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1100",
+    "from": "1991/07",
+    "to": "1999/08",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1100",
+    "engineCodes": "BA3 21081",
+    "kw": "39",
+    "hp": "53",
+    "ccm": "1099",
+    "liters": "1.1",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7442",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1991/07",
+    "to": "1999/08",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "45",
+    "hp": "61",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3065",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1990/05",
+    "to": "1999/08",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "46",
+    "hp": "63",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3058",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1989/05",
+    "to": "1997/07",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1300",
+    "engineCodes": "BA3 2108",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7449",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1995/06",
+    "to": "2006/12",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1300",
+    "engineCodes": "BA3 21115",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1288",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_7443",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1991/07",
+    "to": "1996/12",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1500",
+    "engineCodes": "21083",
+    "kw": "50",
+    "hp": "68",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4744",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1994/11",
+    "to": "2006/12",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1500",
+    "engineCodes": "2111",
+    "kw": "52",
+    "hp": "71",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3059",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1991/09",
+    "to": "1996/12",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1500",
+    "engineCodes": "21083",
+    "kw": "53",
+    "hp": "72",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_124032",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "SAMARA",
+    "series": {
+      "title": "SAMARA Saloon (21099, 2115)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yjoqubxmyxzalz853w0l.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "2009/02",
+    "to": "2012/12",
+    "name": "LADA SAMARA Saloon (21099, 2115) 1.6",
+    "engineCodes": "11183",
+    "kw": "60",
+    "hp": "82",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_6631",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "TOSCANA",
+    "series": {
+      "title": "TOSCANA (2107)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e8nezhzxjcw62e8446g8.png"
+        }
+      }
+    },
+    "model": "1300",
+    "from": "1985/12",
+    "to": "2012/05",
+    "name": "LADA TOSCANA (2107) 1300",
+    "engineCodes": "BA3 2105",
+    "kw": "48",
+    "hp": "65",
+    "ccm": "1294",
+    "liters": "1.3",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3044",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "TOSCANA",
+    "series": {
+      "title": "TOSCANA (2107)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e8nezhzxjcw62e8446g8.png"
+        }
+      }
+    },
+    "model": "1500",
+    "from": "1983/09",
+    "to": "1993/02",
+    "name": "LADA TOSCANA (2107) 1500",
+    "engineCodes": "BA3 2103",
+    "kw": "55",
+    "hp": "75",
+    "ccm": "1452",
+    "liters": "1.4",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_127297",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "TOSCANA",
+    "series": {
+      "title": "TOSCANA (2107)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/e8nezhzxjcw62e8446g8.png"
+        }
+      }
+    },
+    "model": "1.6",
+    "from": "1985/10",
+    "to": "1994/05",
+    "name": "LADA TOSCANA (2107) 1.6",
+    "engineCodes": "BA3 2106",
+    "kw": "57",
+    "hp": "78",
+    "ccm": "1569",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_133913",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.6 CNG (GFLA1)",
+    "from": "2017/08",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.6 CNG (GFLA1)",
+    "engineCodes": "21129",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol/Compressed Natural Gas (CNG)",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_134622",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.6 (GFL11)",
+    "from": "2018/11",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.6 (GFL11)",
+    "engineCodes": "21129",
+    "kw": "75",
+    "hp": "102",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_117710",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.6 (GFL11)",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.6 (GFL11)",
+    "engineCodes": "21129",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_154835",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.6 (GFL21)",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.6 (GFL21)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_138623",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.6 (GFL44)",
+    "from": "2019/11",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.6 (GFL44)",
+    "engineCodes": "H4M",
+    "kw": "83",
+    "hp": "113",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129311",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.8 (GFL33)",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.8 (GFL33)",
+    "engineCodes": "21179",
+    "kw": "90",
+    "hp": "122",
+    "ccm": "1774",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_135254",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA (GFL_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/bru9mfyj8kgzatxl3gru.png"
+        }
+      }
+    },
+    "model": "1.8 Sport (GFLS3)",
+    "from": "2019/02",
+    "to": "n/a",
+    "name": "LADA VESTA (GFL_) 1.8 Sport (GFLS3)",
+    "engineCodes": "21179",
+    "kw": "107",
+    "hp": "145",
+    "ccm": "1774",
+    "liters": "1.8",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_154837",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "VESTA",
+    "series": {
+      "title": "VESTA SW Estate (GFK_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/duyw3pqbz2kbjpbubwh6.png"
+        }
+      }
+    },
+    "model": "1.6 (GFK21)",
+    "from": "2023/06",
+    "to": "n/a",
+    "name": "LADA VESTA SW Estate (GFK_) 1.6 (GFK21)",
+    "engineCodes": "11182",
+    "kw": "66",
+    "hp": "90",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Estate"
+  },
+  {
+    "code": "CAR_145006",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "XRAY",
+    "series": {
+      "title": "XRAY (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cgsqxu1mqwhu2pphuj2j.png"
+        }
+      }
+    },
+    "model": "1.6 Cross (GAB11)",
+    "from": "2021/02",
+    "to": "n/a",
+    "name": "LADA XRAY (GAB_) 1.6 Cross (GAB11)",
+    "engineCodes": "21129",
+    "kw": "78",
+    "hp": "106",
+    "ccm": "1597",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  },
+  {
+    "code": "CAR_119822",
+    "manufacturer": {
+      "title": "LADA"
+    },
+    "family": "XRAY",
+    "series": {
+      "title": "XRAY (GAB_)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/cgsqxu1mqwhu2pphuj2j.png"
+        }
+      }
+    },
+    "model": "1.6 (GAB43)",
+    "from": "2016/02",
+    "to": "n/a",
+    "name": "LADA XRAY (GAB_) 1.6 (GAB43)",
+    "engineCodes": "H4M, HR16DE",
+    "kw": "81",
+    "hp": "110",
+    "ccm": "1598",
+    "liters": "1.6",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Hatchback"
+  }
+]

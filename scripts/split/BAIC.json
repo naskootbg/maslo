@@ -1,0 +1,450 @@
+[
+  {
+    "code": "CAR_700701",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING 3",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T (A151R2)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC BEIJING 3 1.5 T (A151R2)",
+    "engineCodes": "n/a",
+    "kw": "100",
+    "hp": "136",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700702",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T (BJ7153)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC BEIJING 5 1.5 T (BJ7153)",
+    "engineCodes": "n/a",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700703",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING 5",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T (BJ7153)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC BEIJING 5 1.5 T (BJ7153)",
+    "engineCodes": "n/a",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_700704",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING 7",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "1.5 T (A153T2H)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC BEIJING 7 1.5 T (A153T2H)",
+    "engineCodes": "n/a",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "n/a",
+    "transmission": "n/a",
+    "bodyType": "n/a"
+  },
+  {
+    "code": "CAR_160574",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING X55",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gofdv6b3ev1bhnduvpfo.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "BAIC BEIJING X55 1.5",
+    "engineCodes": "A156T2H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160575",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BEIJING",
+    "series": {
+      "title": "BEIJING X55",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gofdv6b3ev1bhnduvpfo.png"
+        }
+      }
+    },
+    "model": "1.5 LPG",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "BAIC BEIJING X55 1.5 LPG",
+    "engineCodes": "A156T2H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_160537",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BJ30",
+    "series": {
+      "title": "BJ30",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/le5znicevuxj2no2xbin.png"
+        }
+      }
+    },
+    "model": "1.5 e 4x4 (BJ300)",
+    "from": "2024/07",
+    "to": "n/a",
+    "name": "BAIC BJ30 1.5 e 4x4 (BJ300)",
+    "engineCodes": "A156T2H-H1",
+    "kw": "205",
+    "hp": "280",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801295",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "BJ60",
+    "series": {
+      "title": "BJ60",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/z4gnzfs2tjjkpg9myjqg.png"
+        }
+      }
+    },
+    "model": "MHEV",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "BAIC BJ60 MHEV",
+    "engineCodes": "n/a",
+    "kw": "188",
+    "hp": "256",
+    "ccm": "1997",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_117679",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "SENOVA",
+    "series": {
+      "title": "SENOVA X25",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nyimgzsjxciqvh3vhney.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2015/11",
+    "to": "n/a",
+    "name": "BAIC SENOVA X25 1.5",
+    "engineCodes": "A151",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_120689",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "SENOVA",
+    "series": {
+      "title": "SENOVA X35",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/gapsratq93dmcayfhrwl.png"
+        }
+      }
+    },
+    "model": "1.5",
+    "from": "2016/05",
+    "to": "n/a",
+    "name": "BAIC SENOVA X35 1.5",
+    "engineCodes": "A151",
+    "kw": "85",
+    "hp": "116",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157723",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "SENOVA",
+    "series": {
+      "title": "SENOVA X55",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljcvgwbvkqheh8eldb9r.png"
+        }
+      }
+    },
+    "model": "1.5 (BJ7153)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC SENOVA X55 1.5 (BJ7153)",
+    "engineCodes": "A151-R1",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157724",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "SENOVA",
+    "series": {
+      "title": "SENOVA X55",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ljcvgwbvkqheh8eldb9r.png"
+        }
+      }
+    },
+    "model": "1.5 LPG (BJ7153)",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "BAIC SENOVA X55 1.5 LPG (BJ7153)",
+    "engineCodes": "A151-R1",
+    "kw": "120",
+    "hp": "163",
+    "ccm": "1499",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_112224",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "SENOVA",
+    "series": {
+      "title": "SENOVA X65",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/arzipekpelaox4ku9zve.png"
+        }
+      }
+    },
+    "model": "2.0 T",
+    "from": "2015/03",
+    "to": "n/a",
+    "name": "BAIC SENOVA X65 2.0 T",
+    "engineCodes": "B205EFA",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1992",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801360",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "X75",
+    "series": {
+      "title": "X75",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xzjiwvmicr6tzcxkkkzt.png"
+        }
+      }
+    },
+    "model": "GDI",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "BAIC X75 GDI",
+    "engineCodes": "A156T2H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801361",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "X75",
+    "series": {
+      "title": "X75",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xzjiwvmicr6tzcxkkkzt.png"
+        }
+      }
+    },
+    "model": "LPG",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "BAIC X75 LPG",
+    "engineCodes": "A156T2H",
+    "kw": "130",
+    "hp": "177",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "4",
+    "fuel": "Petrol/Liquified Petroleum Gas (LPG)",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_700693",
+    "manufacturer": {
+      "title": "BAIC"
+    },
+    "family": "X75",
+    "series": {
+      "title": "X75",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xzjiwvmicr6tzcxkkkzt.png"
+        }
+      }
+    },
+    "model": "X7 DCT",
+    "from": "2024/04",
+    "to": "n/a",
+    "name": "BAIC X75 X7 DCT",
+    "engineCodes": "A156T2H",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "1498",
+    "liters": "1.5",
+    "cylinders": "n/a",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  }
+]

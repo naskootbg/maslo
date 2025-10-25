@@ -1,0 +1,2326 @@
+[
+  {
+    "code": "CAR_10301",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "3200",
+    "series": {
+      "title": "3200 GT Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wtxqmhotxzyufrzoqtuy.png"
+        }
+      }
+    },
+    "model": "3.2 Biturbo V8 32V",
+    "from": "1998/10",
+    "to": "2002/03",
+    "name": "MASERATI 3200 GT Coupe 3.2 Biturbo V8 32V",
+    "engineCodes": "AM 585",
+    "kw": "271",
+    "hp": "369",
+    "ccm": "3217",
+    "liters": "3.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16566",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "4200",
+    "series": {
+      "title": "4200 GT / COUPE Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/jxi0viadw08e5x0warr7.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2002/03",
+    "to": "2007/12",
+    "name": "MASERATI 4200 GT / COUPE Coupe 4.2",
+    "engineCodes": "M 138",
+    "kw": "287",
+    "hp": "390",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_16271",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "4200",
+    "series": {
+      "title": "4200 GT SPYDER Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sqsqn431v3ve2x5g3jz7.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2001/10",
+    "to": "n/a",
+    "name": "MASERATI 4200 GT SPYDER Convertible 4.2",
+    "engineCodes": "M 138",
+    "kw": "287",
+    "hp": "390",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4904",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "420",
+    "from": "1985/03",
+    "to": "1986/12",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 420",
+    "engineCodes": "452",
+    "kw": "133",
+    "hp": "180",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4905",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "420 i",
+    "from": "1987/01",
+    "to": "1988/12",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 420 i",
+    "engineCodes": "470",
+    "kw": "138",
+    "hp": "187",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4909",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "4.24V",
+    "from": "1990/04",
+    "to": "1994/12",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 4.24V",
+    "engineCodes": "475",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4911",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "425",
+    "from": "1984/06",
+    "to": "1987/08",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 425",
+    "engineCodes": "453",
+    "kw": "140",
+    "hp": "190",
+    "ccm": "2491",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4912",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "425",
+    "from": "1984/06",
+    "to": "1987/08",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 425",
+    "engineCodes": "453",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2491",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4906",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO (69, 78, AF3, AM 332)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mkgvudmxtt5klch93l9p.png"
+        }
+      }
+    },
+    "model": "430",
+    "from": "1988/02",
+    "to": "1994/12",
+    "name": "MASERATI BITURBO (69, 78, AF3, AM 332) 430",
+    "engineCodes": "473",
+    "kw": "182",
+    "hp": "247",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4907",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "222",
+    "from": "1989/01",
+    "to": "1992/12",
+    "name": "MASERATI BITURBO Coupe (AM 331) 222",
+    "engineCodes": "471",
+    "kw": "162",
+    "hp": "220",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4914",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "222 E",
+    "from": "1989/01",
+    "to": "1989/10",
+    "name": "MASERATI BITURBO Coupe (AM 331) 222 E",
+    "engineCodes": "473",
+    "kw": "182",
+    "hp": "247",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4913",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "222 SE",
+    "from": "1988/01",
+    "to": "1990/12",
+    "name": "MASERATI BITURBO Coupe (AM 331) 222 SE",
+    "engineCodes": "473",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4908",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "2.24v",
+    "from": "1989/03",
+    "to": "1993/06",
+    "name": "MASERATI BITURBO Coupe (AM 331) 2.24v",
+    "engineCodes": "475",
+    "kw": "180",
+    "hp": "245",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4918",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "ES",
+    "from": "1983/09",
+    "to": "1986/12",
+    "name": "MASERATI BITURBO Coupe (AM 331) ES",
+    "engineCodes": "453",
+    "kw": "147",
+    "hp": "200",
+    "ccm": "2491",
+    "liters": "2.5",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4915",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "i",
+    "from": "1985/07",
+    "to": "1987/04",
+    "name": "MASERATI BITURBO Coupe (AM 331) i",
+    "engineCodes": "452",
+    "kw": "136",
+    "hp": "184",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4916",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "S 2.0",
+    "from": "1981/12",
+    "to": "1987/02",
+    "name": "MASERATI BITURBO Coupe (AM 331) S 2.0",
+    "engineCodes": "454",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4917",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Coupe (AM 331)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xq98s2zovmrboarnlkbz.png"
+        }
+      }
+    },
+    "model": "Si 2.0",
+    "from": "1987/09",
+    "to": "1988/12",
+    "name": "MASERATI BITURBO Coupe (AM 331) Si 2.0",
+    "engineCodes": "471",
+    "kw": "151",
+    "hp": "205",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4919",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Spyder (AM 333)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oaupmfhhnucmk358hmsy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1985/07",
+    "to": "1987/04",
+    "name": "MASERATI BITURBO Spyder (AM 333) 2.0",
+    "engineCodes": "452",
+    "kw": "136",
+    "hp": "184",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_132559",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Spyder (AM 333)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oaupmfhhnucmk358hmsy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1987/01",
+    "to": "1990/12",
+    "name": "MASERATI BITURBO Spyder (AM 333) 2.0",
+    "engineCodes": "n/a",
+    "kw": "138",
+    "hp": "188",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_132560",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Spyder (AM 333)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oaupmfhhnucmk358hmsy.png"
+        }
+      }
+    },
+    "model": "2.0",
+    "from": "1989/01",
+    "to": "1991/12",
+    "name": "MASERATI BITURBO Spyder (AM 333) 2.0",
+    "engineCodes": "470",
+    "kw": "164",
+    "hp": "223",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4920",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "BITURBO",
+    "series": {
+      "title": "BITURBO Spyder (AM 333)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/oaupmfhhnucmk358hmsy.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1989/01",
+    "to": "1994/12",
+    "name": "MASERATI BITURBO Spyder (AM 333) 2.8",
+    "engineCodes": "473",
+    "kw": "165",
+    "hp": "224",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_4944",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mfc9eyqf3c1vssdgyohe.png"
+        }
+      }
+    },
+    "model": "2.0 24V Biturbo",
+    "from": "1992/05",
+    "to": "1997/12",
+    "name": "MASERATI GHIBLI II 2.0 24V Biturbo",
+    "engineCodes": "AM 496",
+    "kw": "225",
+    "hp": "306",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_122015",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mfc9eyqf3c1vssdgyohe.png"
+        }
+      }
+    },
+    "model": "2.0 24V Biturbo",
+    "from": "1996/01",
+    "to": "1997/12",
+    "name": "MASERATI GHIBLI II 2.0 24V Biturbo",
+    "engineCodes": "475",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_14889",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI II",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/mfc9eyqf3c1vssdgyohe.png"
+        }
+      }
+    },
+    "model": "2.8 24V Biturbo",
+    "from": "1992/06",
+    "to": "1997/12",
+    "name": "MASERATI GHIBLI II 2.8 24V Biturbo",
+    "engineCodes": "AM 574",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_38888",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0",
+    "engineCodes": "F160AM",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_39221",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 D",
+    "engineCodes": "M 15746 D",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_38882",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 D",
+    "engineCodes": "A630HP",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_38893",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 S",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 S",
+    "engineCodes": "F160AM, M 156 B",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129536",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 S",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 S",
+    "engineCodes": "M 156 B",
+    "kw": "316",
+    "hp": "430",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_18237",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 S Q4",
+    "from": "2013/08",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 S Q4",
+    "engineCodes": "M 156 B",
+    "kw": "301",
+    "hp": "409",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129538",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.0 S Q4",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.0 S Q4",
+    "engineCodes": "M 156 B",
+    "kw": "316",
+    "hp": "430",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143003",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GHIBLI",
+    "series": {
+      "title": "GHIBLI III (M157)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i3o4pic8uo9zhtxbwqgx.png"
+        }
+      }
+    },
+    "model": "3.8 V8",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "MASERATI GHIBLI III (M157) 3.8 V8",
+    "engineCodes": "M 156 A, M161A",
+    "kw": "427",
+    "hp": "581",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_28600",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tegd5phoqkfln3yjj3a0.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2007/09",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO I 4.2",
+    "engineCodes": "M 139 P",
+    "kw": "298",
+    "hp": "405",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_59478",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tegd5phoqkfln3yjj3a0.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO I 4.2",
+    "engineCodes": "n/a",
+    "kw": "302",
+    "hp": "411",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_56221",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tegd5phoqkfln3yjj3a0.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2010/09",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO I 4.7",
+    "engineCodes": "M 145 T",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_59479",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tegd5phoqkfln3yjj3a0.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2012/05",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO I 4.7",
+    "engineCodes": "M 145 A, M 145 B",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_28601",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO I",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/tegd5phoqkfln3yjj3a0.png"
+        }
+      }
+    },
+    "model": "4.7 S",
+    "from": "2008/08",
+    "to": "2012/12",
+    "name": "MASERATI GRAN TURISMO I 4.7 S",
+    "engineCodes": "M 139 S, M 145",
+    "kw": "323",
+    "hp": "439",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_157197",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO II (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zs2aiwr8uk3op2jg9jg5.png"
+        }
+      }
+    },
+    "model": "FOLGORE Q4",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO II (M189) FOLGORE Q4",
+    "engineCodes": "11117165, 11117616",
+    "kw": "560",
+    "hp": "761",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_152619",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO II (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zs2aiwr8uk3op2jg9jg5.png"
+        }
+      }
+    },
+    "model": "MODENA",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO II (M189) MODENA",
+    "engineCodes": "670053492",
+    "kw": "361",
+    "hp": "491",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_152620",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRAN",
+    "series": {
+      "title": "GRAN TURISMO II (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/zs2aiwr8uk3op2jg9jg5.png"
+        }
+      }
+    },
+    "model": "TROFEO",
+    "from": "2023/01",
+    "to": "n/a",
+    "name": "MASERATI GRAN TURISMO II (M189) TROFEO",
+    "engineCodes": "670053492",
+    "kw": "404",
+    "hp": "549",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_54954",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hx391oyuuf2nc8dmamqp.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2010/06",
+    "to": "2013/01",
+    "name": "MASERATI GRANCABRIO 4.7",
+    "engineCodes": "M 139 S",
+    "kw": "323",
+    "hp": "439",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_56218",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hx391oyuuf2nc8dmamqp.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2011/01",
+    "to": "2017/06",
+    "name": "MASERATI GRANCABRIO 4.7",
+    "engineCodes": "M 145 S",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_59480",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hx391oyuuf2nc8dmamqp.png"
+        }
+      }
+    },
+    "model": "4.7",
+    "from": "2013/02",
+    "to": "2019/11",
+    "name": "MASERATI GRANCABRIO 4.7",
+    "engineCodes": "M 145 B",
+    "kw": "338",
+    "hp": "460",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_158769",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wfuhtybzzsqcrjkdt5bf.png"
+        }
+      }
+    },
+    "model": "Folgore",
+    "from": "2023/10",
+    "to": "n/a",
+    "name": "MASERATI GRANCABRIO (M189) Folgore",
+    "engineCodes": "11117165",
+    "kw": "610",
+    "hp": "829",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_801494",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wfuhtybzzsqcrjkdt5bf.png"
+        }
+      }
+    },
+    "model": "Modena",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MASERATI GRANCABRIO (M189) Modena",
+    "engineCodes": "n/a",
+    "kw": "361",
+    "hp": "491",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_158124",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANCABRIO",
+    "series": {
+      "title": "GRANCABRIO (M189)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/wfuhtybzzsqcrjkdt5bf.png"
+        }
+      }
+    },
+    "model": "Trofeo",
+    "from": "2024/03",
+    "to": "n/a",
+    "name": "MASERATI GRANCABRIO (M189) Trofeo",
+    "engineCodes": "670053492",
+    "kw": "404",
+    "hp": "549",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_22052",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANSPORT",
+    "series": {
+      "title": "GRANSPORT Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/hydd9jsjghwrv4yhgzd5.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2004/10",
+    "to": "n/a",
+    "name": "MASERATI GRANSPORT Convertible 4.2",
+    "engineCodes": "M 138 P",
+    "kw": "295",
+    "hp": "400",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_22051",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRANSPORT",
+    "series": {
+      "title": "GRANSPORT Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/acgr1tx0ewnzbp2l6vt0.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2004/06",
+    "to": "2007/11",
+    "name": "MASERATI GRANSPORT Coupe 4.2",
+    "engineCodes": "M 138 P",
+    "kw": "295",
+    "hp": "400",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_155924",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "FOLGORE Q4",
+    "from": "2023/07",
+    "to": "n/a",
+    "name": "MASERATI GRECALE FOLGORE Q4",
+    "engineCodes": "670219543",
+    "kw": "368",
+    "hp": "500",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_157195",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "FOLGORE Q4",
+    "from": "2023/12",
+    "to": "n/a",
+    "name": "MASERATI GRECALE FOLGORE Q4",
+    "engineCodes": "670219543",
+    "kw": "410",
+    "hp": "557",
+    "ccm": "n/a",
+    "liters": "n/a",
+    "cylinders": "n/a",
+    "fuel": "Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_801805",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "GT Mild Hybrid Q4",
+    "from": "2025/04",
+    "to": "n/a",
+    "name": "MASERATI GRECALE GT Mild Hybrid Q4",
+    "engineCodes": "670 05 31 15",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147474",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "GT Mild Hybrid Q4",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "MASERATI GRECALE GT Mild Hybrid Q4",
+    "engineCodes": "670 05 31 15",
+    "kw": "221",
+    "hp": "300",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147475",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "MODENA Mild Hybrid Q4",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "MASERATI GRECALE MODENA Mild Hybrid Q4",
+    "engineCodes": "670 05 31 15",
+    "kw": "243",
+    "hp": "330",
+    "ccm": "1995",
+    "liters": "2.0",
+    "cylinders": "4",
+    "fuel": "Petrol/Electric",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_147476",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "GRECALE",
+    "series": {
+      "title": "GRECALE",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/yvcsuhzbvimsmrhmyh4r.png"
+        }
+      }
+    },
+    "model": "TROFEO Q4",
+    "from": "2022/04",
+    "to": "n/a",
+    "name": "MASERATI GRECALE TROFEO Q4",
+    "engineCodes": "670053491",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_4930",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "KARIF",
+    "series": {
+      "title": "KARIF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sp2d6lfwchfeynlueqex.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1988/04",
+    "to": "1991/01",
+    "name": "MASERATI KARIF 2.8",
+    "engineCodes": "473",
+    "kw": "165",
+    "hp": "225",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4931",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "KARIF",
+    "series": {
+      "title": "KARIF",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/sp2d6lfwchfeynlueqex.png"
+        }
+      }
+    },
+    "model": "2.8",
+    "from": "1988/04",
+    "to": "1992/12",
+    "name": "MASERATI KARIF 2.8",
+    "engineCodes": "473",
+    "kw": "182",
+    "hp": "247",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_120566",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.0 D Q4",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.0 D Q4",
+    "engineCodes": "B630WM",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119227",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.0 D Q4",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.0 D Q4",
+    "engineCodes": "B630WM",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119326",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.0 Q4",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.0 Q4",
+    "engineCodes": "M 156 D",
+    "kw": "257",
+    "hp": "350",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_119226",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.0 S Q4",
+    "from": "2016/06",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.0 S Q4",
+    "engineCodes": "M 156 E",
+    "kw": "316",
+    "hp": "430",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_137042",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.8 GTS Q4",
+    "from": "2019/08",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.8 GTS Q4",
+    "engineCodes": "F154AS",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_138092",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "LEVANTE",
+    "series": {
+      "title": "LEVANTE SUV (M161)",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/fh79dajq0rp9xivdfu89.png"
+        }
+      }
+    },
+    "model": "3.8 Trofeo Q4",
+    "from": "2019/10",
+    "to": "n/a",
+    "name": "MASERATI LEVANTE SUV (M161) 3.8 Trofeo Q4",
+    "engineCodes": "F154AQ",
+    "kw": "427",
+    "hp": "580",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "SUV"
+  },
+  {
+    "code": "CAR_18266",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "MC",
+    "series": {
+      "title": "MC 12",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/nme6ajcrvwjza951y8bl.png"
+        }
+      }
+    },
+    "model": "6.0",
+    "from": "2004/08",
+    "to": "n/a",
+    "name": "MASERATI MC 12 6.0",
+    "engineCodes": "AV243",
+    "kw": "464",
+    "hp": "632",
+    "ccm": "5999",
+    "liters": "6.0",
+    "cylinders": "12",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_147795",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "MC",
+    "series": {
+      "title": "MC 20 Convertible",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/c7hegoebsnonsa2luoas.png"
+        }
+      }
+    },
+    "model": "CIELO",
+    "from": "2022/05",
+    "to": "n/a",
+    "name": "MASERATI MC 20 Convertible CIELO",
+    "engineCodes": "670 05 33 50",
+    "kw": "463",
+    "hp": "630",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Convertible"
+  },
+  {
+    "code": "CAR_145033",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "MC",
+    "series": {
+      "title": "MC 20 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xtgm8dwgedsb13xkhwsc.png"
+        }
+      }
+    },
+    "model": "3.0",
+    "from": "2020/09",
+    "to": "n/a",
+    "name": "MASERATI MC 20 Coupe 3.0",
+    "engineCodes": "670 05 33 50",
+    "kw": "463",
+    "hp": "630",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_801065",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "MC",
+    "series": {
+      "title": "MC 20 Coupe",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/xtgm8dwgedsb13xkhwsc.png"
+        }
+      }
+    },
+    "model": "3.0 GT2 Stradale",
+    "from": "2024/09",
+    "to": "n/a",
+    "name": "MASERATI MC 20 Coupe 3.0 GT2 Stradale",
+    "engineCodes": "n/a",
+    "kw": "471",
+    "hp": "640",
+    "ccm": "2992",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  },
+  {
+    "code": "CAR_4941",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE IV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i2wme8bwuifhujwcdysr.png"
+        }
+      }
+    },
+    "model": "2.0 Biturbo",
+    "from": "1994/03",
+    "to": "1998/09",
+    "name": "MASERATI QUATTROPORTE IV 2.0 Biturbo",
+    "engineCodes": "24V DOHC",
+    "kw": "211",
+    "hp": "287",
+    "ccm": "1996",
+    "liters": "2.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4942",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE IV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i2wme8bwuifhujwcdysr.png"
+        }
+      }
+    },
+    "model": "2.8 Biturbo",
+    "from": "1994/03",
+    "to": "1998/09",
+    "name": "MASERATI QUATTROPORTE IV 2.8 Biturbo",
+    "engineCodes": "AM 574, AM 574 A",
+    "kw": "209",
+    "hp": "284",
+    "ccm": "2790",
+    "liters": "2.8",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_14727",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE IV",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/i2wme8bwuifhujwcdysr.png"
+        }
+      }
+    },
+    "model": "3.2 V8 32V",
+    "from": "1995/12",
+    "to": "2001/05",
+    "name": "MASERATI QUATTROPORTE IV 3.2 V8 32V",
+    "engineCodes": "AM 578",
+    "kw": "247",
+    "hp": "336",
+    "ccm": "3217",
+    "liters": "3.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_17882",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE V",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2uqgapt01budsnqlftg.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2004/03",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE V 4.2",
+    "engineCodes": "M139 A",
+    "kw": "295",
+    "hp": "400",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_108058",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE V",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2uqgapt01budsnqlftg.png"
+        }
+      }
+    },
+    "model": "4.2",
+    "from": "2004/03",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE V 4.2",
+    "engineCodes": "M139 A",
+    "kw": "294",
+    "hp": "400",
+    "ccm": "4244",
+    "liters": "4.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4953",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE V",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2uqgapt01budsnqlftg.png"
+        }
+      }
+    },
+    "model": "4.7 GT S",
+    "from": "2008/06",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE V 4.7 GT S",
+    "engineCodes": "M 139 L, M 139 S",
+    "kw": "323",
+    "hp": "439",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_53160",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE V",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2uqgapt01budsnqlftg.png"
+        }
+      }
+    },
+    "model": "4.7 GT S",
+    "from": "2011/11",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE V 4.7 GT S",
+    "engineCodes": "M 145 T",
+    "kw": "331",
+    "hp": "450",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_3826",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE V",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/x2uqgapt01budsnqlftg.png"
+        }
+      }
+    },
+    "model": "4.7 S",
+    "from": "2008/06",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE V 4.7 S",
+    "engineCodes": "M 139 R",
+    "kw": "317",
+    "hp": "431",
+    "ccm": "4691",
+    "liters": "4.7",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_53270",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 D",
+    "engineCodes": "M 15746 D",
+    "kw": "184",
+    "hp": "250",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_53262",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 D",
+    "from": "2013/09",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 D",
+    "engineCodes": "M 15746 D",
+    "kw": "202",
+    "hp": "275",
+    "ccm": "2987",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Diesel",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_52450",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 S",
+    "from": "2013/05",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 S",
+    "engineCodes": "M 156 B",
+    "kw": "302",
+    "hp": "411",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129539",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 S",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 S",
+    "engineCodes": "M 156 B, M 156 E",
+    "kw": "316",
+    "hp": "430",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_52434",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 S Q4",
+    "from": "2013/05",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 S Q4",
+    "engineCodes": "M 156 B",
+    "kw": "302",
+    "hp": "411",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_129540",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.0 S Q4",
+    "from": "2017/07",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.0 S Q4",
+    "engineCodes": "M 156 B",
+    "kw": "316",
+    "hp": "430",
+    "ccm": "2979",
+    "liters": "3.0",
+    "cylinders": "6",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_59796",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.8 GT S",
+    "from": "2013/01",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.8 GT S",
+    "engineCodes": "M 156 A",
+    "kw": "390",
+    "hp": "530",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_143010",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "QUATTROPORTE",
+    "series": {
+      "title": "QUATTROPORTE VI",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/ypbz3sz015hdt7zkxqnp.png"
+        }
+      }
+    },
+    "model": "3.8 V8",
+    "from": "2020/10",
+    "to": "n/a",
+    "name": "MASERATI QUATTROPORTE VI 3.8 V8",
+    "engineCodes": "M 156 A, M161A",
+    "kw": "427",
+    "hp": "581",
+    "ccm": "3799",
+    "liters": "3.8",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Saloon"
+  },
+  {
+    "code": "CAR_4943",
+    "manufacturer": {
+      "title": "MASERATI"
+    },
+    "family": "SHAMAL",
+    "series": {
+      "title": "SHAMAL",
+      "seriesImages": {
+        "img": {
+          "url": "https://ic-files-res.cloudinary.com/image/upload/v1/item/v5hgcpxkghhoslhxsxtz.png"
+        }
+      }
+    },
+    "model": "3.2",
+    "from": "1989/12",
+    "to": "1995/11",
+    "name": "MASERATI SHAMAL 3.2",
+    "engineCodes": "32EV",
+    "kw": "240",
+    "hp": "326",
+    "ccm": "3217",
+    "liters": "3.2",
+    "cylinders": "8",
+    "fuel": "Petrol",
+    "transmission": "n/a",
+    "bodyType": "Coupe"
+  }
+]
